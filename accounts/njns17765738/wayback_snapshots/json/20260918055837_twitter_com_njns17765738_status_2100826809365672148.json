@@ -1,0 +1,617 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2100701471373144065"
+      ],
+      "media_source_tweet_id": [
+        "2100729010435375381"
+      ]
+    },
+    "author_id": "1560293997884481536",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "1372975740384251904",
+          "name": "Sion Sono"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Pets such as pet food, toys, cleaning",
+          "id": "1557697078762958848",
+          "name": "Pet Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Pets",
+          "id": "852262932607926273",
+          "name": "Pets"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "1129086092202860544",
+          "name": "Marine life"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839543325212319744",
+          "name": "Animals"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1129086092202860544",
+          "name": "Marine life"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1372975740384251904",
+          "name": "Sion Sono"
+        }
+      }
+    ],
+    "conversation_id": "2100826809365672148",
+    "created_at": "2026-09-18T05:58:37.000Z",
+    "display_text_range": [
+      0,
+      84
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-18T06:58:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2100826809365672148"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "90898759",
+          "start": 3,
+          "username": "pculturejunkie"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/QucUKXdlmj",
+          "end": 84,
+          "expanded_url": "https://x.com/pculturejunkie/status/2100729010435375381/photo/1",
+          "media_key": "16_2100701471373144065",
+          "start": 61,
+          "url": "https://t.co/QucUKXdlmj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2100826809365672148",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "16_2100701471373144065"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 66
+    },
+    "referenced_tweets": [
+      {
+        "id": "2100729010435375381",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @pculturejunkie: COLD FISH (冷たい熱帯魚)\n2010 | dir. Sion Sono https://t.co/QucUKXdlmj"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 420,
+        "media_key": "16_2100701471373144065",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HScw27RWMAEwXvS.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HScw27RWMAEwXvS.mp4"
+          }
+        ],
+        "width": 540
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2100701471373144065"
+          ],
+          "media_source_tweet_id": [
+            "2100729010435375381"
+          ]
+        },
+        "author_id": "1560293997884481536",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1372975740384251904",
+              "name": "Sion Sono"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Pets such as pet food, toys, cleaning",
+              "id": "1557697078762958848",
+              "name": "Pet Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Pets",
+              "id": "852262932607926273",
+              "name": "Pets"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "1129086092202860544",
+              "name": "Marine life"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839543325212319744",
+              "name": "Animals"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1129086092202860544",
+              "name": "Marine life"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1372975740384251904",
+              "name": "Sion Sono"
+            }
+          }
+        ],
+        "conversation_id": "2100826809365672148",
+        "created_at": "2026-09-18T05:58:37.000Z",
+        "display_text_range": [
+          0,
+          84
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-18T06:58:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2100826809365672148"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "90898759",
+              "start": 3,
+              "username": "pculturejunkie"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/QucUKXdlmj",
+              "end": 84,
+              "expanded_url": "https://x.com/pculturejunkie/status/2100729010435375381/photo/1",
+              "media_key": "16_2100701471373144065",
+              "start": 61,
+              "url": "https://t.co/QucUKXdlmj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2100826809365672148",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "16_2100701471373144065"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 66
+        },
+        "referenced_tweets": [
+          {
+            "id": "2100729010435375381",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @pculturejunkie: COLD FISH (冷たい熱帯魚)\n2010 | dir. Sion Sono https://t.co/QucUKXdlmj"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2100701471373144065"
+          ]
+        },
+        "author_id": "90898759",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1372975740384251904",
+              "name": "Sion Sono"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Pets such as pet food, toys, cleaning",
+              "id": "1557697078762958848",
+              "name": "Pet Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Pets",
+              "id": "852262932607926273",
+              "name": "Pets"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "1129086092202860544",
+              "name": "Marine life"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839543325212319744",
+              "name": "Animals"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1129086092202860544",
+              "name": "Marine life"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1372975740384251904",
+              "name": "Sion Sono"
+            }
+          }
+        ],
+        "conversation_id": "2100729010435375381",
+        "created_at": "2026-09-17T23:30:00.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-18T00:30:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2100729010435375381"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/QucUKXdlmj",
+              "end": 64,
+              "expanded_url": "https://x.com/pculturejunkie/status/2100729010435375381/photo/1",
+              "media_key": "16_2100701471373144065",
+              "start": 41,
+              "url": "https://t.co/QucUKXdlmj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2100729010435375381",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "16_2100701471373144065"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 95,
+          "impression_count": 14251,
+          "like_count": 600,
+          "quote_count": 4,
+          "reply_count": 1,
+          "retweet_count": 66
+        },
+        "reply_settings": "everyone",
+        "text": "COLD FISH (冷たい熱帯魚)\n2010 | dir. Sion Sono https://t.co/QucUKXdlmj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2100826809365672148",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 809,
+          "following_count": 666,
+          "like_count": 2400,
+          "listed_count": 1,
+          "media_count": 165,
+          "tweet_count": 1354
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-11-18T16:03:25.000Z",
+        "description": "Horror & sci-fi addict 🎬 Music obsessed, TV binge mode. Pop culture junkie | YouTube creator. #Horror #SciFi #PopCulture #YouTube",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 101,
+                "start": 94,
+                "tag": "Horror"
+              },
+              {
+                "end": 108,
+                "start": 102,
+                "tag": "SciFi"
+              },
+              {
+                "end": 120,
+                "start": 109,
+                "tag": "PopCulture"
+              },
+              {
+                "end": 129,
+                "start": 121,
+                "tag": "YouTube"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@Klingfilms",
+                "end": 23,
+                "expanded_url": "http://www.youtube.com/@Klingfilms",
+                "start": 0,
+                "url": "https://t.co/pW1gkrKDGZ"
+              }
+            ]
+          }
+        },
+        "id": "90898759",
+        "is_identity_verified": true,
+        "location": "Gloucestershire, England",
+        "most_recent_tweet_id": "2100824709352878359",
+        "name": "Pop Culture Junkie",
+        "pinned_tweet_id": "2100527934784065818",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/90898759/1778080157",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926294248866877440/NizXl_2O_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2505,
+          "following_count": 1368,
+          "like_count": 67969,
+          "listed_count": 11,
+          "media_count": 10716,
+          "tweet_count": 35323
+        },
+        "url": "https://t.co/pW1gkrKDGZ",
+        "username": "pculturejunkie",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

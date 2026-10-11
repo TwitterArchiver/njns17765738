@@ -1,0 +1,321 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560293997884481536",
+    "conversation_id": "2098813787973574910",
+    "created_at": "2026-09-13T07:22:08.000Z",
+    "display_text_range": [
+      30,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-13T08:22:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2099035888038920668"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1797624401497862144",
+          "start": 0,
+          "username": "AichaAichan"
+        },
+        {
+          "end": 29,
+          "id": "1500390862018445317",
+          "start": 13,
+          "username": "Vinaofthevalley"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2099035888038920668",
+    "in_reply_to_user_id": "1797624401497862144",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2098813787973574910",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AichaAichan @Vinaofthevalley 像巧克力草莓奶油蛋糕~~☺️☺️太可爱了呀……！！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1612,
+        "media_key": "3_2098813782277722112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSB8A9ZbkAA8EdR.jpg",
+        "width": 1290
+      },
+      {
+        "height": 1613,
+        "media_key": "3_2098813782277730304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSB8A9ZbsAAA1Jm.jpg",
+        "width": 1290
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560293997884481536",
+        "conversation_id": "2098813787973574910",
+        "created_at": "2026-09-13T07:22:08.000Z",
+        "display_text_range": [
+          30,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-13T08:22:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2099035888038920668"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1797624401497862144",
+              "start": 0,
+              "username": "AichaAichan"
+            },
+            {
+              "end": 29,
+              "id": "1500390862018445317",
+              "start": 13,
+              "username": "Vinaofthevalley"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2099035888038920668",
+        "in_reply_to_user_id": "1797624401497862144",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2098813787973574910",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AichaAichan @Vinaofthevalley 像巧克力草莓奶油蛋糕~~☺️☺️太可爱了呀……！！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2098813782277722112",
+            "3_2098813782277730304"
+          ]
+        },
+        "author_id": "1797624401497862144",
+        "conversation_id": "2098813787973574910",
+        "created_at": "2026-09-12T16:39:35.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-12T17:39:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2098813787973574910"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/d5mCc5Z1RD",
+              "end": 32,
+              "expanded_url": "https://x.com/AichaAichan/status/2098813787973574910/photo/1",
+              "media_key": "3_2098813782277722112",
+              "start": 9,
+              "url": "https://t.co/d5mCc5Z1RD"
+            },
+            {
+              "display_url": "pic.x.com/d5mCc5Z1RD",
+              "end": 32,
+              "expanded_url": "https://x.com/AichaAichan/status/2098813787973574910/photo/1",
+              "media_key": "3_2098813782277730304",
+              "start": 9,
+              "url": "https://t.co/d5mCc5Z1RD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2098813787973574910",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2098813782277722112"
+          },
+          {
+            "media_key": "3_2098813782277730304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1705,
+          "impression_count": 702111,
+          "like_count": 32402,
+          "quote_count": 142,
+          "reply_count": 336,
+          "retweet_count": 1678
+        },
+        "reply_settings": "everyone",
+        "text": "ピンク似合う？🎀 https://t.co/d5mCc5Z1RD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2099035888038920668",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 749,
+          "following_count": 618,
+          "like_count": 2352,
+          "listed_count": 1,
+          "media_count": 163,
+          "tweet_count": 1293
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-03T13:40:42.000Z",
+        "description": "ex-JPOP idol • model • UI Designer in Japan\n✨ Keep Smiling!\n📍 Tokyo\n💌 crimslady.business@gmail.com",
+        "id": "1797624401497862144",
+        "is_identity_verified": false,
+        "location": "In your closet",
+        "most_recent_tweet_id": "2099034315124621469",
+        "name": "Aicha | アイシャ",
+        "pinned_tweet_id": "2098813787973574910",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1797624401497862144/1788861510",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097671927615848449/6aiigcqZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4795,
+          "following_count": 47,
+          "like_count": 4642,
+          "listed_count": 12,
+          "media_count": 220,
+          "tweet_count": 1348
+        },
+        "url": "",
+        "username": "AichaAichan",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-06T08:41:08.000Z",
+        "description": "🌿 Sizes XXS-3XL",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "vinaofthevalley.com",
+                "end": 23,
+                "expanded_url": "https://vinaofthevalley.com/",
+                "start": 0,
+                "url": "https://t.co/0Zyw0qayLh"
+              }
+            ]
+          }
+        },
+        "id": "1500390862018445317",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2098989190625325348",
+        "name": "Vina of the Valley",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1500390862018445317/1763364605",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1829896129170825216/GEVCSVab_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10359,
+          "following_count": 0,
+          "like_count": 218,
+          "listed_count": 52,
+          "media_count": 279,
+          "tweet_count": 459
+        },
+        "url": "https://t.co/0Zyw0qayLh",
+        "username": "Vinaofthevalley",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

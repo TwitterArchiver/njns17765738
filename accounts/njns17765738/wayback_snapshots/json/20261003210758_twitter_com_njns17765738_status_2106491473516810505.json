@@ -1,0 +1,359 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2105900112409239552"
+      ],
+      "media_source_tweet_id": [
+        "2105900141005914561"
+      ]
+    },
+    "author_id": "1560293997884481536",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2106491473516810505",
+    "created_at": "2026-10-03T21:07:58.000Z",
+    "display_text_range": [
+      0,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-03T22:07:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106491473516810505"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1617084881674305539",
+          "start": 3,
+          "username": "LaChuNmsl"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/3cznrUBDTL",
+          "end": 57,
+          "expanded_url": "https://x.com/LaChuNmsl/status/2105900141005914561/video/1",
+          "media_key": "13_2105900112409239552",
+          "start": 34,
+          "url": "https://t.co/3cznrUBDTL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106491473516810505",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2105900112409239552"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 304
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105900141005914561",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @LaChuNmsl: 赖清德玩迷你世界相亲房被骗十万迷你币 https://t.co/3cznrUBDTL"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 10100,
+        "height": 720,
+        "media_key": "13_2105900112409239552",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2105900112409239552/img/79Dv3fqqSImYSGoO.jpg",
+        "public_metrics": {
+          "view_count": 277678
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2105900112409239552/vid/avc1/480x270/9Yaqfb3o5Qja9zFl.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2105900112409239552/vid/avc1/640x360/zjksGQacnNkhg_rZ.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2105900112409239552/vid/avc1/1280x720/xoEY2pZvLa5QybNx.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2105900112409239552/pl/00TSJ4mC9_sxUI2O.m3u8?v=a69"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2105900112409239552"
+          ],
+          "media_source_tweet_id": [
+            "2105900141005914561"
+          ]
+        },
+        "author_id": "1560293997884481536",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2106491473516810505",
+        "created_at": "2026-10-03T21:07:58.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T22:07:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106491473516810505"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1617084881674305539",
+              "start": 3,
+              "username": "LaChuNmsl"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/3cznrUBDTL",
+              "end": 57,
+              "expanded_url": "https://x.com/LaChuNmsl/status/2105900141005914561/video/1",
+              "media_key": "13_2105900112409239552",
+              "start": 34,
+              "url": "https://t.co/3cznrUBDTL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106491473516810505",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2105900112409239552"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 304
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105900141005914561",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @LaChuNmsl: 赖清德玩迷你世界相亲房被骗十万迷你币 https://t.co/3cznrUBDTL"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2105900112409239552"
+          ]
+        },
+        "author_id": "1617084881674305539",
+        "conversation_id": "2105900141005914561",
+        "created_at": "2026-10-02T05:58:14.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T06:58:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105900141005914561"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3cznrUBDTL",
+              "end": 42,
+              "expanded_url": "https://x.com/LaChuNmsl/status/2105900141005914561/video/1",
+              "media_key": "13_2105900112409239552",
+              "start": 19,
+              "url": "https://t.co/3cznrUBDTL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105900141005914561",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2105900112409239552"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 750,
+          "impression_count": 456339,
+          "like_count": 5343,
+          "quote_count": 24,
+          "reply_count": 260,
+          "retweet_count": 304
+        },
+        "reply_settings": "everyone",
+        "text": "赖清德玩迷你世界相亲房被骗十万迷你币 https://t.co/3cznrUBDTL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2106491473516810505",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 830,
+          "following_count": 689,
+          "like_count": 2504,
+          "listed_count": 1,
+          "media_count": 160,
+          "tweet_count": 1424
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-22T09:01:12.000Z",
+        "description": "不知名爱赖tv创作者/赖清德忠实粉丝/喜欢玩ai的/赖清德cos白子创作者/视频图片基本都是AI，不要当真/互fo来",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "x-rider.com",
+                "end": 23,
+                "expanded_url": "http://x-rider.com",
+                "start": 0,
+                "url": "https://t.co/HvICWJ8Tp9"
+              }
+            ]
+          }
+        },
+        "id": "1617084881674305539",
+        "is_identity_verified": false,
+        "location": "15900",
+        "most_recent_tweet_id": "2106459950235202046",
+        "name": "ab",
+        "pinned_tweet_id": "2105239184713883693",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098441122251223041/RMpmXccx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 736,
+          "following_count": 262,
+          "like_count": 5436,
+          "listed_count": 1,
+          "media_count": 75,
+          "tweet_count": 543
+        },
+        "url": "https://t.co/HvICWJ8Tp9",
+        "username": "LaChuNmsl",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

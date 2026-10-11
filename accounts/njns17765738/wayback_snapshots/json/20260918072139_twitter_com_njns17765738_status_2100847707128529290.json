@@ -1,0 +1,265 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560293997884481536",
+    "conversation_id": "2100602538747990101",
+    "created_at": "2026-09-18T07:21:39.000Z",
+    "display_text_range": [
+      13,
+      69
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-18T08:21:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2100847707128529290"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "299498565",
+          "start": 0,
+          "username": "dryadb43738"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2100847707128529290",
+    "in_reply_to_user_id": "299498565",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2100602538747990101",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dryadb43738 其实这句话更多是一种夸张的表现形式吧？就是说很喜欢台湾 和“xx地的空气都是香的”“来xx感觉月亮都更圆了”一样"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1909,
+        "media_key": "3_2100602530489368576",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSbW3zwbAAAgb0z.jpg",
+        "width": 1179
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560293997884481536",
+        "conversation_id": "2100602538747990101",
+        "created_at": "2026-09-18T07:21:39.000Z",
+        "display_text_range": [
+          13,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-18T08:21:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2100847707128529290"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "299498565",
+              "start": 0,
+              "username": "dryadb43738"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2100847707128529290",
+        "in_reply_to_user_id": "299498565",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2100602538747990101",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dryadb43738 其实这句话更多是一种夸张的表现形式吧？就是说很喜欢台湾 和“xx地的空气都是香的”“来xx感觉月亮都更圆了”一样"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2100602530489368576"
+          ]
+        },
+        "author_id": "299498565",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2100602538747990101",
+        "created_at": "2026-09-17T15:07:27.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-17T16:07:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2100602538747990101"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BDRkQcgkOZ",
+              "end": 87,
+              "expanded_url": "https://x.com/dryadb43738/status/2100602538747990101/photo/1",
+              "media_key": "3_2100602530489368576",
+              "start": 64,
+              "url": "https://t.co/BDRkQcgkOZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2100602538747990101",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2100602530489368576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 65,
+          "impression_count": 74981,
+          "like_count": 1493,
+          "quote_count": 13,
+          "reply_count": 149,
+          "retweet_count": 72
+        },
+        "reply_settings": "everyone",
+        "text": "中國人來台灣，對食物的稱讚方式竟然是\n\n「肉有肉味，洋蔥有洋蔥味，玉米也有玉米味」\n\n⋯他們平常到底都吃什麼東西啊⋯澱粉腸嗎⋯ https://t.co/BDRkQcgkOZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2100847707128529290",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 810,
+          "following_count": 673,
+          "like_count": 2404,
+          "listed_count": 1,
+          "media_count": 165,
+          "tweet_count": 1360
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-05-16T05:58:39.000Z",
+        "description": "不吃芋頭、香菇：可以站就不要坐；可以放假就不上班；極厭世。 SW-3100-1920-2838。",
+        "id": "299498565",
+        "is_identity_verified": false,
+        "location": "台灣, Taiwan",
+        "most_recent_tweet_id": "2100822645696839848",
+        "name": "最後一哩鹿( ⓛ ω ⓛ🌈)🌸 ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/299498565/1506701257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/867891544505929728/ghk1Hirs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 78259,
+          "following_count": 857,
+          "like_count": 87559,
+          "listed_count": 235,
+          "media_count": 16013,
+          "tweet_count": 132397
+        },
+        "url": "",
+        "username": "dryadb43738",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

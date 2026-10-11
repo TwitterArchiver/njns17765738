@@ -1,0 +1,280 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560293997884481536",
+    "conversation_id": "2097458728174080468",
+    "created_at": "2026-09-12T07:27:51.000Z",
+    "display_text_range": [
+      14,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-12T08:27:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2098674936667877414"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1853946462109065216",
+          "start": 0,
+          "username": "liu_ava63494"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2098674936667877414",
+    "in_reply_to_user_id": "1853946462109065216",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2097458728174080468",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@liu_ava63494 蛋仔"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 8568,
+        "height": 1920,
+        "media_key": "13_2097458631113662464",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2097458631113662464/img/mLIEV-rfqrlSuD8d.jpg",
+        "public_metrics": {
+          "view_count": 94650
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2097458631113662464/pl/-e4z3kEO0uOmzN2K.m3u8"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2097458631113662464/vid/avc1/720x1280/GXqWWbNBwjKd450T.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2097458631113662464/vid/avc1/480x852/XRl-IDtF-Z8EblBH.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2097458631113662464/vid/avc1/1080x1920/KG63yNR10USmcR6f.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2097458631113662464/vid/avc1/320x568/y5gKep2-KSqfBVMT.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560293997884481536",
+        "conversation_id": "2097458728174080468",
+        "created_at": "2026-09-12T07:27:51.000Z",
+        "display_text_range": [
+          14,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-12T08:27:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2098674936667877414"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1853946462109065216",
+              "start": 0,
+              "username": "liu_ava63494"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2098674936667877414",
+        "in_reply_to_user_id": "1853946462109065216",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2097458728174080468",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@liu_ava63494 蛋仔"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2097458631113662464"
+          ]
+        },
+        "author_id": "1853946462109065216",
+        "conversation_id": "2097458728174080468",
+        "created_at": "2026-09-08T22:55:04.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-08T23:55:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2097458728174080468"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0MZsqzpgqb",
+              "end": 74,
+              "expanded_url": "https://x.com/liu_ava63494/status/2097458728174080468/video/1",
+              "media_key": "13_2097458631113662464",
+              "start": 51,
+              "url": "https://t.co/0MZsqzpgqb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2097458728174080468",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2097458631113662464"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 10,
+          "impression_count": 145170,
+          "like_count": 51,
+          "quote_count": 0,
+          "reply_count": 24,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "继承了先祖的姓氏，却只继承了体型与特权。\n只要不开口说话就是吉祥物，一开口就是体制内最大的黑色幽默。 https://t.co/0MZsqzpgqb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2098674936667877414",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 749,
+          "following_count": 616,
+          "like_count": 2294,
+          "listed_count": 1,
+          "media_count": 163,
+          "tweet_count": 1272
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-05T23:45:08.000Z",
+        "description": "正能量傳播者｜堅守自由、平等、良知\n持續追尋歷史真相 ，和平理性发声。\n关注我，一起守护真实中国🔥",
+        "id": "1853946462109065216",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2098647620059385993",
+        "name": "Ava Liu",
+        "pinned_tweet_id": "2095266275073433889",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1853946462109065216/1788299778",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094543307351474176/LKfjtnlJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3829,
+          "following_count": 3566,
+          "like_count": 25855,
+          "listed_count": 2,
+          "media_count": 471,
+          "tweet_count": 17548
+        },
+        "url": "",
+        "username": "liu_ava63494",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,325 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2103425968874352640"
+      ],
+      "media_source_tweet_id": [
+        "2103426524573483314"
+      ]
+    },
+    "author_id": "1560293997884481536",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2103739367206621480",
+    "created_at": "2026-09-26T06:52:05.000Z",
+    "display_text_range": [
+      0,
+      107
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-26T07:52:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2103739367206621480"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1526517560098930691",
+          "start": 3,
+          "username": "kebabtetas"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/M8v7T98rxE",
+          "end": 107,
+          "expanded_url": "https://x.com/kebabtetas/status/2103426524573483314/video/1",
+          "media_key": "13_2103425968874352640",
+          "start": 84,
+          "url": "https://t.co/M8v7T98rxE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2103739367206621480",
+    "lang": "es",
+    "media_metadata": [
+      {
+        "media_key": "13_2103425968874352640"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6075
+    },
+    "referenced_tweets": [
+      {
+        "id": "2103426524573483314",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kebabtetas: así se siente estar en internet sin supervisión desde temprana edad https://t.co/M8v7T98rxE"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 12353,
+        "height": 360,
+        "media_key": "13_2103425968874352640",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2103425968874352640/img/1hxN4SyQG20ECfC3.jpg",
+        "public_metrics": {
+          "view_count": 128494
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2103425968874352640/vid/avc1/354x270/9HMWp1X0C-rYIFG9.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2103425968874352640/vid/avc1/472x360/3htz4OuibRlVqYKu.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2103425968874352640/pl/WUJTOTrGhnSE2hP9.m3u8?tag=14&v=cfc"
+          }
+        ],
+        "width": 472
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2103425968874352640"
+          ],
+          "media_source_tweet_id": [
+            "2103426524573483314"
+          ]
+        },
+        "author_id": "1560293997884481536",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2103739367206621480",
+        "created_at": "2026-09-26T06:52:05.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-26T07:52:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103739367206621480"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1526517560098930691",
+              "start": 3,
+              "username": "kebabtetas"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/M8v7T98rxE",
+              "end": 107,
+              "expanded_url": "https://x.com/kebabtetas/status/2103426524573483314/video/1",
+              "media_key": "13_2103425968874352640",
+              "start": 84,
+              "url": "https://t.co/M8v7T98rxE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103739367206621480",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2103425968874352640"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6075
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103426524573483314",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kebabtetas: así se siente estar en internet sin supervisión desde temprana edad https://t.co/M8v7T98rxE"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2103425968874352640"
+          ]
+        },
+        "author_id": "1526517560098930691",
+        "conversation_id": "2103426524573483314",
+        "created_at": "2026-09-25T10:08:57.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-25T11:08:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2103426524573483314"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/M8v7T98rxE",
+              "end": 91,
+              "expanded_url": "https://x.com/kebabtetas/status/2103426524573483314/video/1",
+              "media_key": "13_2103425968874352640",
+              "start": 68,
+              "url": "https://t.co/M8v7T98rxE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103426524573483314",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2103425968874352640"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2222,
+          "impression_count": 241519,
+          "like_count": 25693,
+          "quote_count": 66,
+          "reply_count": 52,
+          "retweet_count": 6075
+        },
+        "reply_settings": "everyone",
+        "text": "así se siente estar en internet sin supervisión desde temprana edad https://t.co/M8v7T98rxE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2103739367206621480",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 838,
+          "following_count": 692,
+          "like_count": 2481,
+          "listed_count": 1,
+          "media_count": 160,
+          "tweet_count": 1409
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-17T10:59:01.000Z",
+        "description": "intento de tuitera",
+        "id": "1526517560098930691",
+        "is_identity_verified": false,
+        "location": "she/her",
+        "most_recent_tweet_id": "2103559271568773362",
+        "name": "anna",
+        "pinned_tweet_id": "2032911432476508556",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1526517560098930691/1788890807",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100946624943898624/fuJ1sIZQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24369,
+          "following_count": 16782,
+          "like_count": 655,
+          "listed_count": 13,
+          "media_count": 37,
+          "tweet_count": 8491
+        },
+        "url": "",
+        "username": "kebabtetas",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,362 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2103295303151755264"
+      ],
+      "media_source_tweet_id": [
+        "2103295448303980665"
+      ]
+    },
+    "author_id": "1560293997884481536",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2103552167777034242",
+    "created_at": "2026-09-25T18:28:13.000Z",
+    "display_text_range": [
+      0,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-25T19:28:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2103552167777034242"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2042254649298722816",
+          "start": 3,
+          "username": "lucaperrinx"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/TbDR8NFcb4",
+          "end": 64,
+          "expanded_url": "https://x.com/lucaperrinx/status/2103295448303980665/video/1",
+          "media_key": "13_2103295303151755264",
+          "start": 41,
+          "url": "https://t.co/TbDR8NFcb4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2103552167777034242",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2103295303151755264"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 901
+    },
+    "referenced_tweets": [
+      {
+        "id": "2103295448303980665",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @lucaperrinx: Consensually of course. https://t.co/TbDR8NFcb4"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 8400,
+        "height": 1920,
+        "media_key": "13_2103295303151755264",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2103295303151755264/img/t-NDN_K901hT-wVC.jpg",
+        "public_metrics": {
+          "view_count": 110295
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2103295303151755264/vid/avc1/720x1280/u0yCry4_byU1l3hw.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2103295303151755264/vid/avc1/1080x1920/28glJKrqRocKyDA_.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2103295303151755264/vid/avc1/480x852/B4QJFxPIMNedJDlK.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2103295303151755264/vid/avc1/320x568/m6D9BVnTq0DLoCKp.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2103295303151755264/pl/ve4zgztCyuB_4N4T.m3u8"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2103295303151755264"
+          ],
+          "media_source_tweet_id": [
+            "2103295448303980665"
+          ]
+        },
+        "author_id": "1560293997884481536",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2103552167777034242",
+        "created_at": "2026-09-25T18:28:13.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-25T19:28:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103552167777034242"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2042254649298722816",
+              "start": 3,
+              "username": "lucaperrinx"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/TbDR8NFcb4",
+              "end": 64,
+              "expanded_url": "https://x.com/lucaperrinx/status/2103295448303980665/video/1",
+              "media_key": "13_2103295303151755264",
+              "start": 41,
+              "url": "https://t.co/TbDR8NFcb4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103552167777034242",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2103295303151755264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 901
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103295448303980665",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @lucaperrinx: Consensually of course. https://t.co/TbDR8NFcb4"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2103295303151755264"
+          ]
+        },
+        "author_id": "2042254649298722816",
+        "conversation_id": "2103295448303980665",
+        "created_at": "2026-09-25T01:28:06.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-25T02:28:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2103295448303980665"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/TbDR8NFcb4",
+              "end": 47,
+              "expanded_url": "https://x.com/lucaperrinx/status/2103295448303980665/video/1",
+              "media_key": "13_2103295303151755264",
+              "start": 24,
+              "url": "https://t.co/TbDR8NFcb4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103295448303980665",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2103295303151755264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1911,
+          "impression_count": 229688,
+          "like_count": 10847,
+          "quote_count": 198,
+          "reply_count": 42,
+          "retweet_count": 901
+        },
+        "reply_settings": "everyone",
+        "text": "Consensually of course. https://t.co/TbDR8NFcb4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2103552167777034242",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 839,
+          "following_count": 692,
+          "like_count": 2474,
+          "listed_count": 1,
+          "media_count": 160,
+          "tweet_count": 1405
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-09T14:54:36.000Z",
+        "description": "🗽NYC | Talk to me here ➡️ https://t.co/MqoXJ1wxjN",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "lucamasked.com",
+                "end": 49,
+                "expanded_url": "http://lucamasked.com",
+                "start": 26,
+                "url": "https://t.co/MqoXJ1wxjN"
+              }
+            ]
+          }
+        },
+        "id": "2042254649298722816",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2103501754797309963",
+        "name": "Luca Perrin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2042254649298722816/1779659354",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058668447374909440/BwYPmzSG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6096,
+          "following_count": 2,
+          "like_count": 691,
+          "listed_count": 1,
+          "media_count": 156,
+          "tweet_count": 625
+        },
+        "url": "",
+        "username": "lucaperrinx",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

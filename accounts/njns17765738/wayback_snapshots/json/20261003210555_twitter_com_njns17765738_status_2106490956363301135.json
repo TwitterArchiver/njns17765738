@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560293997884481536",
+    "conversation_id": "2106490956363301135",
+    "created_at": "2026-10-03T21:05:55.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-03T22:05:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106490956363301135"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2106028205236682752",
+          "start": 3,
+          "username": "jzmyumikoudaiba"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106490956363301135",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 18
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106177162504266218",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @jzmyumikoudaiba: 经商讨，我们决定在中南海安装一台舞萌dx"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560293997884481536",
+        "conversation_id": "2106490956363301135",
+        "created_at": "2026-10-03T21:05:55.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T22:05:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106490956363301135"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2106028205236682752",
+              "start": 3,
+              "username": "jzmyumikoudaiba"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106490956363301135",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 18
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106177162504266218",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @jzmyumikoudaiba: 经商讨，我们决定在中南海安装一台舞萌dx"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2106028205236682752",
+        "conversation_id": "2106177162504266218",
+        "created_at": "2026-10-03T00:19:01.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T01:19:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106177162504266218"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2106177162504266218",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 14,
+          "impression_count": 6453,
+          "like_count": 234,
+          "quote_count": 1,
+          "reply_count": 23,
+          "retweet_count": 18
+        },
+        "reply_settings": "everyone",
+        "text": "经商讨，我们决定在中南海安装一台舞萌dx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2106490956363301135",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 830,
+          "following_count": 689,
+          "like_count": 2503,
+          "listed_count": 1,
+          "media_count": 160,
+          "tweet_count": 1423
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-02T14:29:10.000Z",
+        "description": "江澤民（1926年8月17日—2022年11月30日），江蘇揚州人，中國共產黨、中華人民共和國前最高領導人，原正國級領導人，1989年成為中國共產黨中央委員會總書記和第三代中央領導集體核心。曾經在1989年至2005年間出任中共中央軍委主席、國家軍委主席；1993年至2003年間出任中華人民共和國主席等職務。",
+        "id": "2106028205236682752",
+        "is_identity_verified": false,
+        "location": "蛤蟆窝",
+        "most_recent_tweet_id": "2106412954292023438",
+        "name": "江泽民",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106033959876378625/guNVDQNq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 67,
+          "following_count": 16,
+          "like_count": 136,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 64
+        },
+        "url": "",
+        "username": "jzmyumikoudaiba",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560293997884481536",
+    "conversation_id": "2105556470138057047",
+    "created_at": "2026-10-01T12:59:33.000Z",
+    "display_text_range": [
+      11,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-01T13:59:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105643784105259246"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1907319341248385024",
+          "start": 0,
+          "username": "tqtfdngjx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105643784105259246",
+    "in_reply_to_user_id": "1907319341248385024",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105556470138057047",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@tqtfdngjx 强儿游泳池耍起嘛"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560293997884481536",
+        "conversation_id": "2105556470138057047",
+        "created_at": "2026-10-01T12:59:33.000Z",
+        "display_text_range": [
+          11,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T13:59:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105643784105259246"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1907319341248385024",
+              "start": 0,
+              "username": "tqtfdngjx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105643784105259246",
+        "in_reply_to_user_id": "1907319341248385024",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105556470138057047",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tqtfdngjx 强儿游泳池耍起嘛"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1907319341248385024",
+        "conversation_id": "2105556470138057047",
+        "created_at": "2026-10-01T07:12:36.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T08:12:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105556470138057047"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2105556470138057047",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 13,
+          "impression_count": 10560,
+          "like_count": 298,
+          "quote_count": 0,
+          "reply_count": 35,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "在祖国🇨🇳母亲生日这天还挂vpn的你们有心吗？咕噜咕噜，特别是你们，我不想说是谁了。咕噜咕噜"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2105643784105259246",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 832,
+          "following_count": 691,
+          "like_count": 2500,
+          "listed_count": 1,
+          "media_count": 160,
+          "tweet_count": 1417
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-02T06:29:16.000Z",
+        "description": "中华人民共和国国务院总理",
+        "id": "1907319341248385024",
+        "is_identity_verified": false,
+        "location": "广州大学外卖驿站站点",
+        "most_recent_tweet_id": "2105638363307061625",
+        "name": "李克强",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1907319341248385024/1789547128",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099413089368375296/A79L-C1K_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1278,
+          "following_count": 111,
+          "like_count": 6656,
+          "listed_count": 1,
+          "media_count": 1,
+          "tweet_count": 1583
+        },
+        "url": "",
+        "username": "tqtfdngjx",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

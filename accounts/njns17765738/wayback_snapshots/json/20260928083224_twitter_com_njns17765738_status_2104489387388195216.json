@@ -1,0 +1,330 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2104338787878805504"
+      ],
+      "media_source_tweet_id": [
+        "2104338891918422427"
+      ]
+    },
+    "author_id": "1560293997884481536",
+    "conversation_id": "2104489387388195216",
+    "created_at": "2026-09-28T08:32:24.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-28T09:32:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2104489387388195216"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2085191963729342464",
+          "start": 3,
+          "username": "harleyravenous"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/mbW3J0Swmc",
+          "end": 46,
+          "expanded_url": "https://x.com/harleyravenous/status/2104338891918422427/video/1",
+          "media_key": "13_2104338787878805504",
+          "start": 23,
+          "url": "https://t.co/mbW3J0Swmc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2104489387388195216",
+    "lang": "und",
+    "media_metadata": [
+      {
+        "media_key": "13_2104338787878805504"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1090
+    },
+    "referenced_tweets": [
+      {
+        "id": "2104338891918422427",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @harleyravenous: gn https://t.co/mbW3J0Swmc"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 23405,
+        "height": 270,
+        "media_key": "13_2104338787878805504",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2104338787878805504/img/E0iPM3vl70xT95Sk.jpg",
+        "public_metrics": {
+          "view_count": 20791
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2104338787878805504/vid/avc1/370x270/3wCUJ7shfRdtEZ--.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2104338787878805504/pl/j2vgdmduQPaFbKyT.m3u8?tag=14&v=cfc"
+          }
+        ],
+        "width": 370
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2104338787878805504"
+          ],
+          "media_source_tweet_id": [
+            "2104338891918422427"
+          ]
+        },
+        "author_id": "1560293997884481536",
+        "conversation_id": "2104489387388195216",
+        "created_at": "2026-09-28T08:32:24.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-28T09:32:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104489387388195216"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2085191963729342464",
+              "start": 3,
+              "username": "harleyravenous"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/mbW3J0Swmc",
+              "end": 46,
+              "expanded_url": "https://x.com/harleyravenous/status/2104338891918422427/video/1",
+              "media_key": "13_2104338787878805504",
+              "start": 23,
+              "url": "https://t.co/mbW3J0Swmc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104489387388195216",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "13_2104338787878805504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1090
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104338891918422427",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @harleyravenous: gn https://t.co/mbW3J0Swmc"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2104338787878805504"
+          ]
+        },
+        "author_id": "2085191963729342464",
+        "conversation_id": "2104338891918422427",
+        "created_at": "2026-09-27T22:34:23.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-27T23:34:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104338891918422427"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mbW3J0Swmc",
+              "end": 26,
+              "expanded_url": "https://x.com/harleyravenous/status/2104338891918422427/video/1",
+              "media_key": "13_2104338787878805504",
+              "start": 3,
+              "url": "https://t.co/mbW3J0Swmc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104338891918422427",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "13_2104338787878805504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 783,
+          "impression_count": 51260,
+          "like_count": 5418,
+          "quote_count": 24,
+          "reply_count": 19,
+          "retweet_count": 1090
+        },
+        "reply_settings": "everyone",
+        "text": "gn https://t.co/mbW3J0Swmc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2104489387388195216",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 836,
+          "following_count": 689,
+          "like_count": 2492,
+          "listed_count": 1,
+          "media_count": 160,
+          "tweet_count": 1414
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-06T02:34:00.000Z",
+        "description": "⚠️MINOR⚠️\n🏳️‍⚧️--MtF - she/they, dont exclusively use they/them on me though\nfurry catgirl\npfp not by me ask for the credits cant add here\nhi @valueniled",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 153,
+                "start": 142,
+                "username": "valueniled"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "harleystrashden.straw.page",
+                "end": 23,
+                "expanded_url": "http://harleystrashden.straw.page",
+                "start": 0,
+                "url": "https://t.co/mBLhxnuoqf"
+              }
+            ]
+          }
+        },
+        "id": "2085191963729342464",
+        "is_identity_verified": false,
+        "location": "https://discord.gg/MmpPKDarA3",
+        "most_recent_tweet_id": "2104464025396384138",
+        "name": "harley zurm",
+        "pinned_tweet_id": "2093011835448344619",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2085191963729342464/1790470181",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104010929327222784/GbTjgTI3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 102,
+          "following_count": 114,
+          "like_count": 2096,
+          "listed_count": 1,
+          "media_count": 303,
+          "tweet_count": 1926
+        },
+        "url": "https://t.co/mBLhxnuoqf",
+        "username": "harleyravenous",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

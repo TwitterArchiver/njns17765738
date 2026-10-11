@@ -1,0 +1,302 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2102910138143182848"
+      ],
+      "media_source_tweet_id": [
+        "2102910175938011283"
+      ]
+    },
+    "author_id": "1560293997884481536",
+    "conversation_id": "2103572754327027737",
+    "created_at": "2026-09-25T19:50:01.000Z",
+    "display_text_range": [
+      0,
+      65
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-25T20:50:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2103572754327027737"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2042045353600401408",
+          "start": 3,
+          "username": "Reireireily"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/aRxr9QPmnZ",
+          "end": 65,
+          "expanded_url": "https://x.com/Reireireily/status/2102910175938011283/video/1",
+          "media_key": "13_2102910138143182848",
+          "start": 42,
+          "url": "https://t.co/aRxr9QPmnZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2103572754327027737",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2102910138143182848"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3380
+    },
+    "referenced_tweets": [
+      {
+        "id": "2102910175938011283",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Reireireily: Not a single visual hole https://t.co/aRxr9QPmnZ"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 20617,
+        "height": 720,
+        "media_key": "13_2102910138143182848",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2102910138143182848/img/fy6JI2p6NCAYPK9W.jpg",
+        "public_metrics": {
+          "view_count": 715980
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2102910138143182848/vid/avc1/360x270/pxPwXf7FNS2tXiTN.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2102910138143182848/vid/avc1/480x360/DLc1OpLZq4aonMDN.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2102910138143182848/vid/avc1/960x720/3g55Ij7q4YvQsms4.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2102910138143182848/pl/5UTDBErQsloDTXZG.m3u8?v=d72"
+          }
+        ],
+        "width": 960
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2102910138143182848"
+          ],
+          "media_source_tweet_id": [
+            "2102910175938011283"
+          ]
+        },
+        "author_id": "1560293997884481536",
+        "conversation_id": "2103572754327027737",
+        "created_at": "2026-09-25T19:50:01.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-25T20:50:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103572754327027737"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2042045353600401408",
+              "start": 3,
+              "username": "Reireireily"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/aRxr9QPmnZ",
+              "end": 65,
+              "expanded_url": "https://x.com/Reireireily/status/2102910175938011283/video/1",
+              "media_key": "13_2102910138143182848",
+              "start": 42,
+              "url": "https://t.co/aRxr9QPmnZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103572754327027737",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2102910138143182848"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3380
+        },
+        "referenced_tweets": [
+          {
+            "id": "2102910175938011283",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Reireireily: Not a single visual hole https://t.co/aRxr9QPmnZ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2102910138143182848"
+          ]
+        },
+        "author_id": "2042045353600401408",
+        "conversation_id": "2102910175938011283",
+        "created_at": "2026-09-23T23:57:10.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-24T00:57:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2102910175938011283"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/aRxr9QPmnZ",
+              "end": 48,
+              "expanded_url": "https://x.com/Reireireily/status/2102910175938011283/video/1",
+              "media_key": "13_2102910138143182848",
+              "start": 25,
+              "url": "https://t.co/aRxr9QPmnZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102910175938011283",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2102910138143182848"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1975,
+          "impression_count": 2023182,
+          "like_count": 26419,
+          "quote_count": 402,
+          "reply_count": 72,
+          "retweet_count": 3380
+        },
+        "reply_settings": "everyone",
+        "text": "Not a single visual hole https://t.co/aRxr9QPmnZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2103572754327027737",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 839,
+          "following_count": 692,
+          "like_count": 2480,
+          "listed_count": 1,
+          "media_count": 160,
+          "tweet_count": 1406
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-09T01:02:27.000Z",
+        "description": "IVE ‖ NMIXX ‖ Ggs\nAespa 09.04 🍋 Stray Kids 09.11 💫\nRei utted 🐹\n07",
+        "id": "2042045353600401408",
+        "is_identity_verified": false,
+        "location": "Going out with the Bang",
+        "most_recent_tweet_id": "2103523940903612515",
+        "name": "Reily saw aespa",
+        "pinned_tweet_id": "2097322443035586904",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2042045353600401408/1785260902",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060043958537875457/LqOHX_OD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 637,
+          "following_count": 368,
+          "like_count": 5015,
+          "listed_count": 4,
+          "media_count": 540,
+          "tweet_count": 674
+        },
+        "url": "",
+        "username": "Reireireily",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

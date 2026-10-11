@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560293997884481536",
+    "conversation_id": "2097594828309532745",
+    "created_at": "2026-09-09T07:55:53.000Z",
+    "display_text_range": [
+      0,
+      69
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-09T08:55:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2097594828309532745"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1941955131903254528",
+          "start": 3,
+          "username": "throwaway060725"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2097594828309532745",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1960
+    },
+    "referenced_tweets": [
+      {
+        "id": "2097152513291989159",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @throwaway060725: How to quit cutting:\nStep 1. Be too tired to cut"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560293997884481536",
+        "conversation_id": "2097594828309532745",
+        "created_at": "2026-09-09T07:55:53.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-09T08:55:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2097594828309532745"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1941955131903254528",
+              "start": 3,
+              "username": "throwaway060725"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2097594828309532745",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1960
+        },
+        "referenced_tweets": [
+          {
+            "id": "2097152513291989159",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @throwaway060725: How to quit cutting:\nStep 1. Be too tired to cut"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1941955131903254528",
+        "conversation_id": "2097152513291989159",
+        "created_at": "2026-09-08T02:38:17.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-08T03:38:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2097152513291989159"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2097152513291989159",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 120,
+          "impression_count": 37142,
+          "like_count": 6582,
+          "quote_count": 91,
+          "reply_count": 37,
+          "retweet_count": 1960
+        },
+        "reply_settings": "everyone",
+        "text": "How to quit cutting:\nStep 1. Be too tired to cut"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2097594828309532745",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 749,
+          "following_count": 614,
+          "like_count": 2257,
+          "listed_count": 1,
+          "media_count": 163,
+          "tweet_count": 1261
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-06T20:19:21.000Z",
+        "description": "shedtwt\nI AM NOT A MINOR\nI do not encourage self harm. I think it is evil, but I still have complicated thoughts and feelings about it.",
+        "id": "1941955131903254528",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2097518901647098261",
+        "name": "VillageExplorer",
+        "pinned_tweet_id": "2066566923416973359",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1941955131903254528/1781543546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1941955222454054912/VgmSUkm0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 31,
+          "following_count": 44,
+          "like_count": 10192,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 306
+        },
+        "url": "",
+        "username": "throwaway060725",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

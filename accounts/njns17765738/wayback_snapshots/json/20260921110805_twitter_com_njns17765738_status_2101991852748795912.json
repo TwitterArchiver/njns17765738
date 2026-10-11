@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560293997884481536",
+    "conversation_id": "2101991852748795912",
+    "created_at": "2026-09-21T11:08:05.000Z",
+    "display_text_range": [
+      0,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-21T12:08:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2101991852748795912"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1049473684635697153",
+          "start": 3,
+          "username": "nanjingniitayo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2101991852748795912",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2051
+    },
+    "referenced_tweets": [
+      {
+        "id": "2101642963529113956",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @nanjingniitayo: 煙草を吸いながら京劇の身振りするレスリー・チャン、本当に色気がやばくて息が止まりそう。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560293997884481536",
+        "conversation_id": "2101991852748795912",
+        "created_at": "2026-09-21T11:08:05.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-21T12:08:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2101991852748795912"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1049473684635697153",
+              "start": 3,
+              "username": "nanjingniitayo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2101991852748795912",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2051
+        },
+        "referenced_tweets": [
+          {
+            "id": "2101642963529113956",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @nanjingniitayo: 煙草を吸いながら京劇の身振りするレスリー・チャン、本当に色気がやばくて息が止まりそう。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1049473684635697153",
+        "conversation_id": "2101642963529113956",
+        "created_at": "2026-09-20T12:01:43.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-20T13:01:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2101642963529113956"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/gun0306306/sta…",
+              "end": 67,
+              "expanded_url": "https://twitter.com/gun0306306/status/2100866297349517803",
+              "start": 44,
+              "url": "https://t.co/OtgLPKttds"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2101642963529113956",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4451,
+          "impression_count": 1885048,
+          "like_count": 19963,
+          "quote_count": 64,
+          "reply_count": 25,
+          "retweet_count": 2052
+        },
+        "referenced_tweets": [
+          {
+            "id": "2100866297349517803",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "煙草を吸いながら京劇の身振りするレスリー・チャン、本当に色気がやばくて息が止まりそう。 https://t.co/OtgLPKttds"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2101991852748795912",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 837,
+          "following_count": 690,
+          "like_count": 2432,
+          "listed_count": 1,
+          "media_count": 162,
+          "tweet_count": 1389
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-10-09T01:36:39.000Z",
+        "description": "昔南京に留学していただけ。もう一度中国大陸に住む日を待ちわびて労働し本を読み街を歩き回るOLの趣味アカウント。南京とアジアとイスラム圏を愛しています。あんまりつぶやきません。",
+        "id": "1049473684635697153",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2101642963529113956",
+        "name": "昔南京にいた女",
+        "pinned_tweet_id": "1398566487141404672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1049473684635697153/1693466318",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1185929998202310656/ZNz0-WFQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7915,
+          "following_count": 352,
+          "like_count": 28882,
+          "listed_count": 93,
+          "media_count": 806,
+          "tweet_count": 4517
+        },
+        "url": "",
+        "username": "nanjingniitayo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560293997884481536",
+    "conversation_id": "2103540276728144155",
+    "created_at": "2026-09-25T17:40:58.000Z",
+    "display_text_range": [
+      0,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-25T18:40:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2103540276728144155"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/guZX666/status…",
+          "end": 35,
+          "expanded_url": "https://twitter.com/guZX666/status/2103454949237801202",
+          "start": 12,
+          "url": "https://t.co/jBuuOWvVDE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2103540276728144155",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2103454949237801202",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "迷你狗又闹麻了垃圾迷你 https://t.co/jBuuOWvVDE"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 15121,
+        "height": 1280,
+        "media_key": "13_2103454920192200704",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2103454920192200704/img/bNoCqHAOP4--gHZw.jpg",
+        "public_metrics": {
+          "view_count": 6343
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2103454920192200704/vid/avc1/320x580/aJeLYoXvI_U8Yb05.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2103454920192200704/vid/avc1/480x872/RNGPCjgDQW4wBFbU.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2103454920192200704/vid/avc1/704x1280/FSosPNYCXPGBAsZq.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2103454920192200704/pl/_WRuw98icAzNuzr5.m3u8?v=cb1"
+          }
+        ],
+        "width": 704
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560293997884481536",
+        "conversation_id": "2103540276728144155",
+        "created_at": "2026-09-25T17:40:58.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-25T18:40:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2103540276728144155"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/guZX666/status…",
+              "end": 35,
+              "expanded_url": "https://twitter.com/guZX666/status/2103454949237801202",
+              "start": 12,
+              "url": "https://t.co/jBuuOWvVDE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103540276728144155",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103454949237801202",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "迷你狗又闹麻了垃圾迷你 https://t.co/jBuuOWvVDE"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2103454920192200704"
+          ]
+        },
+        "author_id": "2082449749853282304",
+        "conversation_id": "2103454949237801202",
+        "created_at": "2026-09-25T12:01:54.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-25T13:01:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2103454949237801202"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/KheBpJnSuz",
+              "end": 36,
+              "expanded_url": "https://x.com/guZX666/status/2103454949237801202/video/1",
+              "media_key": "13_2103454920192200704",
+              "start": 13,
+              "url": "https://t.co/KheBpJnSuz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103454949237801202",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2103454920192200704"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 30,
+          "impression_count": 12359,
+          "like_count": 152,
+          "quote_count": 0,
+          "reply_count": 10,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "常凯申评价迷你世界并演讲 https://t.co/KheBpJnSuz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2103540276728144155",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 839,
+          "following_count": 692,
+          "like_count": 2467,
+          "listed_count": 1,
+          "media_count": 160,
+          "tweet_count": 1402
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-29T12:55:50.000Z",
+        "description": "迷你世界牛逼😡😡",
+        "id": "2082449749853282304",
+        "is_identity_verified": false,
+        "location": "深圳市迷你玩科技有限公司",
+        "most_recent_tweet_id": "2103454949237801202",
+        "name": "小古没烦恼",
+        "pinned_tweet_id": "2099283841123012900",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2082449749853282304/1790300721",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103298228896854016/Hp8_B6tK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 286,
+          "following_count": 89,
+          "like_count": 289,
+          "listed_count": 1,
+          "media_count": 29,
+          "tweet_count": 81
+        },
+        "url": "",
+        "username": "guZX666",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

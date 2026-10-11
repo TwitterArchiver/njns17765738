@@ -1,0 +1,250 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560293997884481536",
+    "conversation_id": "2096322428331073691",
+    "created_at": "2026-09-06T00:24:10.000Z",
+    "display_text_range": [
+      11,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-06T01:24:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2096393987922039266"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2015445302992617473",
+          "start": 0,
+          "username": "ZAa_gu_zi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2096393987922039266",
+    "in_reply_to_user_id": "2015445302992617473",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2096368553243132272",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ZAa_gu_zi 战锤40k暗潮"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560293997884481536",
+        "conversation_id": "2096322428331073691",
+        "created_at": "2026-09-06T00:24:10.000Z",
+        "display_text_range": [
+          11,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-06T01:24:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2096393987922039266"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2015445302992617473",
+              "start": 0,
+              "username": "ZAa_gu_zi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2096393987922039266",
+        "in_reply_to_user_id": "2015445302992617473",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2096368553243132272",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ZAa_gu_zi 战锤40k暗潮"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2015445302992617473",
+        "conversation_id": "2096322428331073691",
+        "created_at": "2026-09-05T22:43:06.000Z",
+        "display_text_range": [
+          14,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-05T23:43:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2096368553243132272"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1560293997884481536",
+              "start": 0,
+              "username": "njns17765738"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2096368553243132272",
+        "in_reply_to_user_id": "1560293997884481536",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2096322428331073691",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@njns17765738 什么游戏"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2096393987922039266",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 752,
+          "following_count": 613,
+          "like_count": 2248,
+          "listed_count": 1,
+          "media_count": 163,
+          "tweet_count": 1256
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-25T15:23:13.000Z",
+        "description": "喜欢喝酒但并不抽烟！(´-ω-`)｜我会尽量互关的！！｜爱好是玩游戏和看漫画，目前只有这两个！| ig：zaa93191 | https://t.co/GUgRKSGf93",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zaa93191",
+                "end": 86,
+                "expanded_url": "https://ngl.link/zaa93191",
+                "start": 63,
+                "url": "https://t.co/GUgRKSGf93"
+              }
+            ]
+          }
+        },
+        "id": "2015445302992617473",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2096370063725174885",
+        "name": "Z Aa",
+        "pinned_tweet_id": "2060576153065459965",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2015445302992617473/1780127475",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2083996705088024576/A0Ai4bN1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 23,
+          "following_count": 326,
+          "like_count": 815,
+          "listed_count": 0,
+          "media_count": 33,
+          "tweet_count": 536
+        },
+        "url": "",
+        "username": "ZAa_gu_zi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

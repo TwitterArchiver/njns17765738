@@ -1,0 +1,320 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2102258450415718400"
+      ],
+      "media_source_tweet_id": [
+        "2102258459785781490"
+      ]
+    },
+    "author_id": "1560293997884481536",
+    "conversation_id": "2102324494216184275",
+    "created_at": "2026-09-22T09:09:53.000Z",
+    "display_text_range": [
+      0,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-22T10:09:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2102324494216184275"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2092788164234821632",
+          "start": 3,
+          "username": "Yuki1161_IC26"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/JhwXw6KsZp",
+          "end": 49,
+          "expanded_url": "https://x.com/Yuki1161_IC26/status/2102258459785781490/photo/1",
+          "media_key": "3_2102258450415718400",
+          "start": 26,
+          "url": "https://t.co/JhwXw6KsZp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2102324494216184275",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2102258450415718400"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 21
+    },
+    "referenced_tweets": [
+      {
+        "id": "2102258459785781490",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Yuki1161_IC26: 我笑的好崩溃 https://t.co/JhwXw6KsZp"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1614,
+        "media_key": "3_2102258450415718400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSy47CMXkAAmpY6.jpg",
+        "width": 1045
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2102258450415718400"
+          ],
+          "media_source_tweet_id": [
+            "2102258459785781490"
+          ]
+        },
+        "author_id": "1560293997884481536",
+        "conversation_id": "2102324494216184275",
+        "created_at": "2026-09-22T09:09:53.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-22T10:09:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2102324494216184275"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2092788164234821632",
+              "start": 3,
+              "username": "Yuki1161_IC26"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/JhwXw6KsZp",
+              "end": 49,
+              "expanded_url": "https://x.com/Yuki1161_IC26/status/2102258459785781490/photo/1",
+              "media_key": "3_2102258450415718400",
+              "start": 26,
+              "url": "https://t.co/JhwXw6KsZp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102324494216184275",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2102258450415718400"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 21
+        },
+        "referenced_tweets": [
+          {
+            "id": "2102258459785781490",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Yuki1161_IC26: 我笑的好崩溃 https://t.co/JhwXw6KsZp"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2102258450415718400"
+          ]
+        },
+        "author_id": "2092788164234821632",
+        "conversation_id": "2102258459785781490",
+        "created_at": "2026-09-22T04:47:29.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-22T05:47:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2102258459785781490"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JhwXw6KsZp",
+              "end": 30,
+              "expanded_url": "https://x.com/Yuki1161_IC26/status/2102258459785781490/photo/1",
+              "media_key": "3_2102258450415718400",
+              "start": 7,
+              "url": "https://t.co/JhwXw6KsZp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102258459785781490",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2102258450415718400"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 41,
+          "impression_count": 32535,
+          "like_count": 449,
+          "quote_count": 1,
+          "reply_count": 30,
+          "retweet_count": 21
+        },
+        "reply_settings": "everyone",
+        "text": "我笑的好崩溃 https://t.co/JhwXw6KsZp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2102324494216184275",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 839,
+          "following_count": 690,
+          "like_count": 2445,
+          "listed_count": 1,
+          "media_count": 159,
+          "tweet_count": 1387
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-27T01:37:48.000Z",
+        "description": "🚪8.9/6.4 用于给习主席买包子吃/六世\n一具白骨晒太阳 在某种药物铺满的地毯上\n早已逝去之人 早已宽恕之罪\n属于我的姐姐@Cecey33 ⁺共号\n直fo喜歡的人/喜欢🐱/逃生仓 @Yuki3Mepcpy",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 71,
+                "start": 63,
+                "username": "Cecey33"
+              },
+              {
+                "end": 104,
+                "start": 92,
+                "username": "Yuki3Mepcpy"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuki3mepcpy",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuki3mepcpy",
+                "start": 0,
+                "url": "https://t.co/d3QOTu2Gty"
+              }
+            ]
+          }
+        },
+        "id": "2092788164234821632",
+        "is_identity_verified": false,
+        "location": "衫之宮區 北校 C棟天台",
+        "most_recent_tweet_id": "2102304544508014964",
+        "name": "岐#心宿二",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2092788164234821632/1788035697",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096464883303010304/XZtwCCUx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 311,
+          "following_count": 349,
+          "like_count": 1206,
+          "listed_count": 0,
+          "media_count": 116,
+          "tweet_count": 1129
+        },
+        "url": "https://t.co/d3QOTu2Gty",
+        "username": "Yuki1161_IC26",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

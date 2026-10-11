@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560293997884481536",
+    "conversation_id": "2100811499832787280",
+    "created_at": "2026-09-18T04:57:47.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-18T05:57:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2100811499832787280"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Goumier45/stat…",
+          "end": 33,
+          "expanded_url": "https://twitter.com/Goumier45/status/2100220881306013863",
+          "start": 10,
+          "url": "https://t.co/djlGZQ8UYm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2100811499832787280",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2100220881306013863",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我笑的好他妈难受啊 https://t.co/djlGZQ8UYm"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 5233,
+        "height": 1280,
+        "media_key": "13_2100220868488298496",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2100220868488298496/img/XTDeL3kHGEAA9i8Z.jpg",
+        "public_metrics": {
+          "view_count": 122731
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2100220868488298496/vid/avc1/320x710/fPegFEYucD2N8lVn.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2100220868488298496/vid/avc1/480x1066/e5HFLHn4ta1fPMaq.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2100220868488298496/vid/avc1/576x1280/aHvKN6PpFN0MMuQB.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2100220868488298496/pl/uDbnJJHt_lF5HSSZ.m3u8"
+          }
+        ],
+        "width": 576
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560293997884481536",
+        "conversation_id": "2100811499832787280",
+        "created_at": "2026-09-18T04:57:47.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-18T05:57:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2100811499832787280"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Goumier45/stat…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/Goumier45/status/2100220881306013863",
+              "start": 10,
+              "url": "https://t.co/djlGZQ8UYm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2100811499832787280",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2100220881306013863",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我笑的好他妈难受啊 https://t.co/djlGZQ8UYm"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2100220868488298496"
+          ]
+        },
+        "author_id": "2038522500452122624",
+        "conversation_id": "2100220881306013863",
+        "created_at": "2026-09-16T13:50:52.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-16T14:50:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2100220881306013863"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/txZxAZpvr3",
+              "end": 30,
+              "expanded_url": "https://x.com/Goumier45/status/2100220881306013863/video/1",
+              "media_key": "13_2100220868488298496",
+              "start": 7,
+              "url": "https://t.co/txZxAZpvr3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2100220881306013863",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2100220868488298496"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 220,
+          "impression_count": 286540,
+          "like_count": 4245,
+          "quote_count": 19,
+          "reply_count": 161,
+          "retweet_count": 190
+        },
+        "reply_settings": "everyone",
+        "text": "我笑的快炸了 https://t.co/txZxAZpvr3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2100811499832787280",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 808,
+          "following_count": 666,
+          "like_count": 2392,
+          "listed_count": 1,
+          "media_count": 165,
+          "tweet_count": 1349
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-30T07:44:34.000Z",
+        "description": "三桥渡全肯定\n19｜分享听乙女抓日常｜此账号什么都发话很多｜只回关同坑欢迎互关｜纯代入党｜翻译器使用者｜无声关注抱歉",
+        "id": "2038522500452122624",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2100809128906310034",
+        "name": "杏",
+        "pinned_tweet_id": "2097962653025194364",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2038522500452122624/1787662551",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100052367685324800/LtI9lkU-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 184,
+          "following_count": 105,
+          "like_count": 1844,
+          "listed_count": 0,
+          "media_count": 193,
+          "tweet_count": 2097
+        },
+        "url": "",
+        "username": "Goumier45",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,338 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560293997884481536",
+    "conversation_id": "2103642597826941090",
+    "created_at": "2026-09-26T00:27:33.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-26T01:27:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2103642597826941090"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Darktide40K/st…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/Darktide40K/status/2101370722211770840",
+          "start": 5,
+          "url": "https://t.co/1vzjy4s1Qh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2103642597826941090",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2101370722211770840",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "早该出了 https://t.co/1vzjy4s1Qh"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2025,
+        "media_key": "3_2101370710190931968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSmRhwJXQAAPWN3.jpg",
+        "width": 3836
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560293997884481536",
+        "conversation_id": "2103642597826941090",
+        "created_at": "2026-09-26T00:27:33.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-26T01:27:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2103642597826941090"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Darktide40K/st…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/Darktide40K/status/2101370722211770840",
+              "start": 5,
+              "url": "https://t.co/1vzjy4s1Qh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103642597826941090",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2101370722211770840",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "早该出了 https://t.co/1vzjy4s1Qh"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2101370710190931968"
+          ]
+        },
+        "author_id": "1278307423778979846",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1534983244998844416",
+              "name": "Warhammer 40,000"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1534983244998844416",
+              "name": "Warhammer 40,000"
+            }
+          }
+        ],
+        "conversation_id": "2101370722211770840",
+        "created_at": "2026-09-19T17:59:56.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-19T18:59:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2101370722211770840"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Mt74MmfLag",
+              "end": 62,
+              "expanded_url": "https://x.com/Darktide40K/status/2101370722211770840/photo/1",
+              "media_key": "3_2101370710190931968",
+              "start": 39,
+              "url": "https://t.co/Mt74MmfLag"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2101370722211770840",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2101370710190931968"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 415,
+          "impression_count": 164287,
+          "like_count": 6200,
+          "quote_count": 25,
+          "reply_count": 65,
+          "retweet_count": 315
+        },
+        "reply_settings": "everyone",
+        "text": "The Prophet of Decay bids you welcome. https://t.co/Mt74MmfLag"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2103642597826941090",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 839,
+          "following_count": 692,
+          "like_count": 2481,
+          "listed_count": 1,
+          "media_count": 160,
+          "tweet_count": 1407
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-07-01T12:40:26.000Z",
+        "description": "4-player co-op action game set in the #WARHAMMER40K \nUniverse, by @Fatsharkgames.\n\nNew Free Update Coming Sep 29\nhttps://t.co/zEUXbobIwc",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 51,
+                "start": 38,
+                "tag": "WARHAMMER40K"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 80,
+                "start": 66,
+                "username": "Fatsharkgames"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "fatshark.games/mpcm4r",
+                "end": 136,
+                "expanded_url": "https://fatshark.games/mpcm4r",
+                "start": 113,
+                "url": "https://t.co/zEUXbobIwc"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "fatshark.games/All-Platforms",
+                "end": 23,
+                "expanded_url": "https://fatshark.games/All-Platforms",
+                "start": 0,
+                "url": "https://t.co/ziQ3Ob9xnr"
+              }
+            ]
+          }
+        },
+        "id": "1278307423778979846",
+        "is_identity_verified": false,
+        "location": "Tertium",
+        "most_recent_tweet_id": "2103545000881508412",
+        "name": "Warhammer 40K: Darktide",
+        "pinned_tweet_id": "2099906648500306225",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1278307423778979846/1789492394",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094759970843611136/DYohR3QC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 113894,
+          "following_count": 43,
+          "like_count": 419,
+          "listed_count": 158,
+          "media_count": 693,
+          "tweet_count": 1046
+        },
+        "url": "https://t.co/ziQ3Ob9xnr",
+        "username": "Darktide40K",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

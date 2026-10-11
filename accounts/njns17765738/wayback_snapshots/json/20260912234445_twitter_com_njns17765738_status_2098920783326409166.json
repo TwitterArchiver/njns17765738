@@ -1,0 +1,332 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2098801567290011648"
+      ],
+      "media_source_tweet_id": [
+        "2098802213284122678"
+      ]
+    },
+    "author_id": "1560293997884481536",
+    "conversation_id": "2098920783326409166",
+    "created_at": "2026-09-12T23:44:45.000Z",
+    "display_text_range": [
+      0,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-13T00:44:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2098920783326409166"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 30,
+          "start": 26,
+          "tag": "異形頭"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 12,
+          "id": "988454229088989184",
+          "start": 3,
+          "username": "kano_dsy"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/LCtDHucLHj",
+          "end": 54,
+          "expanded_url": "https://x.com/kano_dsy/status/2098802213284122678/photo/1",
+          "media_key": "3_2098801567290011648",
+          "start": 31,
+          "url": "https://t.co/LCtDHucLHj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2098920783326409166",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2098801567290011648"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 49
+    },
+    "referenced_tweets": [
+      {
+        "id": "2098802213284122678",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kano_dsy: いろんな異形頭の方々\n\n#異形頭 https://t.co/LCtDHucLHj"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3840,
+        "media_key": "3_2098801567290011648",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSBw59BasAA11Of.jpg",
+        "width": 2160
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2098801567290011648"
+          ],
+          "media_source_tweet_id": [
+            "2098802213284122678"
+          ]
+        },
+        "author_id": "1560293997884481536",
+        "conversation_id": "2098920783326409166",
+        "created_at": "2026-09-12T23:44:45.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-13T00:44:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2098920783326409166"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 30,
+              "start": 26,
+              "tag": "異形頭"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 12,
+              "id": "988454229088989184",
+              "start": 3,
+              "username": "kano_dsy"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/LCtDHucLHj",
+              "end": 54,
+              "expanded_url": "https://x.com/kano_dsy/status/2098802213284122678/photo/1",
+              "media_key": "3_2098801567290011648",
+              "start": 31,
+              "url": "https://t.co/LCtDHucLHj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2098920783326409166",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2098801567290011648"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 49
+        },
+        "referenced_tweets": [
+          {
+            "id": "2098802213284122678",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kano_dsy: いろんな異形頭の方々\n\n#異形頭 https://t.co/LCtDHucLHj"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2098801567290011648"
+          ]
+        },
+        "author_id": "988454229088989184",
+        "conversation_id": "2098802213284122678",
+        "created_at": "2026-09-12T15:53:36.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-12T16:53:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2098802213284122678"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 16,
+              "start": 12,
+              "tag": "異形頭"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/LCtDHucLHj",
+              "end": 40,
+              "expanded_url": "https://x.com/kano_dsy/status/2098802213284122678/photo/1",
+              "media_key": "3_2098801567290011648",
+              "start": 17,
+              "url": "https://t.co/LCtDHucLHj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2098802213284122678",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2098801567290011648"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 35,
+          "impression_count": 3510,
+          "like_count": 287,
+          "quote_count": 2,
+          "reply_count": 2,
+          "retweet_count": 49
+        },
+        "reply_settings": "everyone",
+        "text": "いろんな異形頭の方々\n\n#異形頭 https://t.co/LCtDHucLHj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2098920783326409166",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 749,
+          "following_count": 618,
+          "like_count": 2330,
+          "listed_count": 1,
+          "media_count": 162,
+          "tweet_count": 1283
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-04-23T16:27:07.000Z",
+        "description": "👁️⚙️どうぞごゆっくり。FAﾀｸﾞ #歯車眼頭\n\nｱｲｺﾝ→おにぎりの具さま(@Robloxstudio_Gu)",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 24,
+                "start": 19,
+                "tag": "歯車眼頭"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 56,
+                "start": 40,
+                "username": "Robloxstudio_Gu"
+              }
+            ]
+          }
+        },
+        "id": "988454229088989184",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2098808276125442442",
+        "name": "ｶﾉ",
+        "pinned_tweet_id": "2018292737498615834",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/988454229088989184/1777651814",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059981490860269568/8Gut1Mqi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4245,
+          "following_count": 312,
+          "like_count": 17256,
+          "listed_count": 11,
+          "media_count": 757,
+          "tweet_count": 8099
+        },
+        "url": "",
+        "username": "kano_dsy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
