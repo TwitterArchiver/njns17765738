@@ -1,0 +1,388 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2115417102760968193"
+      ],
+      "media_source_tweet_id": [
+        "2115417797602034110"
+      ]
+    },
+    "author_id": "1560293997884481536",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2115698156239483110",
+    "created_at": "2026-10-29T06:52:02.000Z",
+    "display_text_range": [
+      0,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T07:52:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115698156239483110"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1041214578074431488",
+          "start": 3,
+          "username": "Nitsuke_Plague"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/xF94vxbbu6",
+          "end": 58,
+          "expanded_url": "https://x.com/Nitsuke_Plague/status/2115417797602034110/video/1",
+          "media_key": "13_2115417102760968193",
+          "start": 35,
+          "url": "https://t.co/xF94vxbbu6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115698156239483110",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2115417102760968193"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 61
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115417797602034110",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Nitsuke_Plague: ペスト医師に顎クイされる動画 https://t.co/xF94vxbbu6"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 9166,
+        "height": 1920,
+        "media_key": "13_2115417102760968193",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2115417102760968193/img/JfE30iPnhFtsoJ-Y.jpg",
+        "public_metrics": {
+          "view_count": 2658
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115417102760968193/vid/avc1/720x1280/4JPhueNdEHNlltem.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115417102760968193/vid/avc1/480x852/d7BEQWCR0pyGo1wX.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115417102760968193/vid/avc1/320x568/9rVPdNKL_g13JMB6.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115417102760968193/vid/avc1/1080x1920/EGW8-ZoLezqm_SUB.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2115417102760968193/pl/D1u01Ti8Q6if3njO.m3u8"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2115417102760968193"
+          ],
+          "media_source_tweet_id": [
+            "2115417797602034110"
+          ]
+        },
+        "author_id": "1560293997884481536",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2115698156239483110",
+        "created_at": "2026-10-29T06:52:02.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T07:52:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115698156239483110"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1041214578074431488",
+              "start": 3,
+              "username": "Nitsuke_Plague"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/xF94vxbbu6",
+              "end": 58,
+              "expanded_url": "https://x.com/Nitsuke_Plague/status/2115417797602034110/video/1",
+              "media_key": "13_2115417102760968193",
+              "start": 35,
+              "url": "https://t.co/xF94vxbbu6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115698156239483110",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2115417102760968193"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 61
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115417797602034110",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Nitsuke_Plague: ペスト医師に顎クイされる動画 https://t.co/xF94vxbbu6"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2115417102760968193"
+          ]
+        },
+        "author_id": "1041214578074431488",
+        "conversation_id": "2115417797602034110",
+        "created_at": "2026-10-28T12:18:00.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T13:18:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115417797602034110"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/xF94vxbbu6",
+              "end": 38,
+              "expanded_url": "https://x.com/Nitsuke_Plague/status/2115417797602034110/video/1",
+              "media_key": "13_2115417102760968193",
+              "start": 15,
+              "url": "https://t.co/xF94vxbbu6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115417797602034110",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2115417102760968193"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 77,
+          "impression_count": 8302,
+          "like_count": 647,
+          "quote_count": 5,
+          "reply_count": 2,
+          "retweet_count": 61
+        },
+        "reply_settings": "everyone",
+        "text": "ペスト医師に顎クイされる動画 https://t.co/xF94vxbbu6"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2115698156239483110",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 829,
+          "following_count": 699,
+          "like_count": 2669,
+          "listed_count": 1,
+          "media_count": 166,
+          "tweet_count": 1472
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-09-16T06:37:55.000Z",
+        "description": "Fan Art : #NitsukeArt\nSecond Account : @Nitsuke_Sub\n\nRegarding the use of Nitsuke's images : \nhttps://t.co/pgB2I7CM5q",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 21,
+                "start": 10,
+                "tag": "NitsukeArt"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 51,
+                "start": 39,
+                "username": "Nitsuke_Sub"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "twitter.com/Nitsuke_Plague…",
+                "end": 117,
+                "expanded_url": "https://twitter.com/Nitsuke_Plague/status/1354012074775441408",
+                "start": 94,
+                "url": "https://t.co/pgB2I7CM5q"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "patreon.com/nitsuke",
+                "end": 23,
+                "expanded_url": "http://patreon.com/nitsuke",
+                "start": 0,
+                "url": "https://t.co/PzSUoLYiKP"
+              }
+            ]
+          }
+        },
+        "id": "1041214578074431488",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115417799816572935",
+        "name": "煮付 Nitsuke / ペストマスクとスーツ",
+        "pinned_tweet_id": "1972656347587154147",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1041214578074431488/1638276573",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1050783900375572486/n_MRywDC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 78590,
+          "following_count": 4645,
+          "like_count": 6068,
+          "listed_count": 299,
+          "media_count": 2731,
+          "tweet_count": 8995
+        },
+        "url": "https://t.co/PzSUoLYiKP",
+        "username": "Nitsuke_Plague",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,476 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123129094715932672"
+      ],
+      "media_source_tweet_id": [
+        "2123129112315195785"
+      ]
+    },
+    "author_id": "1560293997884481536",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1534983244998844416",
+          "name": "Warhammer 40,000"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1534983244998844416",
+          "name": "Warhammer 40,000"
+        }
+      }
+    ],
+    "conversation_id": "2123164032962338888",
+    "created_at": "2026-11-18T21:18:46.000Z",
+    "display_text_range": [
+      0,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T22:18:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123164032962338888"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1278307423778979846",
+          "start": 3,
+          "username": "Darktide40K"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/rJi72uFD2S",
+          "end": 66,
+          "expanded_url": "https://x.com/Darktide40K/status/2123129112315195785/photo/1",
+          "media_key": "3_2123129094715932672",
+          "start": 43,
+          "url": "https://t.co/rJi72uFD2S"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123164032962338888",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2123129094715932672"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 120
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123129112315195785",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Darktide40K: Blessed are the faithful. https://t.co/rJi72uFD2S"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2123129094715932672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXbeqa7XAAAr3Du.jpg",
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123129094715932672"
+          ],
+          "media_source_tweet_id": [
+            "2123129112315195785"
+          ]
+        },
+        "author_id": "1560293997884481536",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1534983244998844416",
+              "name": "Warhammer 40,000"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1534983244998844416",
+              "name": "Warhammer 40,000"
+            }
+          }
+        ],
+        "conversation_id": "2123164032962338888",
+        "created_at": "2026-11-18T21:18:46.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T22:18:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123164032962338888"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1278307423778979846",
+              "start": 3,
+              "username": "Darktide40K"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rJi72uFD2S",
+              "end": 66,
+              "expanded_url": "https://x.com/Darktide40K/status/2123129112315195785/photo/1",
+              "media_key": "3_2123129094715932672",
+              "start": 43,
+              "url": "https://t.co/rJi72uFD2S"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123164032962338888",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2123129094715932672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 120
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123129112315195785",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Darktide40K: Blessed are the faithful. https://t.co/rJi72uFD2S"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123129094715932672"
+          ]
+        },
+        "author_id": "1278307423778979846",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1534983244998844416",
+              "name": "Warhammer 40,000"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1534983244998844416",
+              "name": "Warhammer 40,000"
+            }
+          }
+        ],
+        "conversation_id": "2123129112315195785",
+        "created_at": "2026-11-18T19:00:00.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T20:00:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123129112315195785"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rJi72uFD2S",
+              "end": 49,
+              "expanded_url": "https://x.com/Darktide40K/status/2123129112315195785/photo/1",
+              "media_key": "3_2123129094715932672",
+              "start": 26,
+              "url": "https://t.co/rJi72uFD2S"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123129112315195785",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2123129094715932672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 73,
+          "impression_count": 11191,
+          "like_count": 1459,
+          "quote_count": 1,
+          "reply_count": 9,
+          "retweet_count": 120
+        },
+        "reply_settings": "everyone",
+        "text": "Blessed are the faithful. https://t.co/rJi72uFD2S"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2123164032962338888",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 967,
+          "following_count": 781,
+          "like_count": 2742,
+          "listed_count": 1,
+          "media_count": 168,
+          "tweet_count": 1525
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-07-01T12:40:26.000Z",
+        "description": "4-player co-op action game set in the #WARHAMMER40K \nUniverse, by @Fatsharkgames.\n\nNew Free Update Depths of the Damned Out now!\nhttps://t.co/zEUXbobIwc",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 51,
+                "start": 38,
+                "tag": "WARHAMMER40K"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 80,
+                "start": 66,
+                "username": "Fatsharkgames"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "fatshark.games/mpcm4r",
+                "end": 152,
+                "expanded_url": "https://fatshark.games/mpcm4r",
+                "start": 129,
+                "url": "https://t.co/zEUXbobIwc"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "fatshark.games/All-Platforms",
+                "end": 23,
+                "expanded_url": "https://fatshark.games/All-Platforms",
+                "start": 0,
+                "url": "https://t.co/ziQ3Ob9xnr"
+              }
+            ]
+          }
+        },
+        "id": "1278307423778979846",
+        "is_identity_verified": false,
+        "location": "Tertium",
+        "most_recent_tweet_id": "2123129134301790531",
+        "name": "Warhammer 40K: Darktide",
+        "pinned_tweet_id": "2120924585658884296",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1278307423778979846/1794504020",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120934537219715072/95ybR-Sa_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 114685,
+          "following_count": 43,
+          "like_count": 419,
+          "listed_count": 155,
+          "media_count": 721,
+          "tweet_count": 1087
+        },
+        "url": "https://t.co/ziQ3Ob9xnr",
+        "username": "Darktide40K",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

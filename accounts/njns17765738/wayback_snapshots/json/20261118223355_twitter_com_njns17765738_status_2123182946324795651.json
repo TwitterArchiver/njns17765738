@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560293997884481536",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "description": "Wellness & Health",
+          "id": "903303816698671104",
+          "name": "Wellness and health"
+        }
+      }
+    ],
+    "conversation_id": "2122923199876989394",
+    "created_at": "2026-11-18T22:33:55.000Z",
+    "display_text_range": [
+      14,
+      97
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T23:33:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123182946324795651"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2079918752708345856",
+          "start": 0,
+          "username": "Yesterdaysut"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123182946324795651",
+    "in_reply_to_user_id": "2079918752708345856",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122923199876989394",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yesterdaysut 教育：红色高棉\n法律：伊斯兰国\n经济：红色高棉\n安全：海地\n军队：朝鲜\n健康：苏丹\nLGBT 权利：也门\n基础设施：刚果金\n外交政策：朝鲜\n移民：朝鲜\n政治制度：朝鲜"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560293997884481536",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Wellness & Health",
+              "id": "903303816698671104",
+              "name": "Wellness and health"
+            }
+          }
+        ],
+        "conversation_id": "2122923199876989394",
+        "created_at": "2026-11-18T22:33:55.000Z",
+        "display_text_range": [
+          14,
+          97
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T23:33:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123182946324795651"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2079918752708345856",
+              "start": 0,
+              "username": "Yesterdaysut"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123182946324795651",
+        "in_reply_to_user_id": "2079918752708345856",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122923199876989394",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yesterdaysut 教育：红色高棉\n法律：伊斯兰国\n经济：红色高棉\n安全：海地\n军队：朝鲜\n健康：苏丹\nLGBT 权利：也门\n基础设施：刚果金\n外交政策：朝鲜\n移民：朝鲜\n政治制度：朝鲜"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2079918752708345856",
+        "conversation_id": "2122923199876989394",
+        "created_at": "2026-11-18T05:21:47.000Z",
+        "display_text_range": [
+          0,
+          154
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T06:21:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122923199876989394"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122923199876989394",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2632,
+          "impression_count": 1192596,
+          "like_count": 32510,
+          "quote_count": 575,
+          "reply_count": 1024,
+          "retweet_count": 2551
+        },
+        "reply_settings": "everyone",
+        "text": "我的理想国家：\n\n经济：🇻🇪 委内瑞拉\n医疗：🇺🇸 美国\n工作制度：🇯🇵 日本\n互联网：🇰🇵 朝鲜\n房价：🇭🇰 中国香港\n公共交通：🇺🇸 美国\n道路交通：🇮🇳 印度\n天气：🇬🇧 英国\n物价：🇨🇭 瑞士\n行政效率：🇩🇪 德国\n海滩：🇲🇳 蒙古\n滑雪场：🇸🇬 新加坡\n夜生活：🇻🇦 梵蒂冈\n通货膨胀：🇦🇷 阿根廷"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2123182946324795651",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 969,
+          "following_count": 782,
+          "like_count": 2757,
+          "listed_count": 1,
+          "media_count": 168,
+          "tweet_count": 1528
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-22T13:19:09.000Z",
+        "description": "我叫奶蛙，当你看到这句话的时候，我已经爆仓了",
+        "id": "2079918752708345856",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123120026110857489",
+        "name": "我是奶蛙",
+        "pinned_tweet_id": "2122993223450894654",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2079918752708345856/1790789063",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106417482290327552/sy-V19kS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8369,
+          "following_count": 7362,
+          "like_count": 24533,
+          "listed_count": 4,
+          "media_count": 766,
+          "tweet_count": 13590
+        },
+        "url": "",
+        "username": "Yesterdaysut",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

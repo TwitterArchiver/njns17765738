@@ -1,0 +1,176 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114183724502016000"
+      ]
+    },
+    "author_id": "1560293997884481536",
+    "conversation_id": "2114183742155534564",
+    "created_at": "2026-10-25T02:34:18.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T03:34:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114183742155534564"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/2XbuPc0eJl",
+          "end": 66,
+          "expanded_url": "https://x.com/njns17765738/status/2114183742155534564/photo/1",
+          "media_key": "3_2114183724502016000",
+          "start": 43,
+          "url": "https://t.co/2XbuPc0eJl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114183742155534564",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2114183724502016000"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我真的一直在哭 打完现代战争4我好不得劲 为啥要这样对ghost 我好难受 我不得劲 https://t.co/2XbuPc0eJl"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3072,
+        "media_key": "3_2114183724502016000",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVcW5WDa4AAfg82.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114183724502016000"
+          ]
+        },
+        "author_id": "1560293997884481536",
+        "conversation_id": "2114183742155534564",
+        "created_at": "2026-10-25T02:34:18.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T03:34:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114183742155534564"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2XbuPc0eJl",
+              "end": 66,
+              "expanded_url": "https://x.com/njns17765738/status/2114183742155534564/photo/1",
+              "media_key": "3_2114183724502016000",
+              "start": 43,
+              "url": "https://t.co/2XbuPc0eJl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114183742155534564",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114183724502016000"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我真的一直在哭 打完现代战争4我好不得劲 为啥要这样对ghost 我好难受 我不得劲 https://t.co/2XbuPc0eJl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2114183742155534564",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 829,
+          "following_count": 693,
+          "like_count": 2606,
+          "listed_count": 1,
+          "media_count": 166,
+          "tweet_count": 1464
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

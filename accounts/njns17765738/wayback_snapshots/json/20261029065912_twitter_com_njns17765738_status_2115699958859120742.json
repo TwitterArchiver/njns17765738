@@ -1,0 +1,894 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560293997884481536",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "Irene (아이린). Member of Red Velvet",
+          "id": "979015931287429120",
+          "name": "IRENE"
+        }
+      },
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "1137022029146673152",
+          "name": "SEULGI"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A musician in the world, like Adele or Bob Dylan",
+          "id": "54",
+          "name": "Musician"
+        },
+        "entity": {
+          "description": "Irene (아이린). Member of Red Velvet",
+          "id": "979015931287429120",
+          "name": "IRENE"
+        }
+      },
+      {
+        "domain": {
+          "description": "A musician in the world, like Adele or Bob Dylan",
+          "id": "54",
+          "name": "Musician"
+        },
+        "entity": {
+          "id": "1137022029146673152",
+          "name": "SEULGI"
+        }
+      },
+      {
+        "domain": {
+          "description": "A category for a musical style, like Pop, Rock, or Rap",
+          "id": "55",
+          "name": "Music Genre"
+        },
+        "entity": {
+          "description": "K-Pop",
+          "id": "888105153038958593",
+          "name": "K-pop"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Music and radio",
+          "id": "847524658970636288",
+          "name": "Music"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "K-Pop",
+          "id": "888105153038958593",
+          "name": "K-pop"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Irene (아이린). Member of Red Velvet",
+          "id": "979015931287429120",
+          "name": "IRENE"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1137022029146673152",
+          "name": "SEULGI"
+        }
+      },
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "893521261027934208",
+          "name": "Red Velvet"
+        }
+      },
+      {
+        "domain": {
+          "description": "A musician in the world, like Adele or Bob Dylan",
+          "id": "54",
+          "name": "Musician"
+        },
+        "entity": {
+          "id": "893521261027934208",
+          "name": "Red Velvet"
+        }
+      },
+      {
+        "domain": {
+          "description": "A category for a musical style, like Pop, Rock, or Rap",
+          "id": "55",
+          "name": "Music Genre"
+        },
+        "entity": {
+          "description": "K-Pop",
+          "id": "888105153038958593",
+          "name": "K-pop"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Music and radio",
+          "id": "847524658970636288",
+          "name": "Music"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "K-Pop",
+          "id": "888105153038958593",
+          "name": "K-pop"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "893521261027934208",
+          "name": "Red Velvet"
+        }
+      }
+    ],
+    "conversation_id": "2115699958859120742",
+    "created_at": "2026-10-29T06:59:12.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T07:59:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115699958859120742"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Red_VelvetJP/s…",
+          "end": 30,
+          "expanded_url": "https://twitter.com/Red_VelvetJP/status/2115005586052166087",
+          "start": 7,
+          "url": "https://t.co/Yh4xU7frrs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115699958859120742",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115005586052166087",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我想死你们了 https://t.co/Yh4xU7frrs"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3125,
+        "media_key": "3_2114961375214862336",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVnaKktagAAEqsi.jpg",
+        "width": 2500
+      },
+      {
+        "height": 3062,
+        "media_key": "3_2114961375181361152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVnaKklbUAAG5td.jpg",
+        "width": 2450
+      },
+      {
+        "height": 2640,
+        "media_key": "3_2114961375214833665",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVnaKktaEAEJ-Xa.jpg",
+        "width": 3300
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560293997884481536",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Irene (아이린). Member of Red Velvet",
+              "id": "979015931287429120",
+              "name": "IRENE"
+            }
+          },
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1137022029146673152",
+              "name": "SEULGI"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A musician in the world, like Adele or Bob Dylan",
+              "id": "54",
+              "name": "Musician"
+            },
+            "entity": {
+              "description": "Irene (아이린). Member of Red Velvet",
+              "id": "979015931287429120",
+              "name": "IRENE"
+            }
+          },
+          {
+            "domain": {
+              "description": "A musician in the world, like Adele or Bob Dylan",
+              "id": "54",
+              "name": "Musician"
+            },
+            "entity": {
+              "id": "1137022029146673152",
+              "name": "SEULGI"
+            }
+          },
+          {
+            "domain": {
+              "description": "A category for a musical style, like Pop, Rock, or Rap",
+              "id": "55",
+              "name": "Music Genre"
+            },
+            "entity": {
+              "description": "K-Pop",
+              "id": "888105153038958593",
+              "name": "K-pop"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Music and radio",
+              "id": "847524658970636288",
+              "name": "Music"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "K-Pop",
+              "id": "888105153038958593",
+              "name": "K-pop"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Irene (아이린). Member of Red Velvet",
+              "id": "979015931287429120",
+              "name": "IRENE"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1137022029146673152",
+              "name": "SEULGI"
+            }
+          },
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "893521261027934208",
+              "name": "Red Velvet"
+            }
+          },
+          {
+            "domain": {
+              "description": "A musician in the world, like Adele or Bob Dylan",
+              "id": "54",
+              "name": "Musician"
+            },
+            "entity": {
+              "id": "893521261027934208",
+              "name": "Red Velvet"
+            }
+          },
+          {
+            "domain": {
+              "description": "A category for a musical style, like Pop, Rock, or Rap",
+              "id": "55",
+              "name": "Music Genre"
+            },
+            "entity": {
+              "description": "K-Pop",
+              "id": "888105153038958593",
+              "name": "K-pop"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Music and radio",
+              "id": "847524658970636288",
+              "name": "Music"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "K-Pop",
+              "id": "888105153038958593",
+              "name": "K-pop"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "893521261027934208",
+              "name": "Red Velvet"
+            }
+          }
+        ],
+        "conversation_id": "2115699958859120742",
+        "created_at": "2026-10-29T06:59:12.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T07:59:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115699958859120742"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Red_VelvetJP/s…",
+              "end": 30,
+              "expanded_url": "https://twitter.com/Red_VelvetJP/status/2115005586052166087",
+              "start": 7,
+              "url": "https://t.co/Yh4xU7frrs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115699958859120742",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115005586052166087",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我想死你们了 https://t.co/Yh4xU7frrs"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114961375214862336",
+            "3_2114961375181361152",
+            "3_2114961375214833665"
+          ]
+        },
+        "author_id": "1468108651559030785",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Irene (아이린). Member of Red Velvet",
+              "id": "979015931287429120",
+              "name": "IRENE"
+            }
+          },
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1137022029146673152",
+              "name": "SEULGI"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A musician in the world, like Adele or Bob Dylan",
+              "id": "54",
+              "name": "Musician"
+            },
+            "entity": {
+              "description": "Irene (아이린). Member of Red Velvet",
+              "id": "979015931287429120",
+              "name": "IRENE"
+            }
+          },
+          {
+            "domain": {
+              "description": "A musician in the world, like Adele or Bob Dylan",
+              "id": "54",
+              "name": "Musician"
+            },
+            "entity": {
+              "id": "1137022029146673152",
+              "name": "SEULGI"
+            }
+          },
+          {
+            "domain": {
+              "description": "A category for a musical style, like Pop, Rock, or Rap",
+              "id": "55",
+              "name": "Music Genre"
+            },
+            "entity": {
+              "description": "K-Pop",
+              "id": "888105153038958593",
+              "name": "K-pop"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Music and radio",
+              "id": "847524658970636288",
+              "name": "Music"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "K-Pop",
+              "id": "888105153038958593",
+              "name": "K-pop"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Irene (아이린). Member of Red Velvet",
+              "id": "979015931287429120",
+              "name": "IRENE"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1137022029146673152",
+              "name": "SEULGI"
+            }
+          },
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "893521261027934208",
+              "name": "Red Velvet"
+            }
+          },
+          {
+            "domain": {
+              "description": "A musician in the world, like Adele or Bob Dylan",
+              "id": "54",
+              "name": "Musician"
+            },
+            "entity": {
+              "id": "893521261027934208",
+              "name": "Red Velvet"
+            }
+          },
+          {
+            "domain": {
+              "description": "A category for a musical style, like Pop, Rock, or Rap",
+              "id": "55",
+              "name": "Music Genre"
+            },
+            "entity": {
+              "description": "K-Pop",
+              "id": "888105153038958593",
+              "name": "K-pop"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Music and radio",
+              "id": "847524658970636288",
+              "name": "Music"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "K-Pop",
+              "id": "888105153038958593",
+              "name": "K-pop"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "893521261027934208",
+              "name": "Red Velvet"
+            }
+          }
+        ],
+        "conversation_id": "2115005586052166087",
+        "created_at": "2026-10-27T09:00:01.000Z",
+        "display_text_range": [
+          0,
+          218
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T10:00:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115005586052166087"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 160,
+              "start": 137,
+              "tag": "RedVelvet_IRENE_SEULGI"
+            },
+            {
+              "end": 167,
+              "start": 161,
+              "tag": "IRENE"
+            },
+            {
+              "end": 175,
+              "start": 168,
+              "tag": "SEULGI"
+            },
+            {
+              "end": 186,
+              "start": 176,
+              "tag": "RedVelvet"
+            },
+            {
+              "end": 218,
+              "start": 187,
+              "tag": "RedVelvet_IRENE_SEULGI_Cheetah"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/axeHBkZjQF",
+              "end": 242,
+              "expanded_url": "https://x.com/Red_VelvetJP/status/2115005586052166087/photo/1",
+              "media_key": "3_2114961375214862336",
+              "start": 219,
+              "url": "https://t.co/axeHBkZjQF"
+            },
+            {
+              "display_url": "pic.x.com/axeHBkZjQF",
+              "end": 242,
+              "expanded_url": "https://x.com/Red_VelvetJP/status/2115005586052166087/photo/1",
+              "media_key": "3_2114961375181361152",
+              "start": 219,
+              "url": "https://t.co/axeHBkZjQF"
+            },
+            {
+              "display_url": "pic.x.com/axeHBkZjQF",
+              "end": 242,
+              "expanded_url": "https://x.com/Red_VelvetJP/status/2115005586052166087/photo/1",
+              "media_key": "3_2114961375214833665",
+              "start": 219,
+              "url": "https://t.co/axeHBkZjQF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115005586052166087",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2114961375214862336"
+          },
+          {
+            "media_key": "3_2114961375181361152"
+          },
+          {
+            "media_key": "3_2114961375214833665"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1136,
+          "impression_count": 351090,
+          "like_count": 20746,
+          "quote_count": 608,
+          "reply_count": 43,
+          "retweet_count": 5692
+        },
+        "reply_settings": "everyone",
+        "text": "‘Cheetah’ M/V Still #2\n\n最後の一手 君に\n-𝘚𝘶𝘣𝘫𝘦𝘤𝘵 𝘚-\n\nRed Velvet - IRENE &amp; SEULGI Japan 1st Mini Album 【Cheetah】\n➫ 2026.11.04 0AM (JST/KST)\n\n#RedVelvet_IRENE_SEULGI\n#IRENE #SEULGI #RedVelvet\n#RedVelvet_IRENE_SEULGI_Cheetah https://t.co/axeHBkZjQF"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2115699958859120742",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 829,
+          "following_count": 699,
+          "like_count": 2672,
+          "listed_count": 1,
+          "media_count": 166,
+          "tweet_count": 1474
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-12-07T06:44:00.000Z",
+        "description": "Red Velvet - IRENE & SEULGI Japan 1st Mini Album 【Cheetah】\n➫ 2026.11.04 0AM (JST/KST)",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "redvelvet-jp.net",
+                "end": 23,
+                "expanded_url": "https://redvelvet-jp.net/",
+                "start": 0,
+                "url": "https://t.co/OeUacN1UfX"
+              }
+            ]
+          }
+        },
+        "id": "1468108651559030785",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115005999950282989",
+        "name": "Red_Velvet_JP",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1468108651559030785/1790862575",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105613542414221312/QHvdY-BJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 131526,
+          "following_count": 2,
+          "like_count": 7,
+          "listed_count": 624,
+          "media_count": 249,
+          "tweet_count": 479
+        },
+        "url": "https://t.co/OeUacN1UfX",
+        "username": "Red_VelvetJP",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

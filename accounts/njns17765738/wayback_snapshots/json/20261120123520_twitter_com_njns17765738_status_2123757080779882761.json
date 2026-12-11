@@ -1,0 +1,305 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560293997884481536",
+    "conversation_id": "2122689454519558352",
+    "created_at": "2026-11-20T12:35:20.000Z",
+    "display_text_range": [
+      12,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T13:35:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123757080779882761"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2065242891795169280",
+          "start": 0,
+          "username": "cnaltgirls"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123757080779882761",
+    "in_reply_to_user_id": "2065242891795169280",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122689454519558352",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@cnaltgirls 晚安……"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1280,
+        "media_key": "3_2122413925836926976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXRUOHPaMAAb1hi.jpg",
+        "width": 960
+      },
+      {
+        "height": 1918,
+        "media_key": "3_2122413925799227392",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXRUOHGa8AAFGk5.jpg",
+        "width": 1440
+      },
+      {
+        "height": 1442,
+        "media_key": "3_2122413925816053760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXRUOHKbsAAgiSd.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560293997884481536",
+        "conversation_id": "2122689454519558352",
+        "created_at": "2026-11-20T12:35:20.000Z",
+        "display_text_range": [
+          12,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T13:35:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123757080779882761"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2065242891795169280",
+              "start": 0,
+              "username": "cnaltgirls"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123757080779882761",
+        "in_reply_to_user_id": "2065242891795169280",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122689454519558352",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@cnaltgirls 晚安……"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122413925836926976",
+            "3_2122413925799227392",
+            "3_2122413925816053760"
+          ]
+        },
+        "author_id": "2065242891795169280",
+        "conversation_id": "2122689454519558352",
+        "created_at": "2026-11-17T13:52:58.000Z",
+        "display_text_range": [
+          0,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T14:52:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122689454519558352"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/oA213Z3YDe",
+              "end": 119,
+              "expanded_url": "https://x.com/cnaltgirls/status/2122689454519558352/photo/1",
+              "media_key": "3_2122413925836926976",
+              "start": 96,
+              "url": "https://t.co/oA213Z3YDe"
+            },
+            {
+              "display_url": "pic.x.com/oA213Z3YDe",
+              "end": 119,
+              "expanded_url": "https://x.com/cnaltgirls/status/2122689454519558352/photo/2",
+              "media_key": "3_2122413925799227392",
+              "start": 96,
+              "url": "https://t.co/oA213Z3YDe"
+            },
+            {
+              "display_url": "pic.x.com/oA213Z3YDe",
+              "end": 119,
+              "expanded_url": "https://x.com/cnaltgirls/status/2122689454519558352/photo/3",
+              "media_key": "3_2122413925816053760",
+              "start": 96,
+              "url": "https://t.co/oA213Z3YDe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122689454519558352",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122413925836926976"
+          },
+          {
+            "media_key": "3_2122413925799227392"
+          },
+          {
+            "media_key": "3_2122413925816053760"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 117,
+          "impression_count": 32031,
+          "like_count": 644,
+          "quote_count": 5,
+          "reply_count": 15,
+          "retweet_count": 31
+        },
+        "reply_settings": "everyone",
+        "text": "2026年11月10日凌晨4点44分🪦\n\n晚安，小鱼我们永远爱你🕊️\n\n2009-2026 Long Live💔\n\nR.I.P 4ever 17 永远年轻美丽💔\n\n（😭之前发原因帖子被封了） https://t.co/oA213Z3YDe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2123757080779882761",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 987,
+          "following_count": 785,
+          "like_count": 2779,
+          "listed_count": 1,
+          "media_count": 169,
+          "tweet_count": 1545
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-12T01:22:49.000Z",
+        "description": "✖️ 地雷妹 (Jirai Kei) ✖️ 量产型 ✖️ 病弱系 (Menhera) ✖️ 邪道可爱✖️ 亚逼 (altgirl) ✖️ 精神小妹 ✖️ Galu (辣妹) ✖️ 餐券妹 ✖️ 废土幸存者 ✖️ 天使界隈 ✖️ 水色界隈 ✖️ Y2K千禧✖️ 哥特 (Goth) ✖️ 视觉系 (VK) ✖️ 清楚系",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/asianaltgirls",
+                "end": 23,
+                "expanded_url": "https://t.me/asianaltgirls",
+                "start": 0,
+                "url": "https://t.co/PwvxXI4f1G"
+              }
+            ]
+          }
+        },
+        "id": "2065242891795169280",
+        "is_identity_verified": false,
+        "location": "东横",
+        "most_recent_tweet_id": "2123480886574498075",
+        "name": "亚逼收容altgirlxx",
+        "pinned_tweet_id": "2092080680327122981",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2065242891795169280/1781231690",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2065264465751494656/w0GcaVWn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2274,
+          "following_count": 652,
+          "like_count": 1389,
+          "listed_count": 4,
+          "media_count": 170,
+          "tweet_count": 326
+        },
+        "url": "https://t.co/PwvxXI4f1G",
+        "username": "cnaltgirls",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

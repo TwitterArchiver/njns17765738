@@ -1,0 +1,301 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560293997884481536",
+    "conversation_id": "2110763689402077235",
+    "created_at": "2026-10-15T16:04:14.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T17:04:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110763689402077235"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/TaoistYouth6/s…",
+          "end": 29,
+          "expanded_url": "https://twitter.com/TaoistYouth6/status/2108482620069986521",
+          "start": 6,
+          "url": "https://t.co/hOgaxSY7HB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110763689402077235",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108482620069986521",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "笑死我了啊 https://t.co/hOgaxSY7HB"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 161750,
+        "height": 718,
+        "media_key": "13_2108470885728575488",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2108470885728575488/img/zZodSpcUiNT9sp7D.jpg",
+        "public_metrics": {
+          "view_count": 152966
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108470885728575488/vid/avc1/480x270/cDFIYSiilB8kOeFv.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108470885728575488/vid/avc1/640x360/0zsSR1LD82quyapq.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108470885728575488/vid/avc1/1280x718/80gVnJi8ZSrfPxCk.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2108470885728575488/pl/TXC02VOUVrSOv9ib.m3u8?v=166"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560293997884481536",
+        "conversation_id": "2110763689402077235",
+        "created_at": "2026-10-15T16:04:14.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T17:04:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110763689402077235"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/TaoistYouth6/s…",
+              "end": 29,
+              "expanded_url": "https://twitter.com/TaoistYouth6/status/2108482620069986521",
+              "start": 6,
+              "url": "https://t.co/hOgaxSY7HB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110763689402077235",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108482620069986521",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "笑死我了啊 https://t.co/hOgaxSY7HB"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2108470885728575488"
+          ]
+        },
+        "author_id": "2092184987571482624",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2108482620069986521",
+        "created_at": "2026-10-09T09:00:04.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T10:00:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108482620069986521"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/tcU1wv79DZ",
+              "end": 40,
+              "expanded_url": "https://x.com/TaoistYouth6/status/2108482620069986521/video/1",
+              "media_key": "13_2108470885728575488",
+              "start": 17,
+              "url": "https://t.co/tcU1wv79DZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108482620069986521",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2108470885728575488"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 900,
+          "impression_count": 289065,
+          "like_count": 2764,
+          "quote_count": 14,
+          "reply_count": 107,
+          "retweet_count": 150
+        },
+        "reply_settings": "everyone",
+        "text": "美国人、日本人和中国人走在沙漠中 https://t.co/tcU1wv79DZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2110763689402077235",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 828,
+          "following_count": 692,
+          "like_count": 2554,
+          "listed_count": 1,
+          "media_count": 165,
+          "tweet_count": 1449
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-25T09:41:53.000Z",
+        "description": "还记得我吗，如果记得就关注一下吧。\n右翼自由派，理想主义者，道教善信，现居日本，反对中共。\n愿我们期冀的民主之花，在不久的将来，开遍华夏的每一个角落。福生无量。\n接下来三天不发帖\n六世：@TaoistYouth7",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 106,
+                "start": 93,
+                "username": "TaoistYouth7"
+              }
+            ]
+          }
+        },
+        "id": "2092184987571482624",
+        "is_identity_verified": false,
+        "location": "日本东京",
+        "most_recent_tweet_id": "2109906149378331026",
+        "name": "☯Taoist_Youth🇨🇳🇯🇵（五世）",
+        "pinned_tweet_id": "2108856843787485611",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2092184987571482624/1789137049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092185924788695040/5YqeukQI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 459,
+          "following_count": 113,
+          "like_count": 667,
+          "listed_count": 0,
+          "media_count": 83,
+          "tweet_count": 250
+        },
+        "url": "",
+        "username": "TaoistYouth6",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

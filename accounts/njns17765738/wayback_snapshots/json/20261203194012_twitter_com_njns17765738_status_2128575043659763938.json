@@ -1,0 +1,271 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560293997884481536",
+    "conversation_id": "2128575043659763938",
+    "created_at": "2026-12-03T19:40:12.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T20:40:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128575043659763938"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1806317495797846016",
+          "start": 3,
+          "username": "akami_seoul"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128575043659763938",
+    "lang": "ko",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1100
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128339975951527980",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @akami_seoul: 일본 라이브 참전 비용\n비행기 0엔 (비행기 랜딩기어에 숨어서 밀입국)\n숙박비 0엔 (가부키쵸 타워 앞에서 노숙)\n라이브 티켓 + D대 0엔 (스태프를 눈빛으로 제압한 후 입장)\n특전회 체키권 0엔 (줄 서있는 도루오타…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560293997884481536",
+        "conversation_id": "2128575043659763938",
+        "created_at": "2026-12-03T19:40:12.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T20:40:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128575043659763938"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1806317495797846016",
+              "start": 3,
+              "username": "akami_seoul"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128575043659763938",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1100
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128339975951527980",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @akami_seoul: 일본 라이브 참전 비용\n비행기 0엔 (비행기 랜딩기어에 숨어서 밀입국)\n숙박비 0엔 (가부키쵸 타워 앞에서 노숙)\n라이브 티켓 + D대 0엔 (스태프를 눈빛으로 제압한 후 입장)\n특전회 체키권 0엔 (줄 서있는 도루오타…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1806317495797846016",
+        "conversation_id": "2128339975951527980",
+        "created_at": "2026-12-03T04:06:07.000Z",
+        "display_text_range": [
+          0,
+          169
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T05:05:57.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128339935753383944",
+          "2128339975951527980"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128339975951527980",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {},
+          "text": "일본 라이브 참전 비용\n비행기 0엔 (비행기 랜딩기어에 숨어서 밀입국)\n숙박비 0엔 (가부키쵸 타워 앞에서 노숙)\n라이브 티켓 + D대 0엔 (스태프를 눈빛으로 제압한 후 입장)\n특전회 체키권 0엔 (줄 서있는 도루오타들에게서 약탈)\n라이브 후 라멘 0엔 (맛있게 먹은 후 전력으로 도주)\n\n재정 조언을 위해 팔로우하세요"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 201,
+          "impression_count": 157504,
+          "like_count": 2343,
+          "quote_count": 200,
+          "reply_count": 7,
+          "retweet_count": 1100
+        },
+        "reply_settings": "everyone",
+        "text": "일본 라이브 참전 비용\n비행기 0엔 (비행기 랜딩기어에 숨어서 밀입국)\n숙박비 0엔 (가부키쵸 타워 앞에서 노숙)\n라이브 티켓 + D대 0엔 (스태프를 눈빛으로 제압한 후 입장)\n특전회 체키권 0엔 (줄 서있는 도루오타들에게서 약탈)\n라이브 후 라멘 0엔 (맛있게 먹은 후 전력으로 도주)\n\n재정 조언을"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "🔪🩸｜od｜碎碎念｜精神病｜互fo｜不安会拉黑\n中文O/한국어O \n不善社交 只想认识同类\n频道：https://t.co/9eIr4hMnjB",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/+gApaOPquHyIzM…",
+                "end": 72,
+                "expanded_url": "https://t.me/+gApaOPquHyIzMzA1",
+                "start": 49,
+                "url": "https://t.co/9eIr4hMnjB"
+              }
+            ]
+          }
+        },
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2128575043659763938",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1000,
+          "following_count": 793,
+          "like_count": 2930,
+          "listed_count": 1,
+          "media_count": 166,
+          "tweet_count": 1559
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-27T13:23:54.000Z",
+        "description": "@Nekiru_SOHA @mirai_YOLOZ @ayano_prsm @zutomayo (🎖️) Header by @encontradanza @LotteGiantsKBO⚾️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 0,
+                "username": "Nekiru_SOHA"
+              },
+              {
+                "end": 25,
+                "start": 13,
+                "username": "mirai_YOLOZ"
+              },
+              {
+                "end": 37,
+                "start": 26,
+                "username": "ayano_prsm"
+              },
+              {
+                "end": 47,
+                "start": 38,
+                "username": "zutomayo"
+              },
+              {
+                "end": 77,
+                "start": 63,
+                "username": "encontradanza"
+              },
+              {
+                "end": 93,
+                "start": 78,
+                "username": "LotteGiantsKBO"
+              }
+            ]
+          }
+        },
+        "id": "1806317495797846016",
+        "is_identity_verified": true,
+        "location": "대한민국 서울",
+        "most_recent_tweet_id": "2128476885613154672",
+        "name": "あかみ🍣",
+        "pinned_tweet_id": "1975855996468867513",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1806317495797846016/1795765774",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1806317739956686848/Pv-Di3ZG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 393,
+          "following_count": 1135,
+          "like_count": 7825,
+          "listed_count": 13,
+          "media_count": 3003,
+          "tweet_count": 12201
+        },
+        "url": "",
+        "username": "akami_seoul",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

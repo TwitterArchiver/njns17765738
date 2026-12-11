@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560293997884481536",
+    "conversation_id": "2123271663773221147",
+    "created_at": "2026-11-20T04:17:15.000Z",
+    "display_text_range": [
+      13,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T05:17:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123631737188298903"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1932657593627054080",
+          "start": 0,
+          "username": "Ty_Tuki0609"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123631737188298903",
+    "in_reply_to_user_id": "1932657593627054080",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123271663773221147",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Ty_Tuki0609 우아 한국에도 많은 사람들이 奶蛙 알고 있어요？ㅋㅋㅋㅋㅋ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 468,
+        "media_key": "3_2123270812526682112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXdfje6boAAdSdI.png",
+        "width": 275
+      },
+      {
+        "height": 457,
+        "media_key": "3_2123270824643969024",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXdfkMDawAAfuJ_.png",
+        "width": 480
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560293997884481536",
+        "conversation_id": "2123271663773221147",
+        "created_at": "2026-11-20T04:17:15.000Z",
+        "display_text_range": [
+          13,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T05:17:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123631737188298903"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1932657593627054080",
+              "start": 0,
+              "username": "Ty_Tuki0609"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123631737188298903",
+        "in_reply_to_user_id": "1932657593627054080",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123271663773221147",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ty_Tuki0609 우아 한국에도 많은 사람들이 奶蛙 알고 있어요？ㅋㅋㅋㅋㅋ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123270812526682112",
+            "3_2123270824643969024"
+          ]
+        },
+        "author_id": "1932657593627054080",
+        "conversation_id": "2123271663773221147",
+        "created_at": "2026-11-19T04:26:27.000Z",
+        "display_text_range": [
+          0,
+          171
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T05:26:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123271663773221147"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/KnEZLNxbEN",
+              "end": 195,
+              "expanded_url": "https://x.com/Ty_Tuki0609/status/2123271663773221147/photo/1",
+              "media_key": "3_2123270812526682112",
+              "start": 172,
+              "url": "https://t.co/KnEZLNxbEN"
+            },
+            {
+              "display_url": "pic.x.com/KnEZLNxbEN",
+              "end": 195,
+              "expanded_url": "https://x.com/Ty_Tuki0609/status/2123271663773221147/photo/2",
+              "media_key": "3_2123270824643969024",
+              "start": 172,
+              "url": "https://t.co/KnEZLNxbEN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123271663773221147",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "3_2123270812526682112"
+          },
+          {
+            "media_key": "3_2123270824643969024"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "중국 따거들이 알려준 새로운 밈 캐릭터 \n이 캐릭터도 지금 인기가 엄청 많대!! \n\n이름은 奶蛙 (Nǎiwā) 원래는 애니메이션 캐릭터가 따로 있는데 변형된 버전이 더 큰 인기를 끌고 있다고 🫣 \n'우유 개구리' 정도로 부르면 되려나 .. \n\n일단 귀여워서 찾아보긴 했는데 색다른 버전은 찾을 수 없었어.. 재밌는 자료 있으면 같이 공유하고 즐겨보자!!"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 280,
+          "impression_count": 511559,
+          "like_count": 4512,
+          "quote_count": 68,
+          "reply_count": 673,
+          "retweet_count": 180
+        },
+        "reply_settings": "everyone",
+        "text": "중국 따거들이 알려준 새로운 밈 캐릭터 \n이 캐릭터도 지금 인기가 엄청 많대!! \n\n이름은 奶蛙 (Nǎiwā) 원래는 애니메이션 캐릭터가 따로 있는데 변형된 버전이 더 큰 인기를 끌고 있다고 🫣 \n'우유 개구리' 정도로 부르면 되려나 .. \n\n일단 귀여워서 찾아보긴 했는데 색다른 버전은 찾을 수 없었어.. https://t.co/KnEZLNxbEN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2123631737188298903",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 990,
+          "following_count": 787,
+          "like_count": 2762,
+          "listed_count": 1,
+          "media_count": 169,
+          "tweet_count": 1538
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-11T04:34:23.000Z",
+        "description": "귀여운건 강하다.\n주로 의견을 남기고 \n힐링 #tukiep 시리즈도 제작합니다 🫶",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 32,
+                "start": 25,
+                "tag": "tukiep"
+              }
+            ]
+          }
+        },
+        "id": "1932657593627054080",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2123631741005091001",
+        "name": "TUKI (툭이)",
+        "pinned_tweet_id": "2123271663773221147",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932657593627054080/1793253564",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116890042224476160/zz7spbLL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7216,
+          "following_count": 6251,
+          "like_count": 130151,
+          "listed_count": 31,
+          "media_count": 1891,
+          "tweet_count": 106879
+        },
+        "url": "",
+        "username": "Ty_Tuki0609",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

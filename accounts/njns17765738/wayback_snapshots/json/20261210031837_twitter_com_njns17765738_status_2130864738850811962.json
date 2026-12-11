@@ -1,0 +1,192 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560293997884481536",
+    "conversation_id": "2130864738850811962",
+    "created_at": "2026-12-10T03:18:37.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T04:18:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2130864738850811962"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/njns17765738/s…",
+          "end": 27,
+          "expanded_url": "https://twitter.com/njns17765738/status/2129331013902123479",
+          "start": 4,
+          "url": "https://t.co/1z7g2biiN9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130864738850811962",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129331013902123479",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "哈喽呀 https://t.co/1z7g2biiN9"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560293997884481536",
+        "conversation_id": "2130864738850811962",
+        "created_at": "2026-12-10T03:18:37.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T04:18:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130864738850811962"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/njns17765738/s…",
+              "end": 27,
+              "expanded_url": "https://twitter.com/njns17765738/status/2129331013902123479",
+              "start": 4,
+              "url": "https://t.co/1z7g2biiN9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130864738850811962",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129331013902123479",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "哈喽呀 https://t.co/1z7g2biiN9"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560293997884481536",
+        "conversation_id": "2129331013902123479",
+        "created_at": "2026-12-05T21:44:09.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T22:44:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129331013902123479"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129331013902123479",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 649,
+          "like_count": 13,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我以后可能不会经常在X发血图了，以后都在tg发吧……马斯克太坏了老是删我帖子😭😭😭\n想看的可以订阅一下我tg频道呀🥺在主页简介"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "description": "🔪🩸｜od｜碎碎念｜精神病｜互fo｜不安会屏蔽\n中文O/한국어O \n不善社交 只想认识同类\n频道：https://t.co/9eIr4hMnjB 更新🩸🔪",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/+gApaOPquHyIzM…",
+                "end": 72,
+                "expanded_url": "https://t.me/+gApaOPquHyIzMzA1",
+                "start": 49,
+                "url": "https://t.co/9eIr4hMnjB"
+              }
+            ]
+          }
+        },
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130864738850811962",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 977,
+          "following_count": 826,
+          "like_count": 3114,
+          "listed_count": 1,
+          "media_count": 166,
+          "tweet_count": 1586
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

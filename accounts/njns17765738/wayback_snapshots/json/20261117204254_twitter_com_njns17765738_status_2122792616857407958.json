@@ -1,0 +1,390 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2122622987027558400"
+      ],
+      "media_source_tweet_id": [
+        "2122623067340050573"
+      ]
+    },
+    "author_id": "1560293997884481536",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2122792616857407958",
+    "created_at": "2026-11-17T20:42:54.000Z",
+    "display_text_range": [
+      0,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T21:42:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122792616857407958"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 30,
+          "start": 19,
+          "tag": "songofsaya"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1864066066714177536",
+          "start": 3,
+          "username": "heyimsickgirl"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/LfQ0W0GIaG",
+          "end": 54,
+          "expanded_url": "https://x.com/heyimsickgirl/status/2122623067340050573/video/1",
+          "media_key": "13_2122622987027558400",
+          "start": 31,
+          "url": "https://t.co/LfQ0W0GIaG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122792616857407958",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "13_2122622987027558400"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 218
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122623067340050573",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @heyimsickgirl: #songofsaya https://t.co/LfQ0W0GIaG"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 15950,
+        "height": 1280,
+        "media_key": "13_2122622987027558400",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122622987027558400/img/cXLVcDJzDjRcL0L5.jpg",
+        "public_metrics": {
+          "view_count": 7649
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122622987027558400/vid/avc1/320x568/gbjUAiJVqg8Jjbx6.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122622987027558400/vid/avc1/480x852/GWwUPWYlCyOL_56D.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122622987027558400/vid/avc1/720x1280/H3K2yQ6H6WY7FRpM.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2122622987027558400/pl/WieVBeHMp8mSDmde.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122622987027558400"
+          ],
+          "media_source_tweet_id": [
+            "2122623067340050573"
+          ]
+        },
+        "author_id": "1560293997884481536",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2122792616857407958",
+        "created_at": "2026-11-17T20:42:54.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T21:42:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122792616857407958"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 30,
+              "start": 19,
+              "tag": "songofsaya"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1864066066714177536",
+              "start": 3,
+              "username": "heyimsickgirl"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/LfQ0W0GIaG",
+              "end": 54,
+              "expanded_url": "https://x.com/heyimsickgirl/status/2122623067340050573/video/1",
+              "media_key": "13_2122622987027558400",
+              "start": 31,
+              "url": "https://t.co/LfQ0W0GIaG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122792616857407958",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2122622987027558400"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 218
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122623067340050573",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @heyimsickgirl: #songofsaya https://t.co/LfQ0W0GIaG"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122622987027558400"
+          ]
+        },
+        "author_id": "1864066066714177536",
+        "conversation_id": "2122623067340050573",
+        "created_at": "2026-11-17T09:29:10.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T10:29:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122623067340050573"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 11,
+              "start": 0,
+              "tag": "songofsaya"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/LfQ0W0GIaG",
+              "end": 35,
+              "expanded_url": "https://x.com/heyimsickgirl/status/2122623067340050573/video/1",
+              "media_key": "13_2122622987027558400",
+              "start": 12,
+              "url": "https://t.co/LfQ0W0GIaG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122623067340050573",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2122622987027558400"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 209,
+          "impression_count": 14463,
+          "like_count": 1186,
+          "quote_count": 6,
+          "reply_count": 9,
+          "retweet_count": 218
+        },
+        "reply_settings": "everyone",
+        "text": "#songofsaya https://t.co/LfQ0W0GIaG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2122792616857407958",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 864,
+          "following_count": 708,
+          "like_count": 2727,
+          "listed_count": 1,
+          "media_count": 168,
+          "tweet_count": 1507
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-03T21:56:08.000Z",
+        "description": "Understanding, Creation, Healing.\nhttps://t.co/HUbA8Go9nG my website",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "sickgirl.xyz",
+                "end": 57,
+                "expanded_url": "http://sickgirl.xyz",
+                "start": 34,
+                "url": "https://t.co/HUbA8Go9nG"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/sickgirl88",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/sickgirl88",
+                "start": 0,
+                "url": "https://t.co/c9udeg2OdG"
+              }
+            ]
+          }
+        },
+        "id": "1864066066714177536",
+        "is_identity_verified": false,
+        "location": "卍_卐 ",
+        "most_recent_tweet_id": "2122671595961593857",
+        "name": "imsickgirl",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1864066066714177536/1771174952",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119936581528322049/aIjqPfQS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3666,
+          "following_count": 1,
+          "like_count": 287,
+          "listed_count": 10,
+          "media_count": 297,
+          "tweet_count": 384
+        },
+        "url": "https://t.co/c9udeg2OdG",
+        "username": "heyimsickgirl",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

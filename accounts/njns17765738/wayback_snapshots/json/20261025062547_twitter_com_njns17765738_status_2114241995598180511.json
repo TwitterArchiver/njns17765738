@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560293997884481536",
+    "conversation_id": "2114241995598180511",
+    "created_at": "2026-10-25T06:25:47.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T07:25:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114241995598180511"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/wesker_kisser/…",
+          "end": 29,
+          "expanded_url": "https://twitter.com/wesker_kisser/status/2112022837838090509",
+          "start": 6,
+          "url": "https://t.co/WNiZvIL6fF"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114241995598180511",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112022837838090509",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我要笑死了 https://t.co/WNiZvIL6fF"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560293997884481536",
+        "conversation_id": "2114241995598180511",
+        "created_at": "2026-10-25T06:25:47.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T07:25:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114241995598180511"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/wesker_kisser/…",
+              "end": 29,
+              "expanded_url": "https://twitter.com/wesker_kisser/status/2112022837838090509",
+              "start": 6,
+              "url": "https://t.co/WNiZvIL6fF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114241995598180511",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112022837838090509",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我要笑死了 https://t.co/WNiZvIL6fF"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1532444449602772992",
+        "conversation_id": "2112022837838090509",
+        "created_at": "2026-10-19T03:27:38.000Z",
+        "display_text_range": [
+          0,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T04:27:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112022837838090509"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/iliveintheabys…",
+              "end": 136,
+              "expanded_url": "https://twitter.com/iliveintheabyss/status/2111804754527682916",
+              "start": 113,
+              "url": "https://t.co/34OOLuXDpr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112022837838090509",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 404,
+          "impression_count": 41205,
+          "like_count": 5994,
+          "quote_count": 51,
+          "reply_count": 30,
+          "retweet_count": 746
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111804754527682916",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Half the fandom is bursting into flames and depression and the other half is eating ghost’s ass and price’s tits https://t.co/34OOLuXDpr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2114241995598180511",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 829,
+          "following_count": 694,
+          "like_count": 2613,
+          "listed_count": 1,
+          "media_count": 166,
+          "tweet_count": 1468
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-02T19:30:09.000Z",
+        "description": "25 | MDNI 18+ | Gamer | #nsfwtwt | DEAD DOVE DO NOT EAT | Not spoiler free",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 32,
+                "start": 24,
+                "tag": "nsfwtwt"
+              }
+            ]
+          }
+        },
+        "id": "1532444449602772992",
+        "is_identity_verified": false,
+        "location": "She/They | Public Use",
+        "most_recent_tweet_id": "2114231613542613285",
+        "name": "Lila | Wesker’s Slut",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1532444449602772992/1792264061",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106656549858856960/8ZW0vnyh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 29,
+          "following_count": 97,
+          "like_count": 993,
+          "listed_count": 1,
+          "media_count": 69,
+          "tweet_count": 1159
+        },
+        "url": "",
+        "username": "wesker_kisser",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560293997884481536",
+    "conversation_id": "2122704240850448415",
+    "created_at": "2026-11-18T17:56:09.000Z",
+    "display_text_range": [
+      13,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T18:56:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123113043114741963"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1751503827470348288",
+          "start": 0,
+          "username": "xavii988lnz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123113043114741963",
+    "in_reply_to_user_id": "1751503827470348288",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123077436632072298",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xavii988lnz Thank U☺️ I'll get out more...！！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560293997884481536",
+        "conversation_id": "2122704240850448415",
+        "created_at": "2026-11-18T17:56:09.000Z",
+        "display_text_range": [
+          13,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T18:56:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123113043114741963"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1751503827470348288",
+              "start": 0,
+              "username": "xavii988lnz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123113043114741963",
+        "in_reply_to_user_id": "1751503827470348288",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123077436632072298",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xavii988lnz Thank U☺️ I'll get out more...！！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1751503827470348288",
+        "conversation_id": "2122704240850448415",
+        "created_at": "2026-11-18T15:34:40.000Z",
+        "display_text_range": [
+          14,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T16:34:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123077436632072298"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1560293997884481536",
+              "start": 0,
+              "username": "njns17765738"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123077436632072298",
+        "in_reply_to_user_id": "1560293997884481536",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 12,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122704240850448415",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@njns17765738 ur so cute!!! im so happy u left the house thats amazing &gt;&lt;"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2123113043114741963",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 957,
+          "following_count": 778,
+          "like_count": 2731,
+          "listed_count": 1,
+          "media_count": 168,
+          "tweet_count": 1518
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-28T07:14:08.000Z",
+        "description": "ugw 29kg  cw 35 //  killing myself\n— bsd, nso, txt, ptv, 2434 ☆～（ゝ。∂)",
+        "id": "1751503827470348288",
+        "is_identity_verified": false,
+        "location": "bmi 16s jail :C",
+        "most_recent_tweet_id": "2123078180827468190",
+        "name": "aiz ;; shedtwt ཋྀ ݁ᛪ༙₊",
+        "pinned_tweet_id": "2066162314064310704",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1751503827470348288/1707797588",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1777018009300967424/6HJcuzvt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 105,
+          "following_count": 179,
+          "like_count": 18281,
+          "listed_count": 0,
+          "media_count": 39,
+          "tweet_count": 4408
+        },
+        "url": "",
+        "username": "xavii988lnz",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

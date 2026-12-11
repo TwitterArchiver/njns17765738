@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560293997884481536",
+    "conversation_id": "2128206551303520517",
+    "created_at": "2026-12-02T21:55:15.000Z",
+    "display_text_range": [
+      16,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T22:55:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128246645104280000"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1555863320309030912",
+          "start": 0,
+          "username": "fuqing30481917"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128246645104280000",
+    "in_reply_to_user_id": "1555863320309030912",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128231209310302226",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@fuqing30481917 我觉得晚上睡前喝一点也可以！放松一下还能助眠"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560293997884481536",
+        "conversation_id": "2128206551303520517",
+        "created_at": "2026-12-02T21:55:15.000Z",
+        "display_text_range": [
+          16,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T22:55:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128246645104280000"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1555863320309030912",
+              "start": 0,
+              "username": "fuqing30481917"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128246645104280000",
+        "in_reply_to_user_id": "1555863320309030912",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128231209310302226",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fuqing30481917 我觉得晚上睡前喝一点也可以！放松一下还能助眠"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1555863320309030912",
+        "conversation_id": "2128206551303520517",
+        "created_at": "2026-12-02T20:53:55.000Z",
+        "display_text_range": [
+          14,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T21:53:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128231209310302226"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1560293997884481536",
+              "start": 0,
+              "username": "njns17765738"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128231209310302226",
+        "in_reply_to_user_id": "1560293997884481536",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128206551303520517",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@njns17765738 哎我周末也要买点热红酒煮煮…但我周末考完了又不想再喝了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "description": "🔪🩸｜od｜碎碎念｜精神病｜互fo｜不安会拉黑\n中文O/한국어O \n不善社交 只想认识同类\n频道：https://t.co/9eIr4hMnjB",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/+gApaOPquHyIzM…",
+                "end": 72,
+                "expanded_url": "https://t.me/+gApaOPquHyIzMzA1",
+                "start": 49,
+                "url": "https://t.co/9eIr4hMnjB"
+              }
+            ]
+          }
+        },
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2128246645104280000",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1003,
+          "following_count": 794,
+          "like_count": 2813,
+          "listed_count": 1,
+          "media_count": 166,
+          "tweet_count": 1546
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-06T10:28:54.000Z",
+        "description": "一些怪话",
+        "id": "1555863320309030912",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128231209310302226",
+        "name": "-7",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1570728483357335553/-gxQJ0sw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9,
+          "following_count": 77,
+          "like_count": 3144,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 322
+        },
+        "url": "",
+        "username": "fuqing30481917",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

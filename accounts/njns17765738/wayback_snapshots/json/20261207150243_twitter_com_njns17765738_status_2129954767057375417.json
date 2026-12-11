@@ -1,0 +1,386 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2129864488014716928"
+      ],
+      "media_source_tweet_id": [
+        "2129864510752067621"
+      ]
+    },
+    "author_id": "1560293997884481536",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2129954767057375417",
+    "created_at": "2026-12-07T15:02:43.000Z",
+    "display_text_range": [
+      0,
+      134
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T16:02:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129954767057375417"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1442973591746789376",
+          "start": 3,
+          "username": "MachDominus"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ZBpww6WXwL",
+          "end": 134,
+          "expanded_url": "https://x.com/MachDominus/status/2129864510752067621/video/1",
+          "media_key": "13_2129864488014716928",
+          "start": 111,
+          "url": "https://t.co/ZBpww6WXwL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129954767057375417",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2129864488014716928"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 93
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129864510752067621",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @MachDominus: Meltagun footage got me drooling like a kid in front of a candy store, I need this thing NOW! https://t.co/ZBpww6WXwL"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 17429,
+        "height": 720,
+        "media_key": "13_2129864488014716928",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2129864488014716928/img/pq41mPehOVjBx4KZ.jpg",
+        "public_metrics": {
+          "view_count": 44516
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129864488014716928/vid/avc1/320x320/jXXWYsqwJk2h7A_l.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129864488014716928/vid/avc1/540x540/YCCNfA_QRVeCCARI.mp4"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129864488014716928/vid/avc1/720x720/e2ddQgOw5HycCVom.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2129864488014716928/pl/gZUOTtniPiYSpJS-.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2129864488014716928"
+          ],
+          "media_source_tweet_id": [
+            "2129864510752067621"
+          ]
+        },
+        "author_id": "1560293997884481536",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2129954767057375417",
+        "created_at": "2026-12-07T15:02:43.000Z",
+        "display_text_range": [
+          0,
+          134
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T16:02:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129954767057375417"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1442973591746789376",
+              "start": 3,
+              "username": "MachDominus"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZBpww6WXwL",
+              "end": 134,
+              "expanded_url": "https://x.com/MachDominus/status/2129864510752067621/video/1",
+              "media_key": "13_2129864488014716928",
+              "start": 111,
+              "url": "https://t.co/ZBpww6WXwL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129954767057375417",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2129864488014716928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 93
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129864510752067621",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @MachDominus: Meltagun footage got me drooling like a kid in front of a candy store, I need this thing NOW! https://t.co/ZBpww6WXwL"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2129864488014716928"
+          ]
+        },
+        "author_id": "1442973591746789376",
+        "conversation_id": "2129864510752067621",
+        "created_at": "2026-12-07T09:04:04.000Z",
+        "display_text_range": [
+          0,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T10:04:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129864510752067621"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZBpww6WXwL",
+              "end": 117,
+              "expanded_url": "https://x.com/MachDominus/status/2129864510752067621/video/1",
+              "media_key": "13_2129864488014716928",
+              "start": 94,
+              "url": "https://t.co/ZBpww6WXwL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129864510752067621",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2129864488014716928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 148,
+          "impression_count": 82671,
+          "like_count": 1387,
+          "quote_count": 19,
+          "reply_count": 25,
+          "retweet_count": 93
+        },
+        "reply_settings": "everyone",
+        "text": "Meltagun footage got me drooling like a kid in front of a candy store, I need this thing NOW! https://t.co/ZBpww6WXwL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "🔪🩸｜od｜碎碎念｜精神病｜互fo｜不安会拉黑\n中文O/한국어O \n不善社交 只想认识同类\n频道：https://t.co/9eIr4hMnjB",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/+gApaOPquHyIzM…",
+                "end": 72,
+                "expanded_url": "https://t.me/+gApaOPquHyIzMzA1",
+                "start": 49,
+                "url": "https://t.co/9eIr4hMnjB"
+              }
+            ]
+          }
+        },
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2129954767057375417",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1002,
+          "following_count": 797,
+          "like_count": 2960,
+          "listed_count": 1,
+          "media_count": 166,
+          "tweet_count": 1571
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-09-28T22:05:04.000Z",
+        "description": "// 50M37H1N6 W1CK3D 7H15 W4Y C0M35. //\n// Writer, Editor, Voice Actor //\n// PFP by @Tom7274bt, banner by @luco_vultis //\n// TRUST THE PROCESS //",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 93,
+                "start": 83,
+                "username": "Tom7274bt"
+              },
+              {
+                "end": 117,
+                "start": 105,
+                "username": "luco_vultis"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@machdominus",
+                "end": 23,
+                "expanded_url": "https://youtube.com/@machdominus",
+                "start": 0,
+                "url": "https://t.co/8VV7uFLsFt"
+              }
+            ]
+          }
+        },
+        "id": "1442973591746789376",
+        "is_identity_verified": false,
+        "location": "Olympus Mons",
+        "most_recent_tweet_id": "2129954370812862792",
+        "name": "// R363N7 M4CH //",
+        "pinned_tweet_id": "2129891810361176161",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1442973591746789376/1796386034",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129027839798161408/LoVE5xI7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4580,
+          "following_count": 2004,
+          "like_count": 400790,
+          "listed_count": 28,
+          "media_count": 2575,
+          "tweet_count": 6313
+        },
+        "url": "https://t.co/8VV7uFLsFt",
+        "username": "MachDominus",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

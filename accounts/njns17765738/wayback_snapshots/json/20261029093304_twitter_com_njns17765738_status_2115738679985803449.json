@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560293997884481536",
+    "conversation_id": "2115453276871397763",
+    "created_at": "2026-10-29T09:33:04.000Z",
+    "display_text_range": [
+      13,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T10:33:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115738679985803449"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1747939099351126016",
+          "start": 0,
+          "username": "MilkimindDE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115738679985803449",
+    "in_reply_to_user_id": "1747939099351126016",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115453276871397763",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MilkimindDE 妈妈"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560293997884481536",
+        "conversation_id": "2115453276871397763",
+        "created_at": "2026-10-29T09:33:04.000Z",
+        "display_text_range": [
+          13,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T10:33:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115738679985803449"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1747939099351126016",
+              "start": 0,
+              "username": "MilkimindDE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115738679985803449",
+        "in_reply_to_user_id": "1747939099351126016",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115453276871397763",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MilkimindDE 妈妈"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1747939099351126016",
+        "conversation_id": "2115453276871397763",
+        "created_at": "2026-10-28T14:38:59.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T15:38:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115453276871397763"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115453276871397763",
+        "lang": "de",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 552,
+          "impression_count": 1107623,
+          "like_count": 8404,
+          "quote_count": 30,
+          "reply_count": 545,
+          "retweet_count": 121
+        },
+        "reply_settings": "everyone",
+        "text": "Ich: poste ein Bild\n\nDie Kommentare: \n\nDeutsche: Nutte\nChinesen: Mom\n\nIch glaube ich wandere nach China aus"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2115738679985803449",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 828,
+          "following_count": 700,
+          "like_count": 2683,
+          "listed_count": 1,
+          "media_count": 166,
+          "tweet_count": 1479
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-18T11:10:29.000Z",
+        "description": "german e-girl 🌸 𐙚₊˚⊹ ♡ ~ shitposting 🫧 Vorstandsvorsitzende der deutschen th0t-bubble ~ wanna see more of me? check this ⤵️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hitmyl.ink/milkissocials",
+                "end": 23,
+                "expanded_url": "https://hitmyl.ink/milkissocials",
+                "start": 0,
+                "url": "https://t.co/R7ThhKRFSJ"
+              }
+            ]
+          }
+        },
+        "id": "1747939099351126016",
+        "is_identity_verified": false,
+        "location": "➡️ all my socials ➡️",
+        "most_recent_tweet_id": "2115663575696220367",
+        "name": "Milki ᯓ ᡣ𐭩🍼",
+        "pinned_tweet_id": "2076665115806502920",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1747939099351126016/1705772541",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1749441597748477952/sKksA1VO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 144950,
+          "following_count": 183,
+          "like_count": 9530,
+          "listed_count": 276,
+          "media_count": 1775,
+          "tweet_count": 8354
+        },
+        "url": "https://t.co/R7ThhKRFSJ",
+        "username": "MilkimindDE",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

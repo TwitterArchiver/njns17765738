@@ -1,0 +1,360 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2123052729648193536"
+      ],
+      "media_source_tweet_id": [
+        "2123052850054090918"
+      ]
+    },
+    "author_id": "1560293997884481536",
+    "conversation_id": "2123163697250242732",
+    "created_at": "2026-11-18T21:17:26.000Z",
+    "display_text_range": [
+      0,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T22:17:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123163697250242732"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1041214578074431488",
+          "start": 3,
+          "username": "Nitsuke_Plague"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/AAsGtFt3eJ",
+          "end": 55,
+          "expanded_url": "https://x.com/Nitsuke_Plague/status/2123052850054090918/video/1",
+          "media_key": "13_2123052729648193536",
+          "start": 32,
+          "url": "https://t.co/AAsGtFt3eJ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123163697250242732",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2123052729648193536"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 40
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123052850054090918",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Nitsuke_Plague: ペスト医師に尋問される https://t.co/AAsGtFt3eJ"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 73950,
+        "height": 1920,
+        "media_key": "13_2123052729648193536",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123052729648193536/img/HarPAfTs7R-cbQ0P.jpg",
+        "public_metrics": {
+          "view_count": 3122
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123052729648193536/vid/avc1/480x852/vDK5URBcQahQPp-i.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123052729648193536/vid/avc1/1080x1920/AWYL8SSuGtmsH-KN.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123052729648193536/vid/avc1/720x1280/arHkxlKQ19adsC5a.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2123052729648193536/pl/zOf6DPQViNUXbCZk.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123052729648193536/vid/avc1/320x568/NtwadNn1UQoJi7Wy.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123052729648193536"
+          ],
+          "media_source_tweet_id": [
+            "2123052850054090918"
+          ]
+        },
+        "author_id": "1560293997884481536",
+        "conversation_id": "2123163697250242732",
+        "created_at": "2026-11-18T21:17:26.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T22:17:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123163697250242732"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1041214578074431488",
+              "start": 3,
+              "username": "Nitsuke_Plague"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/AAsGtFt3eJ",
+              "end": 55,
+              "expanded_url": "https://x.com/Nitsuke_Plague/status/2123052850054090918/video/1",
+              "media_key": "13_2123052729648193536",
+              "start": 32,
+              "url": "https://t.co/AAsGtFt3eJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123163697250242732",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2123052729648193536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 40
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123052850054090918",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Nitsuke_Plague: ペスト医師に尋問される https://t.co/AAsGtFt3eJ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123052729648193536"
+          ]
+        },
+        "author_id": "1041214578074431488",
+        "conversation_id": "2123052850054090918",
+        "created_at": "2026-11-18T13:56:58.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T14:56:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123052850054090918"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/AAsGtFt3eJ",
+              "end": 35,
+              "expanded_url": "https://x.com/Nitsuke_Plague/status/2123052850054090918/video/1",
+              "media_key": "13_2123052729648193536",
+              "start": 12,
+              "url": "https://t.co/AAsGtFt3eJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123052850054090918",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2123052729648193536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 45,
+          "impression_count": 8039,
+          "like_count": 432,
+          "quote_count": 2,
+          "reply_count": 2,
+          "retweet_count": 40
+        },
+        "reply_settings": "everyone",
+        "text": "ペスト医師に尋問される https://t.co/AAsGtFt3eJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2123163697250242732",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 967,
+          "following_count": 781,
+          "like_count": 2740,
+          "listed_count": 1,
+          "media_count": 168,
+          "tweet_count": 1523
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-09-16T06:37:55.000Z",
+        "description": "Fan Art : #NitsukeArt\nSecond Account : @Nitsuke_Sub\n\nRegarding the use of Nitsuke's images : \nhttps://t.co/pgB2I7CM5q",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 21,
+                "start": 10,
+                "tag": "NitsukeArt"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 51,
+                "start": 39,
+                "username": "Nitsuke_Sub"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "twitter.com/Nitsuke_Plague…",
+                "end": 117,
+                "expanded_url": "https://twitter.com/Nitsuke_Plague/status/1354012074775441408",
+                "start": 94,
+                "url": "https://t.co/pgB2I7CM5q"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "patreon.com/nitsuke",
+                "end": 23,
+                "expanded_url": "http://patreon.com/nitsuke",
+                "start": 0,
+                "url": "https://t.co/PzSUoLYiKP"
+              }
+            ]
+          }
+        },
+        "id": "1041214578074431488",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123052850054090918",
+        "name": "煮付 Nitsuke / ペストマスクとスーツ",
+        "pinned_tweet_id": "1972656347587154147",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1041214578074431488/1638276573",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1050783900375572486/n_MRywDC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 83416,
+          "following_count": 4639,
+          "like_count": 6072,
+          "listed_count": 301,
+          "media_count": 2779,
+          "tweet_count": 9054
+        },
+        "url": "https://t.co/PzSUoLYiKP",
+        "username": "Nitsuke_Plague",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

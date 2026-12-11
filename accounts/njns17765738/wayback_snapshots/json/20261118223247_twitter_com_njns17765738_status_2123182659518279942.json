@@ -1,0 +1,214 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560293997884481536",
+    "conversation_id": "2123182659518279942",
+    "created_at": "2026-11-18T22:32:47.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T23:32:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123182659518279942"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2061887387266125824",
+          "start": 3,
+          "username": "Kumorimomoko"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123182659518279942",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122932219538792494",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Kumorimomoko: 就是那个医生我神经好痛呀给我开五盒150毫克的那个什么林呀敢给我开加巴喷丁你就死定了我只是神经痛呀医生你说你要报警抓我是什么意思呀药物滥用又是什么意思呀我从农村来医院开一次药不容易呀你赶紧开给我呀顺便再给我拿十盒思诺思过来最好这个挂号费也给我…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560293997884481536",
+        "conversation_id": "2123182659518279942",
+        "created_at": "2026-11-18T22:32:47.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T23:32:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123182659518279942"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2061887387266125824",
+              "start": 3,
+              "username": "Kumorimomoko"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123182659518279942",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122932219538792494",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Kumorimomoko: 就是那个医生我神经好痛呀给我开五盒150毫克的那个什么林呀敢给我开加巴喷丁你就死定了我只是神经痛呀医生你说你要报警抓我是什么意思呀药物滥用又是什么意思呀我从农村来医院开一次药不容易呀你赶紧开给我呀顺便再给我拿十盒思诺思过来最好这个挂号费也给我…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2061887387266125824",
+        "conversation_id": "2122932219538792494",
+        "created_at": "2026-11-18T05:57:37.000Z",
+        "display_text_range": [
+          0,
+          124
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T06:57:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122932219538792494"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122932219538792494",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3802,
+          "like_count": 83,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "就是那个医生我神经好痛呀给我开五盒150毫克的那个什么林呀敢给我开加巴喷丁你就死定了我只是神经痛呀医生你说你要报警抓我是什么意思呀药物滥用又是什么意思呀我从农村来医院开一次药不容易呀你赶紧开给我呀顺便再给我拿十盒思诺思过来最好这个挂号费也给我退一下"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2123182659518279942",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 969,
+          "following_count": 782,
+          "like_count": 2757,
+          "listed_count": 1,
+          "media_count": 168,
+          "tweet_count": 1527
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-02T19:08:37.000Z",
+        "description": "桃糍/Kumori｜10｜重抑重焦解离ADHD｜爱好欧迪歌手日风早巽｜你的态度=我的态度｜不回你评论是因为我智商低不知道该回什么\n希望大家都能幸福\n🚪52纯绿可以获得一个电子宠物\n男朋友@zka2in",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 100,
+                "start": 93,
+                "username": "zka2in"
+              }
+            ]
+          }
+        },
+        "id": "2061887387266125824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123072360265990602",
+        "name": "普瑞巴林老婆",
+        "pinned_tweet_id": "2120038710393909620",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2061887387266125824/1793435006",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120110132952702976/jrNhCnC2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 645,
+          "following_count": 349,
+          "like_count": 628,
+          "listed_count": 1,
+          "media_count": 137,
+          "tweet_count": 1323
+        },
+        "url": "",
+        "username": "Kumorimomoko",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

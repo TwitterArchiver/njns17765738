@@ -1,0 +1,320 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108951233364885505"
+      ],
+      "media_source_tweet_id": [
+        "2108951255741542781"
+      ]
+    },
+    "author_id": "1560293997884481536",
+    "conversation_id": "2109236527322759401",
+    "created_at": "2026-10-11T10:55:50.000Z",
+    "display_text_range": [
+      0,
+      116
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T11:55:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109236527322759401"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1487738223036145671",
+          "start": 3,
+          "username": "shafran_music"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/C0E2QsOfTZ",
+          "end": 116,
+          "expanded_url": "https://x.com/shafran_music/status/2108951255741542781/photo/1",
+          "media_key": "3_2108951233364885505",
+          "start": 93,
+          "url": "https://t.co/C0E2QsOfTZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109236527322759401",
+    "lang": "ru",
+    "media_metadata": [
+      {
+        "media_key": "3_2108951233364885505"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 140
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108951255741542781",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @shafran_music: Генерить готофотки в ИИ воняет слабостью\n\nя свою настоящую из 2013 выложу https://t.co/C0E2QsOfTZ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2108951233364885505",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUR_-RlWAAE00FC.jpg",
+        "width": 2725
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108951233364885505"
+          ],
+          "media_source_tweet_id": [
+            "2108951255741542781"
+          ]
+        },
+        "author_id": "1560293997884481536",
+        "conversation_id": "2109236527322759401",
+        "created_at": "2026-10-11T10:55:50.000Z",
+        "display_text_range": [
+          0,
+          116
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T11:55:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109236527322759401"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1487738223036145671",
+              "start": 3,
+              "username": "shafran_music"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/C0E2QsOfTZ",
+              "end": 116,
+              "expanded_url": "https://x.com/shafran_music/status/2108951255741542781/photo/1",
+              "media_key": "3_2108951233364885505",
+              "start": 93,
+              "url": "https://t.co/C0E2QsOfTZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109236527322759401",
+        "lang": "ru",
+        "media_metadata": [
+          {
+            "media_key": "3_2108951233364885505"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 140
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108951255741542781",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @shafran_music: Генерить готофотки в ИИ воняет слабостью\n\nя свою настоящую из 2013 выложу https://t.co/C0E2QsOfTZ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108951233364885505"
+          ]
+        },
+        "author_id": "1487738223036145671",
+        "conversation_id": "2108951255741542781",
+        "created_at": "2026-10-10T16:02:16.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T17:02:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108951255741542781"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/C0E2QsOfTZ",
+              "end": 97,
+              "expanded_url": "https://x.com/shafran_music/status/2108951255741542781/photo/1",
+              "media_key": "3_2108951233364885505",
+              "start": 74,
+              "url": "https://t.co/C0E2QsOfTZ"
+            },
+            {
+              "display_url": "x.com/fieva9/status/…",
+              "end": 121,
+              "expanded_url": "https://twitter.com/fieva9/status/2108917674839244854",
+              "start": 98,
+              "url": "https://t.co/9dlMV4vq8Q"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108951255741542781",
+        "lang": "ru",
+        "media_metadata": [
+          {
+            "media_key": "3_2108951233364885505"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 107,
+          "impression_count": 40278,
+          "like_count": 3453,
+          "quote_count": 16,
+          "reply_count": 37,
+          "retweet_count": 140
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108917674839244854",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Генерить готофотки в ИИ воняет слабостью\n\nя свою настоящую из 2013 выложу https://t.co/C0E2QsOfTZ https://t.co/9dlMV4vq8Q"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2109236527322759401",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 827,
+          "following_count": 688,
+          "like_count": 2538,
+          "listed_count": 1,
+          "media_count": 162,
+          "tweet_count": 1438
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-01-30T10:44:20.000Z",
+        "description": "Photographer, music composer, guitarist, violinist.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "taplink.cc/autumnshafran",
+                "end": 23,
+                "expanded_url": "https://taplink.cc/autumnshafran",
+                "start": 0,
+                "url": "https://t.co/Dds3ItEsM1"
+              }
+            ]
+          }
+        },
+        "id": "1487738223036145671",
+        "is_identity_verified": false,
+        "location": "Москва, Россия",
+        "most_recent_tweet_id": "2109233714290905244",
+        "name": "батя джендерфака",
+        "pinned_tweet_id": "2077321523103215853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1487738223036145671/1782583243",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2070929872193544192/Wsv5Uqg-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 249,
+          "following_count": 126,
+          "like_count": 80727,
+          "listed_count": 4,
+          "media_count": 786,
+          "tweet_count": 6156
+        },
+        "url": "https://t.co/Dds3ItEsM1",
+        "username": "shafran_music",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

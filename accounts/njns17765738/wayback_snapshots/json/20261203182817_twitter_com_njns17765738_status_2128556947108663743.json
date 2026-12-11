@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560293997884481536",
+    "conversation_id": "2128556947108663743",
+    "created_at": "2026-12-03T18:28:17.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T19:28:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128556947108663743"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "366079144",
+          "start": 3,
+          "username": "Pinnk_Lotus"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128556947108663743",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 63
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128460075455111191",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Pinnk_Lotus: When the heart\nis restless\nand the mind\nunquiet\nMusic is the one true \nanchor\na balm to the soul\nlike a warm \nsummer breez…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560293997884481536",
+        "conversation_id": "2128556947108663743",
+        "created_at": "2026-12-03T18:28:17.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T19:28:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128556947108663743"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "366079144",
+              "start": 3,
+              "username": "Pinnk_Lotus"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128556947108663743",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 63
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128460075455111191",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Pinnk_Lotus: When the heart\nis restless\nand the mind\nunquiet\nMusic is the one true \nanchor\na balm to the soul\nlike a warm \nsummer breez…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "366079144",
+        "conversation_id": "2128460075455111191",
+        "created_at": "2026-12-03T12:03:21.000Z",
+        "display_text_range": [
+          0,
+          279
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T13:03:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128460075455111191"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128460075455111191",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {},
+          "text": "When the heart\nis restless\nand the mind\nunquiet\nMusic is the one true \nanchor\na balm to the soul\nlike a warm \nsummer breeze \nlike a whiff\nof jasmine wafting\nacross a cool\nsummer night\nfills the heart\nand uplifts \nthe spirit \neach note\na haunting \nmelody \na symphony \nfor the soul \n\n~PinkLotus"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 103,
+          "impression_count": 154811,
+          "like_count": 960,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 63
+        },
+        "reply_settings": "everyone",
+        "text": "When the heart\nis restless\nand the mind\nunquiet\nMusic is the one true \nanchor\na balm to the soul\nlike a warm \nsummer breeze \nlike a whiff\nof jasmine wafting\nacross a cool\nsummer night\nfills the heart\nand uplifts \nthe spirit \neach note\na haunting \nmelody \na symphony \nfor the soul"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "🔪🩸｜od｜碎碎念｜精神病｜互fo｜不安会拉黑\n中文O/한국어O \n不善社交 只想认识同类\n频道：https://t.co/9eIr4hMnjB",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/+gApaOPquHyIzM…",
+                "end": 72,
+                "expanded_url": "https://t.me/+gApaOPquHyIzMzA1",
+                "start": 49,
+                "url": "https://t.co/9eIr4hMnjB"
+              }
+            ]
+          }
+        },
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2128556947108663743",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1000,
+          "following_count": 793,
+          "like_count": 2921,
+          "listed_count": 1,
+          "media_count": 166,
+          "tweet_count": 1558
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-09-01T14:49:33.000Z",
+        "description": "Nationalist!🇮🇳 JMC/DU. Wife & Mom. Anthophile. No DMs pls. Pranic healer. नेति नेति न ह्येतस्मादिति नेत्यन्यत्परमस्ति",
+        "id": "366079144",
+        "is_identity_verified": false,
+        "location": "World",
+        "most_recent_tweet_id": "2128468174974968315",
+        "name": "Pink Lotus🪷",
+        "pinned_tweet_id": "2015259792470925351",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/366079144/1727860155",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125206281908826112/YcbE7Twb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1971,
+          "following_count": 1170,
+          "like_count": 70825,
+          "listed_count": 3,
+          "media_count": 951,
+          "tweet_count": 17819
+        },
+        "url": "",
+        "username": "Pinnk_Lotus",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

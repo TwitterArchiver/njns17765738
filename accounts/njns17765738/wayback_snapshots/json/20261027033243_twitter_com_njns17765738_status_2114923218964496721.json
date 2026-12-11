@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560293997884481536",
+    "conversation_id": "2114923218964496721",
+    "created_at": "2026-10-27T03:32:43.000Z",
+    "display_text_range": [
+      0,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T04:32:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114923218964496721"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1935828166960177152",
+          "start": 3,
+          "username": "zouz0201"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114923218964496721",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 63
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114667562474905618",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @zouz0201: 想象一下我是你的父母忽视你的一切情感需求，在你爆发怒火或者死意的时候懵逼地问你怎么了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560293997884481536",
+        "conversation_id": "2114923218964496721",
+        "created_at": "2026-10-27T03:32:43.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T04:32:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114923218964496721"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1935828166960177152",
+              "start": 3,
+              "username": "zouz0201"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114923218964496721",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 63
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114667562474905618",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @zouz0201: 想象一下我是你的父母忽视你的一切情感需求，在你爆发怒火或者死意的时候懵逼地问你怎么了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1935828166960177152",
+        "conversation_id": "2114667562474905618",
+        "created_at": "2026-10-26T10:36:50.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T11:36:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114667562474905618"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114667562474905618",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 11451,
+          "like_count": 561,
+          "quote_count": 7,
+          "reply_count": 53,
+          "retweet_count": 63
+        },
+        "reply_settings": "everyone",
+        "text": "想象一下我是你的父母忽视你的一切情感需求，在你爆发怒火或者死意的时候懵逼地问你怎么了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2114923218964496721",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 829,
+          "following_count": 697,
+          "like_count": 2639,
+          "listed_count": 1,
+          "media_count": 166,
+          "tweet_count": 1469
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-19T22:33:12.000Z",
+        "description": "网络已死 我却新生",
+        "id": "1935828166960177152",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114830742085841208",
+        "name": "失败作",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1935828166960177152/1751162419",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114275160815816704/kckEpiC5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 738,
+          "following_count": 102,
+          "like_count": 1269,
+          "listed_count": 1,
+          "media_count": 30,
+          "tweet_count": 874
+        },
+        "url": "",
+        "username": "zouz0201",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

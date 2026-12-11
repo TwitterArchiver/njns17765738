@@ -1,0 +1,321 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560293997884481536",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      }
+    ],
+    "conversation_id": "2130150824072605709",
+    "created_at": "2026-12-08T04:01:47.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T05:01:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130150824072605709"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2069070474269868034",
+          "start": 3,
+          "username": "meyuyume121"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130150824072605709",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 37
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129943586213163484",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @meyuyume121: 刁迈乎娘化：小希！\n\n病娇：把人民当成绝对不能失去的所有物\n占有欲：人民只能属于他\n控制欲：必须掌握人民的一切\n零容忍批评：任何质疑都视为对他的伤害，绝不允许存在！\n\n爱好读书，踢足球，游泳和看电影！\n喜欢吃包子和腊肉蛋炒饭，喜欢的角色是小熊维…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2500,
+        "media_key": "3_2129943571017117697",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY8UZJYaMAEpFYT.jpg",
+        "width": 2500
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560293997884481536",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          }
+        ],
+        "conversation_id": "2130150824072605709",
+        "created_at": "2026-12-08T04:01:47.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T05:01:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130150824072605709"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2069070474269868034",
+              "start": 3,
+              "username": "meyuyume121"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130150824072605709",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 37
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129943586213163484",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @meyuyume121: 刁迈乎娘化：小希！\n\n病娇：把人民当成绝对不能失去的所有物\n占有欲：人民只能属于他\n控制欲：必须掌握人民的一切\n零容忍批评：任何质疑都视为对他的伤害，绝不允许存在！\n\n爱好读书，踢足球，游泳和看电影！\n喜欢吃包子和腊肉蛋炒饭，喜欢的角色是小熊维…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129943571017117697"
+          ]
+        },
+        "author_id": "2069070474269868034",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          }
+        ],
+        "conversation_id": "2129943586213163484",
+        "created_at": "2026-12-07T14:18:18.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T15:18:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129943586213163484"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2MW7mLXmt2",
+              "end": 168,
+              "expanded_url": "https://x.com/meyuyume121/status/2129943586213163484/photo/1",
+              "media_key": "3_2129943571017117697",
+              "start": 145,
+              "url": "https://t.co/2MW7mLXmt2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129943586213163484",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129943571017117697"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 86,
+          "impression_count": 16208,
+          "like_count": 388,
+          "quote_count": 10,
+          "reply_count": 17,
+          "retweet_count": 37
+        },
+        "reply_settings": "everyone",
+        "text": "刁迈乎娘化：小希！\n\n病娇：把人民当成绝对不能失去的所有物\n占有欲：人民只能属于他\n控制欲：必须掌握人民的一切\n零容忍批评：任何质疑都视为对他的伤害，绝不允许存在！\n\n爱好读书，踢足球，游泳和看电影！\n喜欢吃包子和腊肉蛋炒饭，喜欢的角色是小熊维尼（有傲娇雌小鬼属性，所以表面上很讨厌维尼） https://t.co/2MW7mLXmt2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "🔪🩸｜od｜碎碎念｜精神病｜互fo｜不安会拉黑\n中文O/한국어O \n不善社交 只想认识同类\n频道：https://t.co/9eIr4hMnjB",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/+gApaOPquHyIzM…",
+                "end": 72,
+                "expanded_url": "https://t.me/+gApaOPquHyIzMzA1",
+                "start": 49,
+                "url": "https://t.co/9eIr4hMnjB"
+              }
+            ]
+          }
+        },
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2130150824072605709",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1002,
+          "following_count": 797,
+          "like_count": 2961,
+          "listed_count": 1,
+          "media_count": 166,
+          "tweet_count": 1572
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-22T14:52:26.000Z",
+        "description": "叫我yume/优米\nod | 自傷 | cosplay\nip🇭🇰🇭🇰🇭🇰香港\n12年\n生理女心理女\n神聖かまってちゃん丨李志\n查主页成分回关\n🚪52好友位，不接线下\n我宝宝 @BobYuanmp\n小号 @yume0u0121",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 97,
+                "start": 87,
+                "username": "BobYuanmp"
+              },
+              {
+                "end": 112,
+                "start": 101,
+                "username": "yume0u0121"
+              }
+            ]
+          }
+        },
+        "id": "2069070474269868034",
+        "is_identity_verified": false,
+        "location": "HONG KONG",
+        "most_recent_tweet_id": "2130141858819191207",
+        "name": "yume（不搞黄）",
+        "pinned_tweet_id": "2129489184780091792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2069070474269868034/1782140413",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113620970418343936/azmZLjkl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 671,
+          "following_count": 363,
+          "like_count": 997,
+          "listed_count": 0,
+          "media_count": 316,
+          "tweet_count": 997
+        },
+        "url": "",
+        "username": "meyuyume121",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560293997884481536",
+    "conversation_id": "2130551672665690470",
+    "created_at": "2026-12-09T06:34:37.000Z",
+    "display_text_range": [
+      0,
+      111
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T07:34:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130551672665690470"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1998935835308064768",
+          "start": 3,
+          "username": "johnnyflippingc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130551672665690470",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2072
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130157140119593125",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @johnnyflippingc: hate it when people say my scars are battle scars no bitch these are my self harm scars😭😭😭"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560293997884481536",
+        "conversation_id": "2130551672665690470",
+        "created_at": "2026-12-09T06:34:37.000Z",
+        "display_text_range": [
+          0,
+          111
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T07:34:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130551672665690470"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1998935835308064768",
+              "start": 3,
+              "username": "johnnyflippingc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130551672665690470",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2072
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130157140119593125",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @johnnyflippingc: hate it when people say my scars are battle scars no bitch these are my self harm scars😭😭😭"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1998935835308064768",
+        "conversation_id": "2130157140119593125",
+        "created_at": "2026-12-08T04:26:53.000Z",
+        "display_text_range": [
+          0,
+          90
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T05:26:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130157140119593125"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130157140119593125",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 127,
+          "impression_count": 39389,
+          "like_count": 7569,
+          "quote_count": 24,
+          "reply_count": 27,
+          "retweet_count": 2072
+        },
+        "reply_settings": "everyone",
+        "text": "hate it when people say my scars are battle scars no bitch these are my self harm scars😭😭😭"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "🔪🩸｜od｜碎碎念｜精神病｜互fo｜不安会屏蔽\n中文O/한국어O \n不善社交 只想认识同类\n频道：https://t.co/9eIr4hMnjB",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/+gApaOPquHyIzM…",
+                "end": 72,
+                "expanded_url": "https://t.me/+gApaOPquHyIzMzA1",
+                "start": 49,
+                "url": "https://t.co/9eIr4hMnjB"
+              }
+            ]
+          }
+        },
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2130551672665690470",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 974,
+          "following_count": 824,
+          "like_count": 3056,
+          "listed_count": 1,
+          "media_count": 165,
+          "tweet_count": 1575
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-11T02:00:49.000Z",
+        "description": "I just rebranded I was 🧁ጋohnnyርade🩹 before!\n\nhttps://t.co/FXw91dLVc9\n\nL🕊️ (sniped oomf)",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "timtoom.straw.page",
+                "end": 68,
+                "expanded_url": "https://timtoom.straw.page",
+                "start": 45,
+                "url": "https://t.co/FXw91dLVc9"
+              }
+            ]
+          }
+        },
+        "id": "1998935835308064768",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130545254491099595",
+        "name": "ʇıмʇσσм || shtwt⚔️",
+        "pinned_tweet_id": "2129798058313662933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1998935835308064768/1795813116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126419855687479296/q90L36Ox_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 253,
+          "following_count": 178,
+          "like_count": 16867,
+          "listed_count": 0,
+          "media_count": 29,
+          "tweet_count": 2473
+        },
+        "url": "",
+        "username": "johnnyflippingc",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

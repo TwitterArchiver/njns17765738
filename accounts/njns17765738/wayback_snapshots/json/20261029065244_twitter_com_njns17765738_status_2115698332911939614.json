@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560293997884481536",
+    "conversation_id": "2115032317265944818",
+    "created_at": "2026-10-29T06:52:44.000Z",
+    "display_text_range": [
+      31,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T07:52:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115698332911939614"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1972497129550860288",
+          "start": 0,
+          "username": "Isolation8964"
+        },
+        {
+          "end": 30,
+          "id": "2068390546192879617",
+          "start": 15,
+          "username": "TranquilityQAQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115698332911939614",
+    "in_reply_to_user_id": "1972497129550860288",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115106136957608037",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Isolation8964 @TranquilityQAQ 我操笑死我了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560293997884481536",
+        "conversation_id": "2115032317265944818",
+        "created_at": "2026-10-29T06:52:44.000Z",
+        "display_text_range": [
+          31,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T07:52:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115698332911939614"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1972497129550860288",
+              "start": 0,
+              "username": "Isolation8964"
+            },
+            {
+              "end": 30,
+              "id": "2068390546192879617",
+              "start": 15,
+              "username": "TranquilityQAQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115698332911939614",
+        "in_reply_to_user_id": "1972497129550860288",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115106136957608037",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Isolation8964 @TranquilityQAQ 我操笑死我了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1972497129550860288",
+        "conversation_id": "2115032317265944818",
+        "created_at": "2026-10-27T15:39:34.000Z",
+        "display_text_range": [
+          16,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T16:39:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115106136957608037"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2068390546192879617",
+              "start": 0,
+              "username": "TranquilityQAQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115106136957608037",
+        "in_reply_to_user_id": "2068390546192879617",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 14,
+          "impression_count": 20196,
+          "like_count": 1277,
+          "quote_count": 3,
+          "reply_count": 32,
+          "retweet_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115032317265944818",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TranquilityQAQ 前两字还种族歧视了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2115698332911939614",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 829,
+          "following_count": 699,
+          "like_count": 2671,
+          "listed_count": 1,
+          "media_count": 166,
+          "tweet_count": 1473
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-29T03:03:36.000Z",
+        "description": "成分Follow|10高二|CN/EN|LGBT+友好|自由派|音游人|粉蛆与瞎骂蛆勿扰\n爱个体而非集体/痛恨霸凌与洗脑\n问我: https://t.co/mUxacbDtRC\n子账: @Isolation1126 @IsoAntiloss",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 107,
+                "start": 93,
+                "username": "Isolation1126"
+              },
+              {
+                "end": 120,
+                "start": 108,
+                "username": "IsoAntiloss"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/hereis1so",
+                "end": 88,
+                "expanded_url": "http://ngl.link/hereis1so",
+                "start": 65,
+                "url": "https://t.co/mUxacbDtRC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/IsosNotice",
+                "end": 23,
+                "expanded_url": "http://t.me/IsosNotice",
+                "start": 0,
+                "url": "https://t.co/lEYNInHu2K"
+              }
+            ]
+          }
+        },
+        "id": "1972497129550860288",
+        "is_identity_verified": false,
+        "location": "Internet",
+        "most_recent_tweet_id": "2115686256730579351",
+        "name": "Is0.",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1972497129550860288/1777825629",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092784137187041280/9WWVwoEq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 883,
+          "following_count": 271,
+          "like_count": 5958,
+          "listed_count": 1,
+          "media_count": 549,
+          "tweet_count": 2364
+        },
+        "url": "https://t.co/lEYNInHu2K",
+        "username": "Isolation8964",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-20T17:49:46.000Z",
+        "description": "欢迎理性友好平等交流(｡•̀ᴗ-)ok😸\n润学|薄肌l英语|复利\n有登味儿的滚一边去",
+        "id": "2068390546192879617",
+        "is_identity_verified": true,
+        "location": "巨婴国",
+        "most_recent_tweet_id": "2115684037411090721",
+        "name": "森屿",
+        "pinned_tweet_id": "2114427230059413689",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2068390546192879617/1791220859",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103188144908816384/Wcq_Y4X6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4452,
+          "following_count": 4448,
+          "like_count": 5772,
+          "listed_count": 1,
+          "media_count": 222,
+          "tweet_count": 4459
+        },
+        "url": "",
+        "username": "TranquilityQAQ",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560293997884481536",
+    "conversation_id": "2100639645482766804",
+    "created_at": "2026-10-16T14:35:32.000Z",
+    "display_text_range": [
+      16,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T15:35:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111103755500585217"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1883580667239223296",
+          "start": 0,
+          "username": "heteroneedhelp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111103755500585217",
+    "in_reply_to_user_id": "1883580667239223296",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2100639645482766804",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@heteroneedhelp 我想你了老大你去哪了"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 29090,
+        "height": 720,
+        "media_key": "7_1726565546051973120",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1726565546051973120/pu/img/nexDvKIirS411i9i.jpg",
+        "public_metrics": {
+          "view_count": 2029348
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1726565546051973120/pu/vid/avc1/480x270/ATSdQ9DXoHDw2SI1.mp4?tag=12"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1726565546051973120/pu/vid/avc1/640x360/FD8obOhbEzK3N-uL.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1726565546051973120/pu/vid/avc1/1280x720/LKGi0kjFRkgxE5Le.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1726565546051973120/pu/pl/t_7EhmhnAdU2ynwz.m3u8?tag=12"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560293997884481536",
+        "conversation_id": "2100639645482766804",
+        "created_at": "2026-10-16T14:35:32.000Z",
+        "display_text_range": [
+          16,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T15:35:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111103755500585217"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1883580667239223296",
+              "start": 0,
+              "username": "heteroneedhelp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111103755500585217",
+        "in_reply_to_user_id": "1883580667239223296",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2100639645482766804",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@heteroneedhelp 我想你了老大你去哪了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1726565546051973120"
+          ],
+          "media_source_tweet_id": [
+            "1726565628562346096"
+          ]
+        },
+        "author_id": "1883580667239223296",
+        "conversation_id": "2100639645482766804",
+        "created_at": "2026-09-17T17:34:54.000Z",
+        "display_text_range": [
+          0,
+          145
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-17T18:34:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2100639645482766804"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/FDM06xkbjD",
+              "end": 145,
+              "expanded_url": "https://x.com/rayray__36/status/1726565628562346096/video/1",
+              "media_key": "7_1726565546051973120",
+              "start": 122,
+              "url": "https://t.co/FDM06xkbjD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2100639645482766804",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "7_1726565546051973120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 1560,
+          "impression_count": 464768,
+          "like_count": 4701,
+          "quote_count": 10,
+          "reply_count": 16,
+          "retweet_count": 163
+        },
+        "reply_settings": "everyone",
+        "text": "穿着黑色高领毛衣戴着银色耳钉还是顺毛加上这个下颌线在沙发上给女生舔穴观赏性好强、、一下子想到好多代餐、、女生也是好敏感哦腿一直在抖一直在往前蹿呢、、感觉像是第一次被这样舔穴又害羞又不适应的但是因为男生让她一定要试一试努力撑着让自己不要往前逃呢 https://t.co/FDM06xkbjD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2111103755500585217",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 828,
+          "following_count": 693,
+          "like_count": 2567,
+          "listed_count": 1,
+          "media_count": 165,
+          "tweet_count": 1457
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-26T18:20:10.000Z",
+        "description": "nsfw｜文笔不太好但是看得很多所以发发bg代餐！！！一爱女在我这必须吃上好的！！！内容是sweettalk和服务型男主为主，主要是指奸和舔穴",
+        "id": "1883580667239223296",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2105422580140355948",
+        "name": "一爱女必须吃点好的",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883580667239223296/1749258355",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2069815753570725888/bln_0GyL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 289362,
+          "following_count": 32,
+          "like_count": 1513,
+          "listed_count": 278,
+          "media_count": 207,
+          "tweet_count": 510
+        },
+        "url": "",
+        "username": "heteroneedhelp",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

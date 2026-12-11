@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560293997884481536",
+    "conversation_id": "2130258741937459432",
+    "created_at": "2026-12-08T11:10:37.000Z",
+    "display_text_range": [
+      0,
+      69
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T12:10:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130258741937459432"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1633768458465714177",
+          "start": 3,
+          "username": "biggNedu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130258741937459432",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4489
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130007210616930619",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @biggNedu: “If I were you…”\n\nIf you were me, you'd commit suicide."
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560293997884481536",
+        "conversation_id": "2130258741937459432",
+        "created_at": "2026-12-08T11:10:37.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T12:10:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130258741937459432"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1633768458465714177",
+              "start": 3,
+              "username": "biggNedu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130258741937459432",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4489
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130007210616930619",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @biggNedu: “If I were you…”\n\nIf you were me, you'd commit suicide."
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1633768458465714177",
+        "conversation_id": "2130007210616930619",
+        "created_at": "2026-12-07T18:31:07.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T19:31:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130007210616930619"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130007210616930619",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 503,
+          "impression_count": 158695,
+          "like_count": 16920,
+          "quote_count": 61,
+          "reply_count": 35,
+          "retweet_count": 4489
+        },
+        "reply_settings": "everyone",
+        "text": "“If I were you…”\n\nIf you were me, you'd commit suicide."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "🔪🩸｜od｜碎碎念｜精神病｜互fo｜不安会拉黑\n中文O/한국어O \n不善社交 只想认识同类\n频道：https://t.co/9eIr4hMnjB",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/+gApaOPquHyIzM…",
+                "end": 72,
+                "expanded_url": "https://t.me/+gApaOPquHyIzMzA1",
+                "start": 49,
+                "url": "https://t.co/9eIr4hMnjB"
+              }
+            ]
+          }
+        },
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2130258741937459432",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1002,
+          "following_count": 797,
+          "like_count": 2993,
+          "listed_count": 1,
+          "media_count": 166,
+          "tweet_count": 1577
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-09T09:55:40.000Z",
+        "description": "",
+        "id": "1633768458465714177",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130246011201147308",
+        "name": "$BN 🖤",
+        "pinned_tweet_id": "2129298087260647572",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060339619074326529/9zxFN4TY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1690,
+          "following_count": 1253,
+          "like_count": 43181,
+          "listed_count": 0,
+          "media_count": 107,
+          "tweet_count": 35819
+        },
+        "url": "",
+        "username": "biggNedu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

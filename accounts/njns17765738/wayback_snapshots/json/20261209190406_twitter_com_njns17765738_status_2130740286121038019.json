@@ -1,0 +1,334 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560293997884481536",
+    "conversation_id": "2130622458579521571",
+    "created_at": "2026-12-09T19:04:06.000Z",
+    "display_text_range": [
+      9,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T20:04:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130740286121038019"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2195333496",
+          "start": 0,
+          "username": "PIRSAGO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130740286121038019",
+    "in_reply_to_user_id": "2195333496",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130622458579521571",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@PIRSAGO 啊啊啊啊啊啊"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 58766,
+        "height": 790,
+        "media_key": "13_2130622409644589056",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2130622409644589056/img/-VsUYCRzvbSPAOUK.jpg",
+        "public_metrics": {
+          "view_count": 41682
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130622409644589056/vid/avc1/320x350/CoAYngrsxNSpFElY.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130622409644589056/vid/avc1/480x526/FpBTZY1ZvtPtEBkM.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130622409644589056/vid/avc1/720x790/VbV_nO0bc8leG4ZG.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2130622409644589056/pl/Em_LLKcprPZrQ7Nq.m3u8"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "height": 3000,
+        "media_key": "3_2130622446583898112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZF9058bYAAkg40.jpg",
+        "width": 4000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560293997884481536",
+        "conversation_id": "2130622458579521571",
+        "created_at": "2026-12-09T19:04:06.000Z",
+        "display_text_range": [
+          9,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T20:04:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130740286121038019"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2195333496",
+              "start": 0,
+              "username": "PIRSAGO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130740286121038019",
+        "in_reply_to_user_id": "2195333496",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130622458579521571",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PIRSAGO 啊啊啊啊啊啊"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2130622409644589056",
+            "3_2130622446583898112"
+          ]
+        },
+        "author_id": "2195333496",
+        "conversation_id": "2130622458579521571",
+        "created_at": "2026-12-09T11:15:53.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T12:15:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130622458579521571"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/l8jiVB81gf",
+              "end": 38,
+              "expanded_url": "https://x.com/PIRSAGO/status/2130622458579521571/video/1",
+              "media_key": "13_2130622409644589056",
+              "start": 15,
+              "url": "https://t.co/l8jiVB81gf"
+            },
+            {
+              "display_url": "pic.x.com/l8jiVB81gf",
+              "end": 38,
+              "expanded_url": "https://x.com/PIRSAGO/status/2130622458579521571/photo/2",
+              "media_key": "3_2130622446583898112",
+              "start": 15,
+              "url": "https://t.co/l8jiVB81gf"
+            },
+            {
+              "display_url": "x.com/mingqian_nailv…",
+              "end": 62,
+              "expanded_url": "https://twitter.com/mingqian_nailv/status/2130068640343204216",
+              "start": 39,
+              "url": "https://t.co/dgLgv0EaK5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130622458579521571",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "13_2130622409644589056"
+          },
+          {
+            "media_key": "3_2130622446583898112"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 176,
+          "impression_count": 80096,
+          "like_count": 1236,
+          "quote_count": 12,
+          "reply_count": 43,
+          "retweet_count": 207
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130068640343204216",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "주옷같은 베이비 보존 법칙 https://t.co/l8jiVB81gf https://t.co/dgLgv0EaK5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "🔪🩸｜od｜碎碎念｜精神病｜互fo｜不安会屏蔽\n中文O/한국어O \n不善社交 只想认识同类\n频道：https://t.co/9eIr4hMnjB",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/+gApaOPquHyIzM…",
+                "end": 72,
+                "expanded_url": "https://t.me/+gApaOPquHyIzMzA1",
+                "start": 49,
+                "url": "https://t.co/9eIr4hMnjB"
+              }
+            ]
+          }
+        },
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2130740286121038019",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 975,
+          "following_count": 824,
+          "like_count": 3099,
+          "listed_count": 1,
+          "media_count": 166,
+          "tweet_count": 1580
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-11-15T04:07:33.000Z",
+        "description": "365일 교정 中 이지만 글씨쓰기는 절겁습니다✨️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pushoong.com/ask/5967545108",
+                "end": 23,
+                "expanded_url": "https://pushoong.com/ask/5967545108",
+                "start": 0,
+                "url": "https://t.co/y8VlfgfEtF"
+              }
+            ]
+          }
+        },
+        "id": "2195333496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130622458579521571",
+        "name": "피르사",
+        "pinned_tweet_id": "2117464284729049486",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2195333496/1717817611",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2065625862452781056/jo-nrvbo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1421,
+          "following_count": 7,
+          "like_count": 971,
+          "listed_count": 8,
+          "media_count": 1428,
+          "tweet_count": 1705
+        },
+        "url": "https://t.co/y8VlfgfEtF",
+        "username": "PIRSAGO",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,514 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2123411179821219840"
+      ],
+      "media_source_tweet_id": [
+        "2123411408142336440"
+      ]
+    },
+    "author_id": "1560293997884481536",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+          "id": "856568905648578560",
+          "name": "Grand Theft Auto"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+          "id": "856568905648578560",
+          "name": "Grand Theft Auto"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      }
+    ],
+    "conversation_id": "2123700337081213208",
+    "created_at": "2026-11-20T08:49:51.000Z",
+    "display_text_range": [
+      0,
+      73
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T09:49:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123700337081213208"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1716991578705649664",
+          "start": 3,
+          "username": "jelllyluvie"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/4SS68VhCxh",
+          "end": 73,
+          "expanded_url": "https://x.com/jelllyluvie/status/2123411408142336440/video/1",
+          "media_key": "13_2123411179821219840",
+          "start": 50,
+          "url": "https://t.co/4SS68VhCxh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123700337081213208",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2123411179821219840"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4089
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123411408142336440",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @jelllyluvie: gta 6: red velvet loading screen https://t.co/4SS68VhCxh"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 23336,
+        "height": 1080,
+        "media_key": "13_2123411179821219840",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123411179821219840/img/TOnzd1lIGF6E5JzP.jpg",
+        "public_metrics": {
+          "view_count": 74286
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123411179821219840/vid/avc1/480x270/MrLIjD3etJcyWcdg.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123411179821219840/vid/avc1/640x360/2pzm2wIQM3_lYHsI.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123411179821219840/vid/avc1/1280x720/UAG2-OO5xcqx32d8.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2123411179821219840/pl/KimgxTAbY40SRgJv.m3u8?tag=14&v=cfc"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123411179821219840"
+          ],
+          "media_source_tweet_id": [
+            "2123411408142336440"
+          ]
+        },
+        "author_id": "1560293997884481536",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "856568905648578560",
+              "name": "Grand Theft Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "856568905648578560",
+              "name": "Grand Theft Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          }
+        ],
+        "conversation_id": "2123700337081213208",
+        "created_at": "2026-11-20T08:49:51.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T09:49:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123700337081213208"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1716991578705649664",
+              "start": 3,
+              "username": "jelllyluvie"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/4SS68VhCxh",
+              "end": 73,
+              "expanded_url": "https://x.com/jelllyluvie/status/2123411408142336440/video/1",
+              "media_key": "13_2123411179821219840",
+              "start": 50,
+              "url": "https://t.co/4SS68VhCxh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123700337081213208",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2123411179821219840"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4089
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123411408142336440",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @jelllyluvie: gta 6: red velvet loading screen https://t.co/4SS68VhCxh"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123411179821219840"
+          ]
+        },
+        "author_id": "1716991578705649664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "856568905648578560",
+              "name": "Grand Theft Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "856568905648578560",
+              "name": "Grand Theft Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          }
+        ],
+        "conversation_id": "2123411408142336440",
+        "created_at": "2026-11-19T13:41:45.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T14:41:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123411408142336440"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4SS68VhCxh",
+              "end": 56,
+              "expanded_url": "https://x.com/jelllyluvie/status/2123411408142336440/video/1",
+              "media_key": "13_2123411179821219840",
+              "start": 33,
+              "url": "https://t.co/4SS68VhCxh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123411408142336440",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2123411179821219840"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1560,
+          "impression_count": 188071,
+          "like_count": 16392,
+          "quote_count": 71,
+          "reply_count": 26,
+          "retweet_count": 4089
+        },
+        "reply_settings": "everyone",
+        "text": "gta 6: red velvet loading screen https://t.co/4SS68VhCxh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2123700337081213208",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 987,
+          "following_count": 786,
+          "like_count": 2767,
+          "listed_count": 1,
+          "media_count": 169,
+          "tweet_count": 1542
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-25T01:34:35.000Z",
+        "description": "a total degenerate who holds a master’s degree in both 2D media + red velvet + games.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pinterest.com/jelllyluvie/",
+                "end": 23,
+                "expanded_url": "https://www.pinterest.com/jelllyluvie/",
+                "start": 0,
+                "url": "https://t.co/8glS8A2JAE"
+              }
+            ]
+          }
+        },
+        "id": "1716991578705649664",
+        "is_identity_verified": false,
+        "location": "🩷💛🩵💚💜",
+        "most_recent_tweet_id": "2123700110882226493",
+        "name": "jelly⋆.ᐟ",
+        "pinned_tweet_id": "2109835366937006365",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1716991578705649664/1793748713",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117762592227606528/cMHUetsc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9381,
+          "following_count": 399,
+          "like_count": 25591,
+          "listed_count": 20,
+          "media_count": 3599,
+          "tweet_count": 7825
+        },
+        "url": "https://t.co/8glS8A2JAE",
+        "username": "jelllyluvie",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

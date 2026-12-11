@@ -1,0 +1,238 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560293997884481536",
+    "conversation_id": "2110933271865606296",
+    "created_at": "2026-10-16T03:18:05.000Z",
+    "display_text_range": [
+      0,
+      97
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T04:18:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110933271865606296"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/q1anzhuo/statu…",
+          "end": 121,
+          "expanded_url": "https://twitter.com/q1anzhuo/status/2110925150304817297",
+          "start": 98,
+          "url": "https://t.co/8mW9k9IdGY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110933271865606296",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110925150304817297",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我回复不了评论只能发帖啊啊啊\n我吃普瑞感觉药效有点看运气 但是我阿片耐受挺好的……我一开始也没想这么经常吃 后面控制不住了每天30mg吗啡起步 有的时候能吃到60mg……今天没有药了我特别崩溃吧 https://t.co/8mW9k9IdGY"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560293997884481536",
+        "conversation_id": "2110933271865606296",
+        "created_at": "2026-10-16T03:18:05.000Z",
+        "display_text_range": [
+          0,
+          97
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T04:18:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110933271865606296"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/q1anzhuo/statu…",
+              "end": 121,
+              "expanded_url": "https://twitter.com/q1anzhuo/status/2110925150304817297",
+              "start": 98,
+              "url": "https://t.co/8mW9k9IdGY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110933271865606296",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110925150304817297",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我回复不了评论只能发帖啊啊啊\n我吃普瑞感觉药效有点看运气 但是我阿片耐受挺好的……我一开始也没想这么经常吃 后面控制不住了每天30mg吗啡起步 有的时候能吃到60mg……今天没有药了我特别崩溃吧 https://t.co/8mW9k9IdGY"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1978428582100938752",
+        "conversation_id": "2110916665580159351",
+        "created_at": "2026-10-16T02:45:49.000Z",
+        "display_text_range": [
+          14,
+          114
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T03:45:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110925150304817297"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1560293997884481536",
+              "start": 0,
+              "username": "njns17765738"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110925150304817297",
+        "in_reply_to_user_id": "1560293997884481536",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110916665580159351",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@njns17765738 我靠我一直不是很敢碰阿片类的，普瑞我觉得都够我受的了，唯一一次吃阿片就是吃白兔买了一罐分两次吃了，一次吃完没啥药效另一次估计是连用酒精了直接吐的喷出来，反正没啥好体验还一直呼吸抑制整的我感觉要死了一样"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2110933271865606296",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 828,
+          "following_count": 692,
+          "like_count": 2561,
+          "listed_count": 1,
+          "media_count": 165,
+          "tweet_count": 1455
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-15T11:52:30.000Z",
+        "description": "这里什么都没有，只有一个精神病，一个呆傻的孩子",
+        "id": "1978428582100938752",
+        "is_identity_verified": false,
+        "location": "21世纪杀人网络",
+        "most_recent_tweet_id": "2110930556271857935",
+        "name": "翻越比利牛斯山8964",
+        "pinned_tweet_id": "2108061465764868395",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1978428582100938752/1785985961",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081159168669745152/4Iw5I1TY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 329,
+          "following_count": 683,
+          "like_count": 9655,
+          "listed_count": 0,
+          "media_count": 132,
+          "tweet_count": 1221
+        },
+        "url": "",
+        "username": "q1anzhuo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

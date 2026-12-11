@@ -1,0 +1,353 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560293997884481536",
+    "conversation_id": "2102329523060826225",
+    "created_at": "2026-09-23T07:29:59.000Z",
+    "display_text_range": [
+      17,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-23T08:29:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2102661740932542702"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1889206585152741376",
+          "start": 0,
+          "username": "ChanaWeins89377"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2102661740932542702",
+    "in_reply_to_user_id": "1889206585152741376",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2102329523060826225",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ChanaWeins89377 刁迈乎"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4080,
+        "media_key": "3_2102329483030396928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSz5hrTbgAAujD6.jpg",
+        "width": 3072
+      },
+      {
+        "height": 3685,
+        "media_key": "3_2102329500667375616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSz5itAacAA6Klt.jpg",
+        "width": 2551
+      },
+      {
+        "height": 3314,
+        "media_key": "3_2102329512470204416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSz5jY-bUAA2zfD.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560293997884481536",
+        "conversation_id": "2102329523060826225",
+        "created_at": "2026-09-23T07:29:59.000Z",
+        "display_text_range": [
+          17,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-23T08:29:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2102661740932542702"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1889206585152741376",
+              "start": 0,
+              "username": "ChanaWeins89377"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102661740932542702",
+        "in_reply_to_user_id": "1889206585152741376",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2102329523060826225",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ChanaWeins89377 刁迈乎"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2102329483030396928",
+            "3_2102329500667375616",
+            "3_2102329512470204416"
+          ]
+        },
+        "author_id": "1889206585152741376",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2102329523060826225",
+        "created_at": "2026-09-22T09:29:52.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-22T10:29:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2102329523060826225"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Uikbvx2YCK",
+              "end": 69,
+              "expanded_url": "https://x.com/ChanaWeins89377/status/2102329523060826225/photo/1",
+              "media_key": "3_2102329483030396928",
+              "start": 46,
+              "url": "https://t.co/Uikbvx2YCK"
+            },
+            {
+              "display_url": "pic.x.com/Uikbvx2YCK",
+              "end": 69,
+              "expanded_url": "https://x.com/ChanaWeins89377/status/2102329523060826225/photo/1",
+              "media_key": "3_2102329500667375616",
+              "start": 46,
+              "url": "https://t.co/Uikbvx2YCK"
+            },
+            {
+              "display_url": "pic.x.com/Uikbvx2YCK",
+              "end": 69,
+              "expanded_url": "https://x.com/ChanaWeins89377/status/2102329523060826225/photo/1",
+              "media_key": "3_2102329512470204416",
+              "start": 46,
+              "url": "https://t.co/Uikbvx2YCK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102329523060826225",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2102329483030396928"
+          },
+          {
+            "media_key": "3_2102329500667375616"
+          },
+          {
+            "media_key": "3_2102329512470204416"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 413,
+          "impression_count": 624702,
+          "like_count": 1253,
+          "quote_count": 10,
+          "reply_count": 110,
+          "retweet_count": 45
+        },
+        "reply_settings": "everyone",
+        "text": "《胡锦涛班底》里面介绍习近平也就罢了，习近千 习近乎和司近平是在干嘛啊我草。\n五块钱没白花 https://t.co/Uikbvx2YCK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2102661740932542702",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 840,
+          "following_count": 689,
+          "like_count": 2447,
+          "listed_count": 1,
+          "media_count": 159,
+          "tweet_count": 1389
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-11T06:56:59.000Z",
+        "description": "社交能力非常糟 精神状态堪忧 几乎没有道德底线的一款低质量人类，如果让你不高兴了对不起我没有恶意真的，欢迎所有人来找我玩。中⌚博爱。最大属性周飞辱追，看见他挨骂（各种意义上的）我都会很开心😋",
+        "id": "1889206585152741376",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2102393506014883906",
+        "name": "Ender桓桓",
+        "pinned_tweet_id": "2013950943281529003",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1889206585152741376/1748647363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1928588169009836034/cjk9Jz-2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 606,
+          "following_count": 160,
+          "like_count": 4521,
+          "listed_count": 2,
+          "media_count": 187,
+          "tweet_count": 1005
+        },
+        "url": "",
+        "username": "ChanaWeins89377",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

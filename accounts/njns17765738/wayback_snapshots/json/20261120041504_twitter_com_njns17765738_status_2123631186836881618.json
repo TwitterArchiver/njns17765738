@@ -1,0 +1,379 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2000736337121710080"
+      ],
+      "media_source_tweet_id": [
+        "2000736394247909377"
+      ]
+    },
+    "author_id": "1560293997884481536",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2123631186836881618",
+    "created_at": "2026-11-20T04:15:04.000Z",
+    "display_text_range": [
+      0,
+      131
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T05:15:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123631186836881618"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1579277167694778368",
+          "start": 3,
+          "username": "d1rtyxr3d"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/JP8gLajujL",
+          "end": 131,
+          "expanded_url": "https://x.com/nullegg1/status/2000736394247909377/video/1",
+          "media_key": "13_2000736337121710080",
+          "start": 108,
+          "url": "https://t.co/JP8gLajujL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123631186836881618",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2000736337121710080"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 88
+    },
+    "referenced_tweets": [
+      {
+        "id": "2000736394247909377",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @d1rtyxr3d: TW SH!!!!!! \nok this is the final wound, ive bandaged it🫡 im praying i dont get an infection https://t.co/JP8gLajujL"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 7511,
+        "height": 720,
+        "media_key": "13_2000736337121710080",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2000736337121710080/img/MNna2MMksnMDU3YD.jpg",
+        "public_metrics": {
+          "view_count": 13132
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2000736337121710080/vid/avc1/364x270/Ho8Aoco6OCw4rqV0.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2000736337121710080/vid/avc1/486x360/n6YDQsALIaWnm8yr.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2000736337121710080/vid/avc1/974x720/zhCW2s0VxaQjPftC.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2000736337121710080/pl/ek6FRbjHClaPkL72.m3u8"
+          }
+        ],
+        "width": 974
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2000736337096531968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/G8QLGSXa4AAAuT1.jpg",
+        "width": 1560
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2000736337121710080"
+          ],
+          "media_source_tweet_id": [
+            "2000736394247909377"
+          ]
+        },
+        "author_id": "1560293997884481536",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2123631186836881618",
+        "created_at": "2026-11-20T04:15:04.000Z",
+        "display_text_range": [
+          0,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T05:15:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123631186836881618"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1579277167694778368",
+              "start": 3,
+              "username": "d1rtyxr3d"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/JP8gLajujL",
+              "end": 131,
+              "expanded_url": "https://x.com/nullegg1/status/2000736394247909377/video/1",
+              "media_key": "13_2000736337121710080",
+              "start": 108,
+              "url": "https://t.co/JP8gLajujL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123631186836881618",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2000736337121710080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 88
+        },
+        "referenced_tweets": [
+          {
+            "id": "2000736394247909377",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @d1rtyxr3d: TW SH!!!!!! \nok this is the final wound, ive bandaged it🫡 im praying i dont get an infection https://t.co/JP8gLajujL"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2000736337121710080",
+            "3_2000736337096531968"
+          ]
+        },
+        "author_id": "1579277167694778368",
+        "conversation_id": "2000736394247909377",
+        "created_at": "2025-12-16T01:15:02.000Z",
+        "display_text_range": [
+          0,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2025-12-16T02:15:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2000736394247909377"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JP8gLajujL",
+              "end": 116,
+              "expanded_url": "https://x.com/nullegg1/status/2000736394247909377/video/1",
+              "media_key": "13_2000736337121710080",
+              "start": 93,
+              "url": "https://t.co/JP8gLajujL"
+            },
+            {
+              "display_url": "pic.x.com/JP8gLajujL",
+              "end": 116,
+              "expanded_url": "https://x.com/nullegg1/status/2000736394247909377/photo/2",
+              "media_key": "3_2000736337096531968",
+              "start": 93,
+              "url": "https://t.co/JP8gLajujL"
+            },
+            {
+              "display_url": "x.com/nullegg1/statu…",
+              "end": 140,
+              "expanded_url": "https://twitter.com/nullegg1/status/2000708836148306210",
+              "start": 117,
+              "url": "https://t.co/I4Q5ktVm7p"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2000736394247909377",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2000736337121710080"
+          },
+          {
+            "media_key": "3_2000736337096531968"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 193,
+          "impression_count": 34464,
+          "like_count": 647,
+          "quote_count": 0,
+          "reply_count": 20,
+          "retweet_count": 88
+        },
+        "referenced_tweets": [
+          {
+            "id": "2000708836148306210",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "TW SH!!!!!! \nok this is the final wound, ive bandaged it🫡 im praying i dont get an infection https://t.co/JP8gLajujL https://t.co/I4Q5ktVm7p"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2123631186836881618",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 990,
+          "following_count": 787,
+          "like_count": 2762,
+          "listed_count": 1,
+          "media_count": 169,
+          "tweet_count": 1537
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-10T01:06:49.000Z",
+        "description": "im 19!! $h3dtwt+drvgtwt, basic dni, non $h3dtwt dni!!! im married happily so dont hmu👅",
+        "id": "1579277167694778368",
+        "is_identity_verified": false,
+        "location": "death city",
+        "most_recent_tweet_id": "2123579237395476523",
+        "name": "ruby🫁",
+        "pinned_tweet_id": "2049702414060867910",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1579277167694778368/1754552134",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043135548861403136/gdx0iDoD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3437,
+          "following_count": 2155,
+          "like_count": 100076,
+          "listed_count": 13,
+          "media_count": 2590,
+          "tweet_count": 23147
+        },
+        "url": "",
+        "username": "d1rtyxr3d",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

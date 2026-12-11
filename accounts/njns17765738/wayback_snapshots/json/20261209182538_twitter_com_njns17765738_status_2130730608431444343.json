@@ -1,0 +1,284 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560293997884481536",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Drawing and sketching",
+          "id": "847869251595542528",
+          "name": "Drawing & illustration"
+        }
+      },
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Caricature & Portrait",
+          "id": "1037077233070821376",
+          "name": "Caricature and portrait"
+        }
+      }
+    ],
+    "conversation_id": "2130472272125444596",
+    "created_at": "2026-12-09T18:25:38.000Z",
+    "display_text_range": [
+      14,
+      126
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T19:25:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130730608431444343"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "67877364",
+          "start": 0,
+          "username": "thanksrobert"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130730608431444343",
+    "in_reply_to_user_id": "67877364",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130472272125444596",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@thanksrobert 我大概有四五个韩国朋友吧 我觉得他们人都很好🥺🥺会陪我练习韩语什么的 经常夸我 也都非常热情非常善良\n我给其中一个韩国女生画过肖像 她把我画的她做成屏保用了很久 我特别感动呀……\n而且之前去韩国旅游的时候也碰到过很多很好的人"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560293997884481536",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Caricature & Portrait",
+              "id": "1037077233070821376",
+              "name": "Caricature and portrait"
+            }
+          }
+        ],
+        "conversation_id": "2130472272125444596",
+        "created_at": "2026-12-09T18:25:38.000Z",
+        "display_text_range": [
+          14,
+          126
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T19:25:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130730608431444343"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "67877364",
+              "start": 0,
+              "username": "thanksrobert"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130730608431444343",
+        "in_reply_to_user_id": "67877364",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130472272125444596",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@thanksrobert 我大概有四五个韩国朋友吧 我觉得他们人都很好🥺🥺会陪我练习韩语什么的 经常夸我 也都非常热情非常善良\n我给其中一个韩国女生画过肖像 她把我画的她做成屏保用了很久 我特别感动呀……\n而且之前去韩国旅游的时候也碰到过很多很好的人"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "67877364",
+        "conversation_id": "2130472272125444596",
+        "created_at": "2026-12-09T01:19:06.000Z",
+        "display_text_range": [
+          0,
+          161
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T02:19:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130472272125444596"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130472272125444596",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {},
+          "text": "한국인으로서 해외에서 만난 외국인들 친구로 지내본 경험 공유. \n-일본 : 매너좋은 사람들인데 중간에 종종 괴짜들이 섞여 있음. 여자들 착하고 진짜 반응 잘해줌. 친하게 지내던 남자놈이 있었는데 갑자기 예상 못한 시점에 속마음 보이면서 사라지는 경우 있음(내가 뭐 잘못했을수도) - 중국: 온라인에서 욕먹는 나라인데 개인적으로는 친구로 지내기 나쁘지 않았음. 실제로 술도 잘먹고 한국인 성향이랑 비슷한 구석있음. 나 이사갈때 도와주러 올정도로 의리있었음. \n-태국: 도시락 싸오는 음식들이 너무 맛있어서 너무 부러웠음. 약간 흥이 있는것 같고 유쾌한 매력. 한국인과 달리 약간 느긋함. 뭔가 걱정이 없는 듯한 매력"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 94,
+          "impression_count": 148713,
+          "like_count": 618,
+          "quote_count": 5,
+          "reply_count": 37,
+          "retweet_count": 25
+        },
+        "reply_settings": "everyone",
+        "text": "한국인으로서 해외에서 만난 외국인들 친구로 지내본 경험 공유. \n-일본 : 매너좋은 사람들인데 중간에 종종 괴짜들이 섞여 있음. 여자들 착하고 진짜 반응 잘해줌. 친하게 지내던 남자놈이 있었는데 갑자기 예상 못한 시점에 속마음 보이면서 사라지는 경우 있음(내가 뭐 잘못했을수도) - 중국:"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "description": "🔪🩸｜od｜碎碎念｜精神病｜互fo｜不安会屏蔽\n中文O/한국어O \n不善社交 只想认识同类\n频道：https://t.co/9eIr4hMnjB",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/+gApaOPquHyIzM…",
+                "end": 72,
+                "expanded_url": "https://t.me/+gApaOPquHyIzMzA1",
+                "start": 49,
+                "url": "https://t.co/9eIr4hMnjB"
+              }
+            ]
+          }
+        },
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2130730608431444343",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 975,
+          "following_count": 824,
+          "like_count": 3093,
+          "listed_count": 1,
+          "media_count": 166,
+          "tweet_count": 1579
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-08-22T12:23:12.000Z",
+        "description": "평범한 직장인 투자자. 비트코인/부동산/테슬라 투자자 . 진지한 불교명상 수행자. 네이버 블로그에 투자 기록중. 귀여운 아이둘 아빠.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "m.blog.naver.com/nigaz",
+                "end": 23,
+                "expanded_url": "https://m.blog.naver.com/nigaz",
+                "start": 0,
+                "url": "https://t.co/o0CPLXSi1N"
+              }
+            ]
+          }
+        },
+        "id": "67877364",
+        "is_identity_verified": false,
+        "location": "Seoul,South korea",
+        "most_recent_tweet_id": "2130695922363560068",
+        "name": "송담마",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2012110787922530304/Jz48QyBQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 203,
+          "following_count": 209,
+          "like_count": 803,
+          "listed_count": 5,
+          "media_count": 62,
+          "tweet_count": 729
+        },
+        "url": "https://t.co/o0CPLXSi1N",
+        "username": "thanksrobert",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

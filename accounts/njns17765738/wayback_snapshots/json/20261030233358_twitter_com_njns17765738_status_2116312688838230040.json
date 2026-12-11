@@ -1,0 +1,388 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2116164058085007360"
+      ],
+      "media_source_tweet_id": [
+        "2116164666426892448"
+      ]
+    },
+    "author_id": "1560293997884481536",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2116312688838230040",
+    "created_at": "2026-10-30T23:33:58.000Z",
+    "display_text_range": [
+      0,
+      87
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T00:33:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116312688838230040"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1041214578074431488",
+          "start": 3,
+          "username": "Nitsuke_Plague"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/8bJ5R82A8C",
+          "end": 87,
+          "expanded_url": "https://x.com/Nitsuke_Plague/status/2116164666426892448/video/1",
+          "media_key": "13_2116164058085007360",
+          "start": 64,
+          "url": "https://t.co/8bJ5R82A8C"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116312688838230040",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2116164058085007360"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 80
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116164666426892448",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Nitsuke_Plague: 囚われの身で一度自由を与えられたけど自主的に戻ってきちゃうのっていいよねという妄想動画 https://t.co/8bJ5R82A8C"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 91116,
+        "height": 1920,
+        "media_key": "13_2116164058085007360",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2116164058085007360/img/GzsdT54-zCD-jphA.jpg",
+        "public_metrics": {
+          "view_count": 6168
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116164058085007360/vid/avc1/480x852/GB_40uN78WJLo2Pr.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116164058085007360/vid/avc1/1080x1920/3Z2RB7eXx52xweSh.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116164058085007360/vid/avc1/320x568/Pd5m_nN3V7BJmYyd.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116164058085007360/vid/avc1/720x1280/f17o40A393nDUxKR.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2116164058085007360/pl/5s7oEFL_TrnaAjun.m3u8?v=cfc"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116164058085007360"
+          ],
+          "media_source_tweet_id": [
+            "2116164666426892448"
+          ]
+        },
+        "author_id": "1560293997884481536",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2116312688838230040",
+        "created_at": "2026-10-30T23:33:58.000Z",
+        "display_text_range": [
+          0,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T00:33:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116312688838230040"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1041214578074431488",
+              "start": 3,
+              "username": "Nitsuke_Plague"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/8bJ5R82A8C",
+              "end": 87,
+              "expanded_url": "https://x.com/Nitsuke_Plague/status/2116164666426892448/video/1",
+              "media_key": "13_2116164058085007360",
+              "start": 64,
+              "url": "https://t.co/8bJ5R82A8C"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116312688838230040",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2116164058085007360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 80
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116164666426892448",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Nitsuke_Plague: 囚われの身で一度自由を与えられたけど自主的に戻ってきちゃうのっていいよねという妄想動画 https://t.co/8bJ5R82A8C"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116164058085007360"
+          ]
+        },
+        "author_id": "1041214578074431488",
+        "conversation_id": "2116164666426892448",
+        "created_at": "2026-10-30T13:45:47.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T14:45:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116164666426892448"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/8bJ5R82A8C",
+              "end": 67,
+              "expanded_url": "https://x.com/Nitsuke_Plague/status/2116164666426892448/video/1",
+              "media_key": "13_2116164058085007360",
+              "start": 44,
+              "url": "https://t.co/8bJ5R82A8C"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116164666426892448",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2116164058085007360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 173,
+          "impression_count": 14701,
+          "like_count": 763,
+          "quote_count": 11,
+          "reply_count": 1,
+          "retweet_count": 80
+        },
+        "reply_settings": "everyone",
+        "text": "囚われの身で一度自由を与えられたけど自主的に戻ってきちゃうのっていいよねという妄想動画 https://t.co/8bJ5R82A8C"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2116312688838230040",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 829,
+          "following_count": 699,
+          "like_count": 2692,
+          "listed_count": 1,
+          "media_count": 166,
+          "tweet_count": 1482
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-09-16T06:37:55.000Z",
+        "description": "Fan Art : #NitsukeArt\nSecond Account : @Nitsuke_Sub\n\nRegarding the use of Nitsuke's images : \nhttps://t.co/pgB2I7CM5q",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 21,
+                "start": 10,
+                "tag": "NitsukeArt"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 51,
+                "start": 39,
+                "username": "Nitsuke_Sub"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "twitter.com/Nitsuke_Plague…",
+                "end": 117,
+                "expanded_url": "https://twitter.com/Nitsuke_Plague/status/1354012074775441408",
+                "start": 94,
+                "url": "https://t.co/pgB2I7CM5q"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "patreon.com/nitsuke",
+                "end": 23,
+                "expanded_url": "http://patreon.com/nitsuke",
+                "start": 0,
+                "url": "https://t.co/PzSUoLYiKP"
+              }
+            ]
+          }
+        },
+        "id": "1041214578074431488",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116164668733718670",
+        "name": "煮付 Nitsuke / ペストマスクとスーツ",
+        "pinned_tweet_id": "1972656347587154147",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1041214578074431488/1638276573",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1050783900375572486/n_MRywDC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 78607,
+          "following_count": 4645,
+          "like_count": 6069,
+          "listed_count": 299,
+          "media_count": 2735,
+          "tweet_count": 8999
+        },
+        "url": "https://t.co/PzSUoLYiKP",
+        "username": "Nitsuke_Plague",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

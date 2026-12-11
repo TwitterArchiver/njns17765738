@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1560293997884481536",
+    "conversation_id": "2126991346158411802",
+    "created_at": "2026-11-29T10:47:09.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T11:47:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126991346158411802"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2120571134357979137",
+          "start": 3,
+          "username": "Rainbowl651"
+        },
+        {
+          "end": 30,
+          "id": "2014627941402214409",
+          "start": 17,
+          "username": "vi_nyangie10"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126991346158411802",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 10
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126695163464737207",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Rainbowl651: @vi_nyangie10 我见过最贱的老师全在小学"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1560293997884481536",
+        "conversation_id": "2126991346158411802",
+        "created_at": "2026-11-29T10:47:09.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T11:47:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126991346158411802"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2120571134357979137",
+              "start": 3,
+              "username": "Rainbowl651"
+            },
+            {
+              "end": 30,
+              "id": "2014627941402214409",
+              "start": 17,
+              "username": "vi_nyangie10"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126991346158411802",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126695163464737207",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Rainbowl651: @vi_nyangie10 我见过最贱的老师全在小学"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2120571134357979137",
+        "conversation_id": "2126668172220850658",
+        "created_at": "2026-11-28T15:10:13.000Z",
+        "display_text_range": [
+          14,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T16:10:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126695163464737207"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2014627941402214409",
+              "start": 0,
+              "username": "vi_nyangie10"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126695163464737207",
+        "in_reply_to_user_id": "2014627941402214409",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 100612,
+          "like_count": 3873,
+          "quote_count": 0,
+          "reply_count": 20,
+          "retweet_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126668172220850658",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@vi_nyangie10 我见过最贱的老师全在小学"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-18T15:54:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.0,
+                  28.0
+                ],
+                "type": "Point"
+              },
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "우울계+자해계+일상계...♂的私信我除非有事不然一律不回复拉黑。发的大部分都是自残和吐黑泥嗑药以及Kpop相关……女孩子可以找我互fo和扩列！中文O/한국어O 粉红给我死远点",
+        "id": "1560293997884481536",
+        "is_identity_verified": false,
+        "location": "Hunan",
+        "most_recent_tweet_id": "2126991346158411802",
+        "name": "ᨳ°立冬序.ദ",
+        "pinned_tweet_id": "1946615902088376707",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560293997884481536/1707167534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1741913480389853185/DPT8gdop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1003,
+          "following_count": 796,
+          "like_count": 2803,
+          "listed_count": 1,
+          "media_count": 169,
+          "tweet_count": 1553
+        },
+        "url": "",
+        "username": "njns17765738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-11T17:39:07.000Z",
+        "description": "",
+        "id": "2120571134357979137",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126761304023314449",
+        "name": "Rainbowl",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120572510282641408/izTWGydj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 14,
+          "like_count": 97,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 128
+        },
+        "url": "",
+        "username": "Rainbowl651",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-23T09:15:17.000Z",
+        "description": "10后女高在读｜社会热点 AI crypto领域探索",
+        "id": "2014627941402214409",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126989658118852880",
+        "name": "yvvv10",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2014627941402214409/1769159971",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118951990256656384/tKcxLj1K_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2576,
+          "following_count": 2020,
+          "like_count": 4407,
+          "listed_count": 1,
+          "media_count": 76,
+          "tweet_count": 4481
+        },
+        "url": "",
+        "username": "vi_nyangie10",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
